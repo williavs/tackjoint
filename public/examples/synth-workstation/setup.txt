@@ -1,0 +1,104 @@
+# Synth workstation: 8-key playable synthesizer on a 15 x 20 cm plated board (76 x 56 holes)
+add pw-rpi-pico --id u1
+add pw-lcd-1602-i2c --id lcd --label "Patch LCD" --raised 2.5
+add pw-ssd1306-i2c-vcc-gnd --id oled --label "Scope OLED" --raised 9
+add pw-max7219-matrix --id m1 --label "Spectrum L" --raised 2.5
+add pw-max7219-matrix --id m2 --label "Spectrum R" --raised 2.5
+add pw-tm1637-display --id digits --label "Hz / BPM" --raised 2.5
+add pw-ws2812b-strip --id vbar --label "Note bar" --raised 5
+add pw-ws2812b-strip --id mbar --label "Arp bar" --raised 5
+add pw-buzzer-passive --id bz --label "Synth voice"
+add pw-rv09-pot --id pitch --label "Octave" --value 10k
+add pw-rv09-pot --id rate --label "Arp rate" --value 10k
+add pw-rv09-pot --id wave --label "Waveform" --value 10k
+add pw-toggle-spdt --id arp --label "Arp"
+add pw-toggle-spdt --id hold --label "Hold"
+add kc-sw-push-12mm-wuerth-4 --id patch --label "Patch"
+add kc-sw-push-12mm-wuerth-4 --id k1 --label "C - 1"
+add kc-sw-push-12mm-wuerth-4 --id k2 --label "D - 2"
+add kc-sw-push-12mm-wuerth-4 --id k3 --label "E - 3"
+add kc-sw-push-12mm-wuerth-4 --id k4 --label "F - 4"
+add kc-sw-push-12mm-wuerth-4 --id k5 --label "G - 5"
+add kc-sw-push-12mm-wuerth-4 --id k6 --label "A - 6"
+add kc-sw-push-12mm-wuerth-4 --id k7 --label "B - 7"
+add kc-sw-push-12mm-wuerth-4 --id k8 --label "C' - 8"
+add kc-led-d5-0mm --id larp --label "Arp lamp" --value yellow
+add kc-led-d5-0mm --id lhold --label "Hold lamp" --value green
+add kc-led-d8-0mm --id lgate --label "Gate lamp" --value red
+add kc-r-axial-din0207-l6-3m --id rarp --value 220
+add kc-r-axial-din0207-l6-3m --id rhold --value 220
+add kc-r-axial-din0207-l6-3m --id rgate --value 220
+add kc-r-axial-din0207-l6-3m --id rvbar --value 330
+add kc-r-axial-din0207-l6-3m --id rmbar --value 330
+add pw-cap-tantalum --id cbulk --value 10uF
+add kc-c-disc-d5-0mm-w2-5mm --id cdec --value 100nF
+# power
+connect 5V u1.VBUS lcd.VCC m1.VCC m2.VCC vbar.+5V mbar.+5V cbulk.+
+connect 3V3 u1.3V3 oled.VCC digits.VCC pitch.3 rate.3 wave.3 rarp.1 rhold.1 cdec.1
+connect GND u1.GND lcd.GND oled.GND m1.GND m2.GND digits.GND vbar.GND mbar.GND pitch.1 rate.1 wave.1 bz.- cbulk.- cdec.2 arp.COM hold.COM patch.2 lgate.K k1.2 k2.2 k3.2 k4.2 k5.2 k6.2 k7.2 k8.2
+# physically ordered connections around Pico at 26Z (cols 26..45)
+connect SW_ARP u1.GP0 arp.3 larp.K
+connect ARP_LA rarp.2 larp.A
+connect SW_HOLD u1.GP1 hold.3 lhold.K
+connect HOLD_LA rhold.2 lhold.A
+connect KEY_C u1.GP2 k1.1b
+connect KEY_D u1.GP3 k2.1b
+connect BTN_PATCH u1.GP4 patch.1b
+connect VBAR_DRV u1.GP5 rvbar.1
+connect VBAR_DIN rvbar.2 vbar.DIN
+connect MBAR_DRV u1.GP6 rmbar.1
+connect MBAR_DIN rmbar.2 mbar.DIN
+connect GATE_DRV u1.GP7 rgate.1
+connect GATE_LED rgate.2 lgate.A
+connect SDA u1.GP8 oled.SDA lcd.SDA
+connect SCL u1.GP9 oled.SCL lcd.SCL
+connect M_CLK u1.GP10 m1.CLK m2.CLK
+connect M_DIN u1.GP11 m1.DIN m2.DIN
+connect M_CS1 u1.GP12 m1.CS
+connect M_CS2 u1.GP13 m2.CS
+connect TM_CLK u1.GP14 digits.CLK
+connect TM_DIO u1.GP15 digits.DIO
+connect VOICE u1.GP16 bz.+
+connect KEY_HC u1.GP17 k8.1b
+connect KEY_B u1.GP18 k7.1b
+connect KEY_A u1.GP19 k6.1b
+connect KEY_G u1.GP20 k5.1b
+connect KEY_F u1.GP21 k4.1b
+connect KEY_E u1.GP22 k3.1b
+connect KNOB_WAVE u1.GP26 wave.W
+connect KNOB_RATE u1.GP27 rate.W
+connect KNOB_OCT u1.GP28 pitch.W
+# placement: displays along top, RGB bars + digits + voice across middle, Pico on back, switches + knobs + 8-note keyboard along front
+place u1 26Z --side back --rot 90
+place lcd 34AS --rot 270
+place oled 42AZ
+place m1 54AJ
+place m2 67AJ
+place vbar 14AE
+place mbar 38AE
+place digits 65AB --rot 270
+place bz 74AD --rot 180
+place cbulk 14W
+place cdec 18W
+place rvbar 18AB --rot 180
+place rmbar 36AB --rot 180
+place rarp 08O --rot 180
+place rhold 15O --rot 180
+place rgate 35O --rot 180
+place larp 06L --rot 270
+place lhold 13L --rot 270
+place lgate 30L --rot 270
+place arp 06I --rot 270
+place hold 13I --rot 270
+place patch 20K
+place pitch 46M --rot 270
+place rate 58M --rot 270
+place wave 70M --rot 270
+place k1 04E
+place k2 13E
+place k3 22E
+place k4 31E
+place k5 40E
+place k6 49E
+place k7 58E
+place k8 67E

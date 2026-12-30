@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tackjoint</title>
+<meta name="description" content="Plan a perfboard build in 3D: place real parts, wire both sides, test the circuit, then solder it. Runs in the browser.">
+<body>
+<header id="bar"><h1><button type="button" id="board-btn" class="bar-board">Tackjoint</button></h1></header>
+<nav id="stages" aria-label="Stages"></nav>
+<div id="tools"></div>
+<aside id="panel">
+  <div id="parts" class="stage-panel" aria-label="Parts"></div>
+  <div id="nets" class="stage-panel" aria-label="Nets" hidden></div>
+  <div id="checks" class="stage-panel" aria-label="Checks" hidden></div>
+  <div id="try-panel" class="stage-panel" aria-label="Try it" hidden></div>
+  <div id="step-dock" aria-label="Build" hidden></div>
+  <div id="case-panel" class="stage-panel" aria-label="Case" hidden></div>
+  <div class="panel-next"></div>
+</aside>
+<main>
+  <canvas id="view" aria-label="3D perfboard view"></canvas>
+  <div id="view-bar"></div>
+  <div id="dock">
+    <div id="stat" role="status"></div>
+  </div>
+</main>
+<dialog id="picker"></dialog>
+<dialog id="photo-pick"></dialog>
+<dialog id="help"></dialog>
+<dialog id="storage-dialog"></dialog>
+<pre id="sheet"></pre>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+# Pocket arcade: parts
+add pw-st7735-tft-18 --id tft --label "Screen 1.8in" --raised 8.5
+add real-esp32-s3-supermini-hw747 --id u1
+add pw-adafruit-max98357 --id amp --label "Amplifier"
+custom "Speaker terminals" --id ampout --pins +,- --offboard --pads-of amp
+custom "Speaker 28mm 8 ohm" --id spk --pins 1,2 --offboard --sim pw-speaker-8r --size 28,28,5
+add kc-sw-push-6mm --id up --label Up
+add kc-sw-push-6mm --id down --label Down
+add kc-sw-push-6mm --id left --label Left
+add kc-sw-push-6mm --id right --label Right
+add kc-sw-push-6mm --id btnA --label A
+add kc-sw-push-6mm --id btnB --label B
+add kc-r-axial-din0207-l6-3m --id rpu --value 10k
+add kc-r-axial-din0207-l6-3m --id rup --value 2.2k
+add kc-r-axial-din0207-l6-3m --id rdn --value 4.7k
+add kc-r-axial-din0207-l6-3m --id rlt --value 10k
+add kc-led-d3-0mm --id led --label "Status light" --value red
+add kc-r-axial-din0207-l6-3m --id rled --value 330
+# connections
+connect 5V u1.5V amp.Vin tft.VCC
+connect 3V3 u1.3V3 tft.RESET tft.LED rpu.1
+connect GND u1.GND amp.GND tft.GND up.2 down.2 left.2 right.2 btnA.2 btnB.2 led.K
+connect TFT_SCK u1.IO12 tft.SCK
+connect TFT_MOSI u1.IO11 tft.SDA
+connect TFT_CS u1.IO10 tft.CS
+connect TFT_DC u1.IO9 tft.A0
+connect I2S_BCLK u1.IO5 amp.BCLK
+connect I2S_LRC u1.IO6 amp.LRC
+connect I2S_DIN u1.IO7 amp.DIN
+connect PAD u1.IO1 rpu.2 right.1 rup.1 rdn.1 rlt.1
+connect PAD_UP rup.2 up.1
+connect PAD_DOWN rdn.2 down.1
+connect PAD_LEFT rlt.2 left.1
+connect BTN_A u1.IO4 btnA.1
+connect BTN_B u1.IO8 btnB.1
+connect LED_DRIVE u1.IO13 rled.1
+connect LED_A rled.2 led.A
+connect SPK_P ampout.+ spk.1
+connect SPK_N ampout.- spk.2
+# placement: screen on top, d-pad bottom left, A and B bottom right, electronics on the back
+place tft 10I
+place up 06G
+place down 06C
+place left 02E
+place right 10E
+place btnB 16D
+place btnA 21F
+place led 03R
+place u1 09AC --side back
+place amp 19V --side back --rot 270
+glue spk 12O --side back
+place rpu auto --side back
+place rup auto --side back
+place rdn auto --side back
+place rlt auto --side back
+place rled auto --side back

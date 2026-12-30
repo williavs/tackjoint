@@ -1,0 +1,27 @@
+{
+  "name": "tackjoint",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://williavs.github.io/tackjoint/",
+  "repository": "github:williavs/tackjoint",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "for t in src/core/*.test.ts src/sim/*.test.ts src/*.test.ts tools/*.test.ts; do node $t || exit 1; done"
+  },
+  "dependencies": {
+    "avr8js": "0.21.1",
+    "manifold-3d": "3.5.5",
+    "occt-import-js": "0.0.23",
+    "shellsmith": "github:williavs/shellsmith#8c3a310",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/three": "0.187.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.0"
+  }
+}

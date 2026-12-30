@@ -1,0 +1,623 @@
+{
+  "esp32": {
+    "source": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf",
+    "quote": "The chip allows for configuring the following boot parameters through strapping pins and eFuse bits at power-up or a hardware reset",
+    "pins": {
+      "GP0": {
+        "kind": "boot",
+        "does": "selects normal boot or download mode after reset",
+        "quote": "GPIO0 and GPIO2 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf"
+      },
+      "GP1": {
+        "kind": "serial",
+        "does": "UART0 transmit pin for serial flashing and boot messages",
+        "quote": "U0TXD 41 I/O GPIO1, U0TXD, CLK_OUT3, EMAC_RXD2",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf"
+      },
+      "GP2": {
+        "kind": "boot",
+        "does": "controls boot mode with GPIO0 after reset",
+        "quote": "GPIO0 and GPIO2 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf"
+      },
+      "GP3": {
+        "kind": "serial",
+        "does": "UART0 receive pin for serial flashing",
+        "quote": "U0RXD 40 I/O GPIO3, U0RXD, CLK_OUT2",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf"
+      },
+      "GP5": {
+        "kind": "boot",
+        "does": "controls SDIO slave timing at reset",
+        "quote": "The strapping pin MTDO and GPIO5 can be used to control the timing of SDIO slave",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf"
+      },
+      "GP12": {
+        "kind": "boot",
+        "does": "selects internal flash voltage (3.3 V or 1.8 V) at reset",
+        "quote": "MTDI is used to select the VDD_SDIO power supply voltage at reset",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf"
+      },
+      "GP15": {
+        "kind": "boot",
+        "does": "controls UART0 boot log printing and SDIO timing",
+        "quote": "During booting, the strapping pin MTDO can be used to control the U0TXD Printing",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf"
+      }
+    }
+  },
+  "esp32-s2": {
+    "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf",
+    "quote": "The chip allows for configuring the following boot parameters through strapping pins and eFuse parameters at power-up or a hardware reset",
+    "pins": {
+      "GP0": {
+        "kind": "boot",
+        "does": "selects normal boot or download mode after reset",
+        "quote": "GPIO0 and GPIO46 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf"
+      },
+      "GP19": {
+        "kind": "usb",
+        "does": "USB D- pin connected to USB OTG by default",
+        "quote": "25 RTC_GPIO19 USB_D- ADC2_CH8",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf"
+      },
+      "GP20": {
+        "kind": "usb",
+        "does": "USB D+ pin connected to USB OTG by default",
+        "quote": "26 RTC_GPIO20 USB_D+ ADC2_CH9",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf"
+      },
+      "GP43": {
+        "kind": "serial",
+        "does": "UART0 transmit pin for serial flashing and boot messages",
+        "quote": "48 GPIO43 U0TXD O GPIO43 I/O/T CLK_OUT1 O",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf"
+      },
+      "GP44": {
+        "kind": "serial",
+        "does": "UART0 receive pin for serial flashing",
+        "quote": "49 GPIO44 U0RXD I1 GPIO44 I/O/T CLK_OUT2 O",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf"
+      },
+      "GP45": {
+        "kind": "boot",
+        "does": "selects VDD_SPI flash voltage (3.3 V or 1.8 V) at reset",
+        "quote": "VDD_SPI voltage – Strapping pin: GPIO45",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf"
+      },
+      "GP46": {
+        "kind": "boot",
+        "does": "controls boot mode and ROM UART boot messages",
+        "quote": "GPIO0 and GPIO46 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf"
+      }
+    }
+  },
+  "esp32-s3": {
+    "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+    "quote": "The chip allows for configuring the following boot parameters through strapping pins and eFuse parameters at power-up or a hardware reset",
+    "pins": {
+      "GP0": {
+        "kind": "boot",
+        "does": "selects normal boot or download mode after reset",
+        "quote": "GPIO0 and GPIO46 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      },
+      "GP3": {
+        "kind": "boot",
+        "does": "selects JTAG signal source during early boot",
+        "quote": "The strapping pin GPIO3 can be used to control the source of JTAG signals during the early boot process.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      },
+      "GP19": {
+        "kind": "usb",
+        "does": "USB D- pin for built-in USB Serial/JTAG flashing",
+        "quote": "GPIO19, GPIO20 : USB Serial/JTAG interface.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      },
+      "GP20": {
+        "kind": "usb",
+        "does": "USB D+ pin for built-in USB Serial/JTAG flashing",
+        "quote": "GPIO19, GPIO20 : USB Serial/JTAG interface.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      },
+      "GP43": {
+        "kind": "serial",
+        "does": "UART0 transmit pin for serial flashing and boot messages",
+        "quote": "49 GPIO43 U0TXD O GPIO43 I/O/T CLK_OUT1 O",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      },
+      "GP44": {
+        "kind": "serial",
+        "does": "UART0 receive pin for serial flashing",
+        "quote": "50 GPIO44 U0RXD I1 GPIO44 I/O/T CLK_OUT2 O",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      },
+      "GP45": {
+        "kind": "boot",
+        "does": "selects VDD_SPI flash voltage (3.3 V or 1.8 V) at reset",
+        "quote": "The voltage is determined by EFUSE_VDD_SPI_FORCE, GPIO45, and EFUSE_VDD_SPI_TIEH.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      },
+      "GP46": {
+        "kind": "boot",
+        "does": "controls boot mode and ROM boot log printing",
+        "quote": "GPIO0 and GPIO46 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+      }
+    }
+  },
+  "esp32-c3": {
+    "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf",
+    "quote": "The chip allows for configuring the following boot parameters through strapping pins and eFuse parameters at power-up or a hardware reset",
+    "pins": {
+      "GP2": {
+        "kind": "boot",
+        "does": "boot strapping pin recommended pulled high at start-up",
+        "quote": "GPIO2, GPIO8, and GPIO9 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf"
+      },
+      "GP8": {
+        "kind": "boot",
+        "does": "controls download boot mode and ROM UART messages",
+        "quote": "GPIO2, GPIO8, and GPIO9 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf"
+      },
+      "GP9": {
+        "kind": "boot",
+        "does": "selects normal boot or download mode after reset",
+        "quote": "GPIO2, GPIO8, and GPIO9 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf"
+      },
+      "GP18": {
+        "kind": "usb",
+        "does": "USB D- pin for built-in USB Serial/JTAG flashing",
+        "quote": "GPIO18, GPIO19 : USB Serial/JTAG interface.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf"
+      },
+      "GP19": {
+        "kind": "usb",
+        "does": "USB D+ pin for built-in USB Serial/JTAG flashing",
+        "quote": "GPIO18, GPIO19 : USB Serial/JTAG interface.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf"
+      },
+      "GP20": {
+        "kind": "serial",
+        "does": "UART0 receive pin for serial flashing",
+        "quote": "27 GPIO20 U0RXD I1 GPIO20 I/O/T",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf"
+      },
+      "GP21": {
+        "kind": "serial",
+        "does": "UART0 transmit pin for serial flashing and boot messages",
+        "quote": "28 GPIO21 U0TXD O GPIO21 I/O/T",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf"
+      }
+    }
+  },
+  "esp32-c6": {
+    "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf",
+    "quote": "The chip allows for configuring the following boot parameters through strapping pins and eFuse parameters at power-up or a hardware reset",
+    "pins": {
+      "GP4": {
+        "kind": "boot",
+        "does": "MTMS strapping pin controlling SDIO clock edges",
+        "quote": "The strapping pin MTMS and MTDI can be used to decide on which clock edge to sample signals and drive output lines.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+      },
+      "GP5": {
+        "kind": "boot",
+        "does": "MTDI strapping pin controlling SDIO clock edges",
+        "quote": "The strapping pin MTMS and MTDI can be used to decide on which clock edge to sample signals and drive output lines.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+      },
+      "GP8": {
+        "kind": "boot",
+        "does": "controls download boot mode and ROM UART messages",
+        "quote": "GPIO8 and GPIO9 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+      },
+      "GP9": {
+        "kind": "boot",
+        "does": "selects normal boot or download mode after reset",
+        "quote": "GPIO8 and GPIO9 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+      },
+      "GP12": {
+        "kind": "usb",
+        "does": "USB D- pin for built-in USB Serial/JTAG flashing",
+        "quote": "GPIO12, GPIO13 : USB Serial/JTAG interface.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+      },
+      "GP13": {
+        "kind": "usb",
+        "does": "USB D+ pin for built-in USB Serial/JTAG flashing",
+        "quote": "GPIO12, GPIO13 : USB Serial/JTAG interface.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+      },
+      "GP15": {
+        "kind": "boot",
+        "does": "selects JTAG signal source during early boot",
+        "quote": "The strapping pin GPIO15 can be used to control the source of JTAG signals during the early boot process.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+      },
+      "GP16": {
+        "kind": "serial",
+        "does": "UART0 transmit pin for serial flashing and boot messages",
+        "quote": "29 GPIO16 U0TXD O GPIO16 I/O/T FSPICS0 I1/O/T",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+      },
+      "GP17": {
+        "kind": "serial",
+        "does": "UART0 receive pin for serial flashing",
+        "quote": "30 GPIO17 U0RXD I1 GPIO17 I/O/T FSPICS1 O/T",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+      }
+    }
+  },
+  "esp32-c5": {
+    "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c5_datasheet_en.pdf",
+    "quote": "The chip allows for configuring the following boot parameters through strapping pins and eFuse parameters at power-up or a hardware reset",
+    "pins": {
+      "GP2": {
+        "kind": "boot",
+        "does": "MTMS strapping pin sampled at chip reset",
+        "quote": "Table 3-1. Default Configuration of Strapping Pins",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c5_datasheet_en.pdf"
+      },
+      "GP3": {
+        "kind": "boot",
+        "does": "MTDI strapping pin controlling SDIO clock edges",
+        "quote": "The strapping pins GPIO25 and MTDI can be used to decide on which clock edge to sample signals and drive output lines.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c5_datasheet_en.pdf"
+      },
+      "GP7": {
+        "kind": "boot",
+        "does": "selects JTAG signal source during early boot",
+        "quote": "The strapping pin GPIO7 can be used to control the source of JTAG signals during the early boot process.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c5_datasheet_en.pdf"
+      },
+      "GP11": {
+        "kind": "serial",
+        "does": "UART0 transmit pin for serial flashing and boot messages",
+        "quote": "20 GPIO11 U0TXD O GPIO11 I/O/T",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c5_datasheet_en.pdf"
+      },
+      "GP12": {
+        "kind": "serial",
+        "does": "UART0 receive pin for serial flashing",
+        "quote": "21 GPIO12 U0RXD I1 GPIO12 I/O/T",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c5_datasheet_en.pdf"
+      },
+      "GP13": {
+        "kind": "usb",
+        "does": "USB D- pin for built-in USB Serial/JTAG flashing",
+        "quote": "GPIO13, GPIO14 : USB Serial/JTAG interface.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c5_datasheet_en.pdf"
+      },
+      "GP14": {
+        "kind": "usb",
+        "does": "USB D+ pin for built-in USB Serial/JTAG flashing",
+        "quote": "GPIO13, GPIO14 : USB Serial/JTAG interface.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c5_datasheet_en.pdf"
+      },
+      "GP25": {
+        "kind": "boot",
+        "does": "controls SDIO sampling and driving clock edges",
+        "quote": "The strapping pins GPIO25 and MTDI can be used to decide on which clock edge to sample signals and drive output lines.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c5_datasheet_en.pdf"
+      },
+      "GP26": {
+        "kind": "boot",
+        "does": "controls chip boot mode after reset",
+        "quote": "GPIO26, GPIO27, and GPIO28 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c5_datasheet_en.pdf"
+      },
+      "GP27": {
+        "kind": "boot",
+        "does": "controls boot mode and ROM UART messages",
+        "quote": "GPIO26, GPIO27, and GPIO28 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c5_datasheet_en.pdf"
+      },
+      "GP28": {
+        "kind": "boot",
+        "does": "selects normal boot or download mode after reset",
+        "quote": "GPIO26, GPIO27, and GPIO28 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c5_datasheet_en.pdf"
+      }
+    }
+  },
+  "esp32-c61": {
+    "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c61_datasheet_en.pdf",
+    "quote": "The chip allows for configuring the following boot parameters through strapping-pins and eFuse parameter at power-up or a hardware reset",
+    "pins": {
+      "GP3": {
+        "kind": "boot",
+        "does": "MTMS strapping pin controlling SDIO clock edges",
+        "quote": "The strapping pin MTMS and MTDI can be used to decide on which clock edge to sample signals and drive output lines.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c61_datasheet_en.pdf"
+      },
+      "GP4": {
+        "kind": "boot",
+        "does": "MTDI strapping pin controlling SDIO clock edges",
+        "quote": "The strapping pin MTMS and MTDI can be used to decide on which clock edge to sample signals and drive output lines.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c61_datasheet_en.pdf"
+      },
+      "GP7": {
+        "kind": "boot",
+        "does": "selects JTAG signal source during early boot",
+        "quote": "The strapping pin GPIO7 can be used to control the source of JTAG signals during the early boot process.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c61_datasheet_en.pdf"
+      },
+      "GP8": {
+        "kind": "boot",
+        "does": "controls download boot mode and ROM UART messages",
+        "quote": "GPIO8 and GPIO9 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c61_datasheet_en.pdf"
+      },
+      "GP9": {
+        "kind": "boot",
+        "does": "selects normal boot or download mode after reset",
+        "quote": "GPIO8 and GPIO9 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c61_datasheet_en.pdf"
+      },
+      "GP10": {
+        "kind": "serial",
+        "does": "UART0 receive pin for serial flashing",
+        "quote": "The transmit and receive signals (U0TXD and U0RXD) for UART0 can be multiplexed with GPIO10 and GPIO11",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c61_datasheet_en.pdf"
+      },
+      "GP11": {
+        "kind": "serial",
+        "does": "UART0 transmit pin for serial flashing and boot messages",
+        "quote": "The transmit and receive signals (U0TXD and U0RXD) for UART0 can be multiplexed with GPIO10 and GPIO11",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c61_datasheet_en.pdf"
+      },
+      "GP12": {
+        "kind": "usb",
+        "does": "USB D- pin for built-in USB Serial/JTAG flashing",
+        "quote": "The pins for the USB Serial/JTAG Controller are multiplexed with GPIO12 ~ GPIO13 via IO MUX.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c61_datasheet_en.pdf"
+      },
+      "GP13": {
+        "kind": "usb",
+        "does": "USB D+ pin for built-in USB Serial/JTAG flashing",
+        "quote": "The pins for the USB Serial/JTAG Controller are multiplexed with GPIO12 ~ GPIO13 via IO MUX.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-c61_datasheet_en.pdf"
+      }
+    }
+  },
+  "esp32-c2": {
+    "source": "https://www.espressif.com/sites/default/files/documentation/esp8684_datasheet_en.pdf",
+    "quote": "The chip allows for configuring the following boot parameters through strapping pins and eFuse parameters at power-up or a hardware reset",
+    "pins": {
+      "GP8": {
+        "kind": "boot",
+        "does": "controls download boot mode and ROM UART messages",
+        "quote": "GPIO8 and GPIO9 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp8684_datasheet_en.pdf"
+      },
+      "GP9": {
+        "kind": "boot",
+        "does": "selects normal boot or download mode after reset",
+        "quote": "GPIO8 and GPIO9 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp8684_datasheet_en.pdf"
+      },
+      "GP19": {
+        "kind": "serial",
+        "does": "UART0 receive pin for serial flashing",
+        "quote": "19 GPIO19 U0RXD I1 GPIO19 I/O/T",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp8684_datasheet_en.pdf"
+      },
+      "GP20": {
+        "kind": "serial",
+        "does": "UART0 transmit pin for serial flashing and boot messages",
+        "quote": "20 GPIO20 U0TXD O GPIO20 I/O/T",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp8684_datasheet_en.pdf"
+      }
+    }
+  },
+  "esp32-h2": {
+    "source": "https://www.espressif.com/sites/default/files/documentation/esp32-h2_datasheet_en.pdf",
+    "quote": "The chip allows for configuring the following boot parameters through strapping pins, eFuse bits, and registers at power-up or a hardware reset",
+    "pins": {
+      "GP8": {
+        "kind": "boot",
+        "does": "controls download boot mode and ROM UART messages",
+        "quote": "GPIO8 and GPIO9 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-h2_datasheet_en.pdf"
+      },
+      "GP9": {
+        "kind": "boot",
+        "does": "selects normal boot or download mode after reset",
+        "quote": "GPIO8 and GPIO9 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-h2_datasheet_en.pdf"
+      },
+      "GP23": {
+        "kind": "serial",
+        "does": "UART0 receive pin for serial flashing",
+        "quote": "22 GPIO23 U0RXD I1 GPIO23 I/O/T FSPICS1 O/T",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-h2_datasheet_en.pdf"
+      },
+      "GP24": {
+        "kind": "serial",
+        "does": "UART0 transmit pin for serial flashing and boot messages",
+        "quote": "23 GPIO24 U0TXD O GPIO24 I/O/T FSPICS2 O/T",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-h2_datasheet_en.pdf"
+      },
+      "GP25": {
+        "kind": "boot",
+        "does": "selects JTAG signal source during early boot",
+        "quote": "The strapping pin GPIO25 can be used to control the source of JTAG signals during the early boot process.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-h2_datasheet_en.pdf"
+      },
+      "GP26": {
+        "kind": "usb",
+        "does": "USB D- pin for built-in USB Serial/JTAG flashing",
+        "quote": "The pins USB_D+ and USB_D- for the USB Serial/JTAG Controller are multiplexed with GPIO26 ~ GPIO27",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-h2_datasheet_en.pdf"
+      },
+      "GP27": {
+        "kind": "usb",
+        "does": "USB D+ pin for built-in USB Serial/JTAG flashing",
+        "quote": "The pins USB_D+ and USB_D- for the USB Serial/JTAG Controller are multiplexed with GPIO26 ~ GPIO27",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-h2_datasheet_en.pdf"
+      }
+    }
+  },
+  "esp32-p4": {
+    "source": "https://www.espressif.com/sites/default/files/documentation/esp32-p4_datasheet_en.pdf",
+    "quote": "The chip allows for configuring the following boot parameters through strapping pins and eFuse parameter at power-up or a hardware reset",
+    "pins": {
+      "GP24": {
+        "kind": "usb",
+        "does": "USB D- pin for built-in USB Serial/JTAG flashing",
+        "quote": "GPIO24, GPIO25 : USB Serial/JTAG interface.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-p4_datasheet_en.pdf"
+      },
+      "GP25": {
+        "kind": "usb",
+        "does": "USB D+ pin for built-in USB Serial/JTAG flashing",
+        "quote": "GPIO24, GPIO25 : USB Serial/JTAG interface.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-p4_datasheet_en.pdf"
+      },
+      "GP34": {
+        "kind": "boot",
+        "does": "selects JTAG signal source during early boot",
+        "quote": "The strapping pin GPIO34 can be used to control the source of JTAG signals during the early boot process.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-p4_datasheet_en.pdf"
+      },
+      "GP35": {
+        "kind": "boot",
+        "does": "selects normal boot or download mode after reset",
+        "quote": "GPIO35–GPIO38 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-p4_datasheet_en.pdf"
+      },
+      "GP36": {
+        "kind": "boot",
+        "does": "controls download boot mode and ROM UART messages",
+        "quote": "GPIO35–GPIO38 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-p4_datasheet_en.pdf"
+      },
+      "GP37": {
+        "kind": "boot",
+        "does": "boot strapping pin and UART0 transmit for serial flashing",
+        "quote": "GPIO35–GPIO38 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-p4_datasheet_en.pdf"
+      },
+      "GP38": {
+        "kind": "boot",
+        "does": "boot strapping pin and UART0 receive for serial flashing",
+        "quote": "GPIO35–GPIO38 control the boot mode after the reset is released.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/esp32-p4_datasheet_en.pdf"
+      }
+    }
+  },
+  "esp8266": {
+    "source": "https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf",
+    "quote": "GPIO2, GPIO0, and MTDO are used to select booting mode and the SDIO mode;",
+    "pins": {
+      "GP0": {
+        "kind": "boot",
+        "does": "selects boot mode at start-up",
+        "quote": "GPIO2, GPIO0, and MTDO are used to select booting mode and the SDIO mode;",
+        "source": "https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf"
+      },
+      "GP1": {
+        "kind": "boot",
+        "does": "must not be pulled low at power-up; UART0 TX",
+        "quote": "U0TXD should not be pulled externally to a low logic level during the powering-up.",
+        "source": "https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf"
+      },
+      "GP2": {
+        "kind": "boot",
+        "does": "selects boot mode at start-up and UART TX during flashing",
+        "quote": "GPIO2, GPIO0, and MTDO are used to select booting mode and the SDIO mode;",
+        "source": "https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf"
+      },
+      "GP3": {
+        "kind": "serial",
+        "does": "UART0 receive pin during flash programming",
+        "quote": "UART Rx during flash programming; GPIO3",
+        "source": "https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf"
+      },
+      "GP15": {
+        "kind": "boot",
+        "does": "MTDO pin selecting boot mode and SDIO mode at start-up",
+        "quote": "GPIO2, GPIO0, and MTDO are used to select booting mode and the SDIO mode;",
+        "source": "https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf"
+      }
+    }
+  },
+  "rp2040": {
+    "source": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
+    "quote": "Check if SPI CS pin is tied low (“bootrom button”), and skip flash boot if so.",
+    "pins": {}
+  },
+  "rp2350": {
+    "source": "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf",
+    "quote": "The QSPI CSn pin being driven low externally (to select BOOTSEL)",
+    "pins": {}
+  },
+  "atmega328p": {
+    "source": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/ATmega48A-PA-88A-PA-168A-PA-328-P-DS-DS40002061B.pdf",
+    "quote": "When the BOOTRST Fuse is programmed, the device will jump to the Boot Loader address at reset",
+    "pins": {}
+  },
+  "attiny85": {
+    "source": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf",
+    "quote": "Both the Flash and EEPROM memory arrays can be programmed using the serial SPI bus while RESET is pulled to GND.",
+    "pins": {
+      "D0": {
+        "kind": "serial",
+        "does": "PB0 MOSI serial data input for SPI flash programming",
+        "quote": "MOSI PB0 I Serial Data in",
+        "source": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf"
+      },
+      "D1": {
+        "kind": "serial",
+        "does": "PB1 MISO serial data output for SPI flash programming",
+        "quote": "MISO PB1 O Serial Data out",
+        "source": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf"
+      },
+      "D2": {
+        "kind": "serial",
+        "does": "PB2 SCK serial clock input for SPI flash programming",
+        "quote": "SCK PB2 I Serial Clock",
+        "source": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf"
+      }
+    }
+  },
+  "atmega32u4": {
+    "source": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf",
+    "quote": "HWB allows to execute the bootloader section after reset when tied to ground during external reset pulse.",
+    "pins": {
+      "PE2": {
+        "kind": "boot",
+        "does": "forces bootloader execution when pulled low at reset",
+        "quote": "HWB allows to execute the bootloader section after reset when tied to ground during external reset pulse.",
+        "source": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf"
+      }
+    }
+  },
+  "rpi-gpio": {
+    "source": "https://raw.githubusercontent.com/raspberrypi/hats/master/designguide.md",
+    "quote": "GPIO0 (ID_SD) and GPIO1 (ID_SC) will be switched to ALT0 (I2C-0) mode and probed for an EEPROM at boot time.",
+    "pins": {
+      "GP0": {
+        "kind": "boot",
+        "does": "probed at boot for HAT ID EEPROM (I2C-0 SDA)",
+        "quote": "GPIO0 (ID_SD) and GPIO1 (ID_SC) will be switched to ALT0 (I2C-0) mode and probed for an EEPROM at boot time.",
+        "source": "https://raw.githubusercontent.com/raspberrypi/hats/master/designguide.md"
+      },
+      "GP1": {
+        "kind": "boot",
+        "does": "probed at boot for HAT ID EEPROM (I2C-0 SCL)",
+        "quote": "GPIO0 (ID_SD) and GPIO1 (ID_SC) will be switched to ALT0 (I2C-0) mode and probed for an EEPROM at boot time.",
+        "source": "https://raw.githubusercontent.com/raspberrypi/hats/master/designguide.md"
+      }
+    }
+  }
+}

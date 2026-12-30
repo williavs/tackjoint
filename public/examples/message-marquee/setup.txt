@@ -1,0 +1,36 @@
+# Message marquee: four 8x8 light matrices in a row, a speed knob, two buttons and a beeper
+add pw-max7219-matrix --id m1 --label "Matrix 1" --raised 2.5
+add pw-max7219-matrix --id m2 --label "Matrix 2" --raised 2.5
+add pw-max7219-matrix --id m3 --label "Matrix 3" --raised 2.5
+add pw-max7219-matrix --id m4 --label "Matrix 4" --raised 2.5
+add pw-rpi-pico --id u1
+add pw-rv09-pot --id knob --label "Speed knob" --value 10k
+add kc-sw-push-6mm --id msg --label "Next message"
+add kc-sw-push-6mm --id mode --label "Mode"
+add pw-buzzer-passive --id bz --label Beeper
+add kc-cp-radial-d6-3mm-p2-5 --id c1 --value 100uF
+# connections: one shared clock and data line, one select line per matrix
+connect 5V u1.VBUS m1.VCC m2.VCC m3.VCC m4.VCC c1.+
+connect GND u1.GND m1.GND m2.GND m3.GND m4.GND c1.- knob.3 msg.2 mode.2 bz.-
+connect 3V3 u1.3V3 knob.1
+connect CLK u1.GP2 m1.CLK m2.CLK m3.CLK m4.CLK
+connect DIN u1.GP3 m1.DIN m2.DIN m3.DIN m4.DIN
+connect CS1 u1.GP5 m1.CS
+connect CS2 u1.GP6 m2.CS
+connect CS3 u1.GP7 m3.CS
+connect CS4 u1.GP8 m4.CS
+connect SPEED u1.GP26 knob.W
+connect BTN_MSG u1.GP14 msg.1
+connect BTN_MODE u1.GP15 mode.1
+connect BEEP u1.GP16 bz.+
+# placement: matrices edge to edge along the top, controls along the bottom, controller on the back
+place m1 06H
+place m2 19H
+place m3 32H
+place m4 45H
+place knob 04A
+place msg 40D
+place mode 46D
+place bz 30C
+place u1 02R --side back --rot 90
+place c1 auto

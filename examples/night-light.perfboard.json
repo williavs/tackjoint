@@ -1,0 +1,708 @@
+{
+  "format": "perfboard-project",
+  "v": 1,
+  "id": "night-light",
+  "name": "Night light",
+  "board": {
+    "cols": 18,
+    "rows": 24,
+    "pitch_mm": 2.54,
+    "colLabels": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "rowLabels": [
+      "X",
+      "W",
+      "V",
+      "U",
+      "T",
+      "S",
+      "R",
+      "Q",
+      "P",
+      "O",
+      "N",
+      "M",
+      "L",
+      "K",
+      "J",
+      "I",
+      "H",
+      "G",
+      "F",
+      "E",
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "size_mm": [
+      50,
+      70
+    ],
+    "thickness_mm": 1.6,
+    "pads": "both",
+    "silkscreen": "both",
+    "flip": "page",
+    "plated": true
+  },
+  "parts": {
+    "u1": {
+      "label": "Arduino Nano",
+      "kind": "onboard",
+      "w": 7,
+      "h": 15,
+      "color": "#1b1f24",
+      "pins": [
+        [
+          0,
+          0,
+          "D1/TX"
+        ],
+        [
+          0,
+          1,
+          "D0/RX"
+        ],
+        [
+          0,
+          2,
+          "RESET"
+        ],
+        [
+          0,
+          3,
+          "GND"
+        ],
+        [
+          0,
+          4,
+          "D2"
+        ],
+        [
+          0,
+          5,
+          "D3"
+        ],
+        [
+          0,
+          6,
+          "D4"
+        ],
+        [
+          0,
+          7,
+          "D5"
+        ],
+        [
+          0,
+          8,
+          "D6"
+        ],
+        [
+          0,
+          9,
+          "D7"
+        ],
+        [
+          0,
+          10,
+          "D8"
+        ],
+        [
+          0,
+          11,
+          "D9"
+        ],
+        [
+          0,
+          12,
+          "D10"
+        ],
+        [
+          0,
+          13,
+          "D11/MOSI"
+        ],
+        [
+          0,
+          14,
+          "D12/MISO"
+        ],
+        [
+          6,
+          0,
+          "VIN"
+        ],
+        [
+          6,
+          1,
+          "GND 2"
+        ],
+        [
+          6,
+          2,
+          "RESET 2"
+        ],
+        [
+          6,
+          3,
+          "5V"
+        ],
+        [
+          6,
+          4,
+          "A7"
+        ],
+        [
+          6,
+          5,
+          "A6"
+        ],
+        [
+          6,
+          6,
+          "A5"
+        ],
+        [
+          6,
+          7,
+          "A4"
+        ],
+        [
+          6,
+          8,
+          "A3"
+        ],
+        [
+          6,
+          9,
+          "A2"
+        ],
+        [
+          6,
+          10,
+          "A1"
+        ],
+        [
+          6,
+          11,
+          "A0"
+        ],
+        [
+          6,
+          12,
+          "AREF"
+        ],
+        [
+          6,
+          13,
+          "3V3"
+        ],
+        [
+          6,
+          14,
+          "D13/SCK"
+        ]
+      ],
+      "size_mm": [
+        17.78,
+        43.2,
+        3
+      ],
+      "pin1_at_mm": [
+        -7.62,
+        17.79
+      ],
+      "guess": true,
+      "joined": [
+        [
+          "GND",
+          "GND 2"
+        ],
+        [
+          "RESET",
+          "RESET 2"
+        ]
+      ],
+      "credit": {
+        "name": "Fritzing Parts Library (core)",
+        "licence": "CC BY-SA 3.0"
+      },
+      "source": "fz-arduino-nano3-fix"
+    },
+    "r1": {
+      "label": "Resistor 330",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "color": "#26204a",
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "led1": {
+      "label": "LED 5 mm",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "color": "#1d3b53",
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        5.4,
+        5.8,
+        11.6
+      ],
+      "pin1_at_mm": [
+        -1.47,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D5.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-led-d5-0mm"
+    },
+    "sw1": {
+      "label": "Push button 6 x 6 mm",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "color": "#4a2535",
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "c1": {
+      "label": "Electrolytic capacitor 100 uF",
+      "kind": "onboard",
+      "w": 3,
+      "h": 1,
+      "color": "#3d2b1f",
+      "pins": [
+        [
+          0,
+          0,
+          "+"
+        ],
+        [
+          2,
+          0,
+          "-"
+        ]
+      ],
+      "size_mm": [
+        10,
+        10,
+        10
+      ],
+      "pin1_at_mm": [
+        -2.5,
+        0
+      ],
+      "guess": true,
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Capacitor_THT.3dshapes%2FCP_Radial_D10.0mm_P5.00mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-cp-radial-d10-0mm-p5"
+    },
+    "j1": {
+      "label": "Pin header 1 x 2",
+      "kind": "onboard",
+      "w": 1,
+      "h": 2,
+      "color": "#263d36",
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          0,
+          1,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        2.54,
+        5.08,
+        8.54
+      ],
+      "pin1_at_mm": [
+        0,
+        1.27
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Connector_PinHeader_2.54mm.3dshapes%2FPinHeader_1x02_P2.54mm_Vertical.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-1x02-p2-54mm-vertical"
+    },
+    "slide": {
+      "label": "Slide switch",
+      "kind": "offboard",
+      "pins": [
+        "1",
+        "2"
+      ]
+    }
+  },
+  "nets": {
+    "D3_R1": [
+      "u1.D3",
+      "r1.2"
+    ],
+    "R1_LED": [
+      "r1.1",
+      "led1.A"
+    ],
+    "GND": [
+      "led1.K",
+      "u1.GND",
+      "sw1.2b",
+      "c1.-",
+      "j1.2"
+    ],
+    "BTN": [
+      "u1.D2",
+      "sw1.1b"
+    ],
+    "VIN_SW": [
+      "u1.VIN",
+      "c1.+",
+      "slide.2"
+    ],
+    "PWR_IN": [
+      "j1.1",
+      "slide.1"
+    ]
+  },
+  "layout": {
+    "placed": {
+      "u1": {
+        "side": "front",
+        "col": "07",
+        "row": "T",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "r1": {
+        "side": "front",
+        "col": "02",
+        "row": "O",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "led1": {
+        "side": "front",
+        "col": "02",
+        "row": "K",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "sw1": {
+        "side": "front",
+        "col": "02",
+        "row": "T",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "c1": {
+        "side": "front",
+        "col": "15",
+        "row": "O",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "j1": {
+        "side": "front",
+        "col": "16",
+        "row": "T",
+        "rot": 0,
+        "pin1_checked": "yes"
+      }
+    },
+    "wires": [
+      {
+        "id": "w1",
+        "a": "07O",
+        "b": "06O",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "w2",
+        "a": "02O",
+        "b": "03K",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "03O"
+        ]
+      },
+      {
+        "id": "w3",
+        "a": "02K",
+        "b": "02R",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "01K",
+          "01R"
+        ]
+      },
+      {
+        "id": "w4",
+        "a": "05R",
+        "b": "07Q",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "06R",
+          "06Q"
+        ]
+      },
+      {
+        "id": "w5",
+        "a": "16S",
+        "b": "13S",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "w6",
+        "a": "17O",
+        "b": "16S",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "17S"
+        ]
+      },
+      {
+        "id": "w7",
+        "a": "15O",
+        "b": "14R",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "14O"
+        ]
+      },
+      {
+        "id": "w8",
+        "a": "14R",
+        "b": "14T",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "w9",
+        "a": "14T",
+        "b": "13T",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "w10",
+        "a": "05T",
+        "b": "07P",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "06T",
+          "06P"
+        ]
+      },
+      {
+        "id": "w11",
+        "a": "16T",
+        "b": "slide.1",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "w12",
+        "a": "13T",
+        "b": "slide.2",
+        "side": "back",
+        "kind": "jumper"
+      }
+    ]
+  },
+  "updated": "2026-12-28T08:26:16.872Z"
+}

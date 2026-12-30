@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources and licences</title>
+<style>body{font:16px/1.55 system-ui,sans-serif;color:#2f3437;background:#fbfbfa;max-width:860px;margin:40px auto;padding:0 20px}
+h1{font-size:28px}h2{font-size:19px;margin-top:36px}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border-bottom:1px solid #eaeaea;padding:8px 10px 8px 0;text-align:left;vertical-align:top}a{color:#1f6c9f}small{color:#787774}</style></head><body>
+<h1>Sources and licences</h1>
+<p>Tackjoint is free software, built on open-source code and open part libraries. Everything it ships is listed here with its licence and where to get the source.</p>
+
+<h2>Source code of this site</h2>
+<p>Copyright (C) 2026 the Tackjoint authors. This program is free software: you can redistribute it and/or modify it under the terms of the <a href="licences/GPL-3.0.txt">GNU General Public License</a>, version 3 or any later version. It comes with no warranty.</p>
+<p><a href="source/tackjoint-source.tar.gz">Download the complete source of this build</a> <small>(present on the published site; libraries are fetched by the lockfile inside it).</small></p>
+
+<h2>Software inside</h2>
+<table><tr><th>What</th><th>Version</th><th>Licence</th><th>Source</th></tr>
+<tr><td>three.js</td><td>0.187.0</td><td><a href="licences/three-LICENSE.txt">MIT</a></td><td><a href="https://github.com/mrdoob/three.js">source</a></td></tr>
+<tr><td>avr8js</td><td>0.21.1</td><td><a href="licences/avr8js-LICENSE.txt">MIT</a></td><td><a href="https://github.com/wokwi/avr8js">source</a></td></tr>
+<tr><td>Manifold</td><td>3.5.5</td><td><a href="licences/manifold-3d-LICENSE.txt">Apache-2.0</a></td><td><a href="https://github.com/elalish/manifold">source</a></td></tr>
+<tr><td>occt-import-js</td><td>0.0.23</td><td><a href="licences/occt-import-js-LICENSE.txt">LGPL-2.1</a></td><td><a href="https://github.com/kovacsv/occt-import-js">source</a></td></tr>
+<tr><td>Open CASCADE Technology (inside occt-import-js)</td><td></td><td>LGPL-2.1 with the Open CASCADE exception</td><td><a href="https://github.com/Open-Cascade-SAS/OCCT">source</a></td></tr>
+<tr><td>shellsmith (case shapes)</td><td>8c3a310</td><td><a href="licences/shellsmith-LICENSE.txt">GPL-3.0-or-later</a></td><td><a href="https://github.com/williavs/shellsmith/tree/8c3a310">source</a></td></tr>
+<tr><td>QMK Firmware (keyboard layout data inside shellsmith)</td><td></td><td>GPL-2.0-or-later</td><td><a href="https://github.com/qmk/qmk_firmware">source</a></td></tr>
+<tr><td>Perfwright (circuit simulator, hook-up rules, part shapes)</td><td>677d2c10fd</td><td><a href="licences/perfwright-LICENSE.txt">Apache-2.0</a>, <a href="licences/perfwright-NOTICE.txt">NOTICE</a>, <a href="licences/perfwright-THIRD_PARTY_NOTICES.txt">THIRD_PARTY_NOTICES</a></td><td><a href="https://github.com/cvcvka5/perfwright-app/tree/677d2c10fd369651ceafe4df4188b35abbe24e62">source</a></td></tr>
+<tr><td>Espressif esp-emulator (ESP32 chips; contains Espressif chip ROM code, shipped unchanged)</td><td>1.6.0</td><td><a href="licences/esp-emulator-LICENSE.txt">Apache-2.0</a></td><td><a href="https://github.com/espressif/esp-emulator/releases/tag/v1.6.0">source</a></td></tr>
+</table>
+<p><small>occt-import-js is shipped as its own separate file, so it can be swapped for a modified build.</small></p>
+
+<h2>Parts list (1338 parts)</h2>
+<table><tr><th>From</th><th>Parts</th><th>Licence</th></tr>
+<tr><td><a href="https://gitlab.com/kicad/libraries/kicad-footprints">KiCad Official Footprints and 3D Libraries</a></td><td>384</td><td>CC BY-SA 4.0 (electronic designs exempt)</td></tr>
+<tr><td><a href="https://github.com/adafruit/Fritzing-Library">Adafruit Fritzing Library</a></td><td>232</td><td>CC BY-SA 3.0</td></tr>
+<tr><td><a href="https://github.com/fritzing/fritzing-parts">Fritzing Parts Library (core)</a></td><td>86</td><td>CC BY-SA 3.0</td></tr>
+<tr><td><a href="https://github.com/adafruit/Adafruit_CAD_Parts">Adafruit Fritzing Library + Adafruit CAD Parts</a></td><td>223</td><td>CC BY-SA 3.0 (pins/outline) + MIT (3D height)</td></tr>
+<tr><td><a href="https://github.com/cvcvka5/perfwright-app">Perfwright</a></td><td>284</td><td>Apache-2.0</td></tr>
+<tr><td><a href="https://github.com/medinstech/perfboard-studio">medinstech Perfboard Studio (via Perfwright)</a></td><td>115</td><td>Apache-2.0</td></tr>
+<tr><td>Read off a real board</td><td>1</td><td>CC0-1.0</td></tr>
+<tr><td>Maker datasheets and open footprints (sizes only)</td><td>13</td><td>Dimensions only (facts); no drawings, text or models copied</td></tr>
+</table>
+<p>The combined parts list, the 269 board pictures and the 382 3D models are adapted from these libraries and offered under the same share-alike terms (CC BY-SA 4.0 for the combined list and the models). Exact upstream commits, authors and what was changed, for every source including the board pictures: <a href="shelf-LICENSE.md">shelf-LICENSE.md</a>.</p>
+<p>One board picture (ESP32-C3-DevKitM-1) comes from mkjanke/Fritzing-Parts under GPL-3.0. Its original file: <a href="licences/sources/ESP32-C3-DevKitM-1.fzpz">licences/sources/ESP32-C3-DevKitM-1.fzpz</a>.</p>
+
+<h2>Example firmware</h2>
+<p><a href="examples/pocket-arcade/pocket-arcade.bin">pocket-arcade.bin</a> is compiled from <a href="examples/pocket-arcade/pocket-arcade.ino">pocket-arcade.ino</a>, which ships beside it, with: <a href="https://github.com/espressif/arduino-esp32/tree/3.3.11">Arduino core for ESP32</a> 3.3.11 (LGPL-2.1), <a href="https://github.com/espressif/esp-idf/tree/v5.5.5">ESP-IDF (inside the core)</a> v5.5.5 (Apache-2.0), <a href="https://github.com/adafruit/Adafruit-GFX-Library">Adafruit GFX Library</a> (BSD-2-Clause). The other examples ship as source only.</p>
+
+<h2>Licence texts</h2>
+<p><a href="licences/GPL-3.0.txt">GPL-3.0</a> · <a href="licences/three-LICENSE.txt">three-LICENSE</a> · <a href="licences/avr8js-LICENSE.txt">avr8js-LICENSE</a> · <a href="licences/manifold-3d-LICENSE.txt">manifold-3d-LICENSE</a> · <a href="licences/occt-import-js-LICENSE.txt">occt-import-js-LICENSE</a> · <a href="licences/shellsmith-LICENSE.txt">shellsmith-LICENSE</a> · <a href="licences/perfwright-LICENSE.txt">perfwright-LICENSE</a> · <a href="licences/perfwright-NOTICE.txt">perfwright-NOTICE</a> · <a href="licences/perfwright-THIRD_PARTY_NOTICES.txt">perfwright-THIRD_PARTY_NOTICES</a> · <a href="licences/esp-emulator-LICENSE.txt">esp-emulator-LICENSE</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode">CC BY-SA 4.0</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/legalcode">CC BY-SA 3.0</a></p>
+</body></html>

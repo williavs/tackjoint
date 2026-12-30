@@ -1,0 +1,1699 @@
+{
+  "format": "perfboard-project",
+  "v": 1,
+  "id": "b_0722a7d297",
+  "name": "Pocket arcade",
+  "board": {
+    "cols": 26,
+    "rows": 31,
+    "pitch_mm": 2.54,
+    "colLabels": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "rowLabels": [
+      "AE",
+      "AD",
+      "AC",
+      "AB",
+      "AA",
+      "Z",
+      "Y",
+      "X",
+      "W",
+      "V",
+      "U",
+      "T",
+      "S",
+      "R",
+      "Q",
+      "P",
+      "O",
+      "N",
+      "M",
+      "L",
+      "K",
+      "J",
+      "I",
+      "H",
+      "G",
+      "F",
+      "E",
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "size_mm": [
+      70,
+      90
+    ],
+    "thickness_mm": 1.6,
+    "pads": "both",
+    "silkscreen": "both",
+    "flip": "page",
+    "plated": true
+  },
+  "parts": {
+    "tft": {
+      "label": "Screen 1.8in",
+      "kind": "onboard",
+      "w": 8,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "VCC"
+        ],
+        [
+          1,
+          0,
+          "GND"
+        ],
+        [
+          2,
+          0,
+          "CS"
+        ],
+        [
+          3,
+          0,
+          "RESET"
+        ],
+        [
+          4,
+          0,
+          "A0"
+        ],
+        [
+          5,
+          0,
+          "SDA"
+        ],
+        [
+          6,
+          0,
+          "SCK"
+        ],
+        [
+          7,
+          0,
+          "LED"
+        ]
+      ],
+      "size_mm": [
+        35,
+        56,
+        8.5
+      ],
+      "pin1_at_mm": [
+        -8.89,
+        -25.46
+      ],
+      "standoff_mm": 8.5,
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-st7735-tft-18"
+    },
+    "u1": {
+      "label": "ESP32-S3 SuperMini (HW-747)",
+      "kind": "onboard",
+      "w": 7,
+      "h": 9,
+      "pins": [
+        [
+          0,
+          0,
+          "5V"
+        ],
+        [
+          0,
+          1,
+          "GND"
+        ],
+        [
+          0,
+          2,
+          "3V3"
+        ],
+        [
+          0,
+          3,
+          "IO13"
+        ],
+        [
+          0,
+          4,
+          "IO12"
+        ],
+        [
+          0,
+          5,
+          "IO11"
+        ],
+        [
+          0,
+          6,
+          "IO10"
+        ],
+        [
+          0,
+          7,
+          "IO9"
+        ],
+        [
+          0,
+          8,
+          "IO8"
+        ],
+        [
+          6,
+          0,
+          "TX"
+        ],
+        [
+          6,
+          1,
+          "RX"
+        ],
+        [
+          6,
+          2,
+          "IO1"
+        ],
+        [
+          6,
+          3,
+          "IO2"
+        ],
+        [
+          6,
+          4,
+          "IO3"
+        ],
+        [
+          6,
+          5,
+          "IO4"
+        ],
+        [
+          6,
+          6,
+          "IO5"
+        ],
+        [
+          6,
+          7,
+          "IO6"
+        ],
+        [
+          6,
+          8,
+          "IO7"
+        ]
+      ],
+      "size_mm": [
+        18,
+        22.6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -7.62,
+        10.16
+      ],
+      "standoff_mm": 2.5,
+      "check": true,
+      "credit": {
+        "name": "Read off a real board",
+        "licence": "CC0-1.0"
+      },
+      "source": "real-esp32-s3-supermini-hw747"
+    },
+    "amp": {
+      "label": "Amplifier",
+      "kind": "onboard",
+      "w": 7,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "Vin"
+        ],
+        [
+          -1,
+          0,
+          "GND"
+        ],
+        [
+          -2,
+          0,
+          "SD"
+        ],
+        [
+          -3,
+          0,
+          "GAIN"
+        ],
+        [
+          -4,
+          0,
+          "DIN"
+        ],
+        [
+          -5,
+          0,
+          "BCLK"
+        ],
+        [
+          -6,
+          0,
+          "LRC"
+        ]
+      ],
+      "size_mm": [
+        19.4,
+        17.8,
+        8.5
+      ],
+      "pin1_at_mm": [
+        7.62,
+        -6.36
+      ],
+      "standoff_mm": 2.5,
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-adafruit-max98357"
+    },
+    "ampout": {
+      "label": "Speaker terminals",
+      "kind": "offboard",
+      "pins": [
+        "+",
+        "-"
+      ],
+      "pads_of": "amp"
+    },
+    "spk": {
+      "label": "Speaker 28mm 8 ohm",
+      "kind": "offboard",
+      "pins": [
+        "1",
+        "2"
+      ],
+      "source": "pw-speaker-8r",
+      "size_mm": [
+        28,
+        28,
+        5
+      ],
+      "glued": {
+        "side": "back",
+        "at": "12O"
+      }
+    },
+    "up": {
+      "label": "Up",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "down": {
+      "label": "Down",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "left": {
+      "label": "Left",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "right": {
+      "label": "Right",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "btnA": {
+      "label": "A",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "btnB": {
+      "label": "B",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "rpu": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "10k",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "rup": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "2.2k",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "rdn": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "4.7k",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "rlt": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "10k",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "led": {
+      "label": "Status light",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        3.4,
+        3.8,
+        8.3
+      ],
+      "pin1_at_mm": [
+        -1.47,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D3.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "red",
+      "source": "kc-led-d3-0mm"
+    },
+    "rled": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "330",
+      "source": "kc-r-axial-din0207-l6-3m"
+    }
+  },
+  "nets": {
+    "5V": [
+      "u1.5V",
+      "amp.Vin",
+      "tft.VCC"
+    ],
+    "3V3": [
+      "u1.3V3",
+      "tft.RESET",
+      "tft.LED",
+      "rpu.1"
+    ],
+    "GND": [
+      "u1.GND",
+      "amp.GND",
+      "tft.GND",
+      "up.2",
+      "down.2",
+      "left.2",
+      "right.2",
+      "btnA.2",
+      "btnB.2",
+      "led.K"
+    ],
+    "TFT_SCK": [
+      "u1.IO12",
+      "tft.SCK"
+    ],
+    "TFT_MOSI": [
+      "u1.IO11",
+      "tft.SDA"
+    ],
+    "TFT_CS": [
+      "u1.IO10",
+      "tft.CS"
+    ],
+    "TFT_DC": [
+      "u1.IO9",
+      "tft.A0"
+    ],
+    "I2S_BCLK": [
+      "u1.IO5",
+      "amp.BCLK"
+    ],
+    "I2S_LRC": [
+      "u1.IO6",
+      "amp.LRC"
+    ],
+    "I2S_DIN": [
+      "u1.IO7",
+      "amp.DIN"
+    ],
+    "PAD": [
+      "u1.IO1",
+      "rpu.2",
+      "right.1",
+      "rup.1",
+      "rdn.1",
+      "rlt.1"
+    ],
+    "PAD_UP": [
+      "rup.2",
+      "up.1"
+    ],
+    "PAD_DOWN": [
+      "rdn.2",
+      "down.1"
+    ],
+    "PAD_LEFT": [
+      "rlt.2",
+      "left.1"
+    ],
+    "BTN_A": [
+      "u1.IO4",
+      "btnA.1"
+    ],
+    "BTN_B": [
+      "u1.IO8",
+      "btnB.1"
+    ],
+    "LED_DRIVE": [
+      "u1.IO13",
+      "rled.1"
+    ],
+    "LED_A": [
+      "rled.2",
+      "led.A"
+    ],
+    "SPK_P": [
+      "ampout.+",
+      "spk.1"
+    ],
+    "SPK_N": [
+      "ampout.-",
+      "spk.2"
+    ]
+  },
+  "layout": {
+    "placed": {
+      "tft": {
+        "side": "front",
+        "col": "10",
+        "row": "I",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "up": {
+        "side": "front",
+        "col": "06",
+        "row": "G",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "down": {
+        "side": "front",
+        "col": "06",
+        "row": "C",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "left": {
+        "side": "front",
+        "col": "02",
+        "row": "E",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "right": {
+        "side": "front",
+        "col": "10",
+        "row": "E",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "btnB": {
+        "side": "front",
+        "col": "16",
+        "row": "D",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "btnA": {
+        "side": "front",
+        "col": "21",
+        "row": "F",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "led": {
+        "side": "front",
+        "col": "03",
+        "row": "R",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "u1": {
+        "side": "back",
+        "col": "09",
+        "row": "AC",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "amp": {
+        "side": "back",
+        "col": "19",
+        "row": "V",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "rpu": {
+        "side": "back",
+        "col": "13",
+        "row": "H",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "rup": {
+        "side": "back",
+        "col": "08",
+        "row": "H",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "rdn": {
+        "side": "back",
+        "col": "11",
+        "row": "F",
+        "rot": 90,
+        "pin1_checked": "yes"
+      },
+      "rlt": {
+        "side": "back",
+        "col": "06",
+        "row": "J",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "rled": {
+        "side": "back",
+        "col": "06",
+        "row": "S",
+        "rot": 0,
+        "pin1_checked": "yes"
+      }
+    },
+    "wires": [
+      {
+        "id": "aw1",
+        "a": "02S",
+        "b": "02P",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw2",
+        "a": "02P",
+        "b": "04R",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw3",
+        "a": "04H",
+        "b": "05G",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw4",
+        "a": "05G",
+        "b": "06G",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw5",
+        "a": "02J",
+        "b": "02F",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw6",
+        "a": "02F",
+        "b": "02E",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw7",
+        "a": "11B",
+        "b": "10B",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw8",
+        "a": "10B",
+        "b": "06C",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw9",
+        "a": "09Z",
+        "b": "06S",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "06Z"
+        ]
+      },
+      {
+        "id": "aw10",
+        "a": "09W",
+        "b": "05P",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw11",
+        "a": "05P",
+        "b": "12I",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "05K",
+          "12K"
+        ]
+      },
+      {
+        "id": "aw12",
+        "a": "09V",
+        "b": "11S",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw13",
+        "a": "11S",
+        "b": "14I",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw14",
+        "a": "03U",
+        "b": "19R",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "05U",
+          "05AD",
+          "22AD",
+          "22R"
+        ]
+      },
+      {
+        "id": "aw15",
+        "a": "09X",
+        "b": "11U",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw16",
+        "a": "11U",
+        "b": "15I",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "10U",
+          "10W",
+          "17W",
+          "17K",
+          "18K",
+          "18H",
+          "15H"
+        ]
+      },
+      {
+        "id": "aw17",
+        "a": "03W",
+        "b": "19Q",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "04W",
+          "04AE",
+          "23AE",
+          "23Q"
+        ]
+      },
+      {
+        "id": "aw18",
+        "a": "03V",
+        "b": "19P",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "01V",
+          "01K",
+          "05K",
+          "05I",
+          "12I",
+          "12F",
+          "20F",
+          "20G",
+          "23G",
+          "23P"
+        ]
+      },
+      {
+        "id": "aw19",
+        "a": "09Y",
+        "b": "11V",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw20",
+        "a": "11V",
+        "b": "16I",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw21",
+        "a": "09U",
+        "b": "15G",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "09K",
+          "18K",
+          "18H",
+          "15H"
+        ]
+      },
+      {
+        "id": "aw22",
+        "a": "15G",
+        "b": "16D",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw23",
+        "a": "09AA",
+        "b": "12V",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw24",
+        "a": "12V",
+        "b": "17I",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw25",
+        "a": "13I",
+        "b": "14G",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw26",
+        "a": "14G",
+        "b": "13H",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw27",
+        "a": "03AA",
+        "b": "06J",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "02AA",
+          "02T",
+          "05T",
+          "05Q",
+          "06Q"
+        ]
+      },
+      {
+        "id": "aw28",
+        "a": "06J",
+        "b": "08H",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "06H"
+        ]
+      },
+      {
+        "id": "aw29",
+        "a": "08H",
+        "b": "09H",
+        "side": "front",
+        "kind": "solder"
+      },
+      {
+        "id": "aw30",
+        "a": "09H",
+        "b": "10F",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw31",
+        "a": "11F",
+        "b": "10F",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw32",
+        "a": "10F",
+        "b": "10E",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw33",
+        "a": "03X",
+        "b": "19G",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "07X",
+          "07J",
+          "19J"
+        ]
+      },
+      {
+        "id": "aw34",
+        "a": "19G",
+        "b": "21F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw35",
+        "a": "09AB",
+        "b": "22H",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw36",
+        "a": "22H",
+        "b": "21D",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw37",
+        "a": "21D",
+        "b": "16B",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "20D",
+          "20C",
+          "17C",
+          "17B"
+        ]
+      },
+      {
+        "id": "aw38",
+        "a": "03R",
+        "b": "02C",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "01R",
+          "01C"
+        ]
+      },
+      {
+        "id": "aw39",
+        "a": "05C",
+        "b": "06A",
+        "side": "back",
+        "kind": "solder",
+        "via": [
+          "05A"
+        ]
+      },
+      {
+        "id": "aw40",
+        "a": "06A",
+        "b": "06E",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "06B",
+          "04B",
+          "04D",
+          "06D"
+        ]
+      },
+      {
+        "id": "aw41",
+        "a": "17I",
+        "b": "13I",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw42",
+        "a": "09AC",
+        "b": "19V",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "19AC"
+        ]
+      },
+      {
+        "id": "aw43",
+        "a": "19V",
+        "b": "12N",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw44",
+        "a": "12N",
+        "b": "10I",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw45",
+        "a": "09E",
+        "b": "10C",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw46",
+        "a": "16B",
+        "b": "13C",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw47",
+        "a": "09E",
+        "b": "11I",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "09F",
+          "03F",
+          "03I",
+          "09I",
+          "09J",
+          "11J"
+        ]
+      },
+      {
+        "id": "aw48",
+        "a": "09AB",
+        "b": "19U",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "17AB",
+          "17U"
+        ]
+      },
+      {
+        "id": "aw49",
+        "a": "ampout.-",
+        "b": "spk.2",
+        "side": "back",
+        "kind": "lead"
+      },
+      {
+        "id": "aw50",
+        "a": "ampout.+",
+        "b": "spk.1",
+        "side": "back",
+        "kind": "lead"
+      }
+    ]
+  },
+  "updated": "2026-12-29T07:35:13.091Z",
+  "code": {
+    "name": "pocket-arcade.ino",
+    "text": "// Beacon Run - original arcade maze game for the Pocket Arcade handheld\n// Hardware: ESP32-S3 SuperMini, 1.8 in ST7735 128x160 SPI display, MAX98357A I2S amp,\n//           resistor-ladder D-pad on GPIO1, A (GPIO4), B (GPIO8), status LED (GPIO13).\n// Rules:\n//   Collect all glowing beacons on the grid to clear each level (3 levels, looping faster).\n//   Every beacon collected turns into a bevelled wall block behind you as you step off it.\n//   Red watch drones chase you and are blocked by fixed and player-built walls.\n//   After 4 s idle on the title screen, Attract Mode plays itself; A starts a game, any other button returns.\n// Controls:\n//   D-pad : 4-way move  |  A : start / retry / Phase (1 charge)  |  B : Blast walls (1 charge)\n\n#include <Adafruit_GFX.h>\n#include <ESP_I2S.h>\n#include <SPI.h>\n\nstatic const int PIN_SCK = 12, PIN_MOSI = 11, PIN_CS = 10, PIN_DC = 9;\nstatic const int PIN_BCLK = 5, PIN_LRC = 6, PIN_DIN = 7;\nstatic const int PIN_PAD = 1, PIN_A = 4, PIN_B = 8, PIN_LED = 13;\n\n// ---------- screen: raw ST7735 over SPI with fast block blitting ----------\nclass Screen : public Adafruit_GFX {\n public:\n  Screen() : Adafruit_GFX(128, 160) {}\n  void begin() {\n    pinMode(PIN_CS, OUTPUT); pinMode(PIN_DC, OUTPUT); digitalWrite(PIN_CS, HIGH);\n    SPI.begin(PIN_SCK, -1, PIN_MOSI, PIN_CS);\n    SPI.beginTransaction(SPISettings(27000000, MSBFIRST, SPI_MODE0));\n    cmd(0x01); delay(120); cmd(0x11); delay(120);\n    cmd(0x3A); data8(0x05); cmd(0x36); data8(0x00); cmd(0x29);\n  }\n  void drawPixel(int16_t x, int16_t y, uint16_t c) override { fillRect(x, y, 1, 1, c); }\n  void fillRect(int16_t x, int16_t y, int16_t w, int16_t h, uint16_t c) override {\n    if (x < 0) { w += x; x = 0; } if (y < 0) { h += y; y = 0; }\n    if (x + w > 128) w = 128 - x; if (y + h > 160) h = 160 - y;\n    if (w <= 0 || h <= 0) return;\n    window(x, y, w, h);\n    static uint8_t line[256];\n    for (int i = 0; i < w; i++) { line[2 * i] = c >> 8; line[2 * i + 1] = c & 255; }\n    digitalWrite(PIN_DC, HIGH); digitalWrite(PIN_CS, LOW);\n    for (int r = 0; r < h; r++) SPI.writeBytes(line, w * 2);\n    digitalWrite(PIN_CS, HIGH);\n  }\n  void blit(int x, int y, int w, int h, const uint8_t *rgb565be) {\n    window(x, y, w, h);\n    digitalWrite(PIN_DC, HIGH); digitalWrite(PIN_CS, LOW);\n    SPI.writeBytes(rgb565be, (uint32_t)(w * h * 2));\n    digitalWrite(PIN_CS, HIGH);\n  }\n private:\n  void cmd(uint8_t c) { digitalWrite(PIN_DC, LOW); digitalWrite(PIN_CS, LOW); SPI.write(c); digitalWrite(PIN_CS, HIGH); }\n  void data8(uint8_t d) { digitalWrite(PIN_DC, HIGH); digitalWrite(PIN_CS, LOW); SPI.write(d); digitalWrite(PIN_CS, HIGH); }\n  void data16x2(uint16_t a, uint16_t b) {\n    uint8_t p[4] = {uint8_t(a >> 8), uint8_t(a), uint8_t(b >> 8), uint8_t(b)};\n    digitalWrite(PIN_DC, HIGH); digitalWrite(PIN_CS, LOW); SPI.writeBytes(p, 4); digitalWrite(PIN_CS, HIGH);\n  }\n  void window(int x, int y, int w, int h) { cmd(0x2A); data16x2(x, x + w - 1); cmd(0x2B); data16x2(y, y + h - 1); cmd(0x2C); }\n};\nstatic Screen tft;\n\n// ---------- sound: tiny square/noise synth in its own FreeRTOS task ----------\nstruct Note { uint16_t f0, f1, ms; uint8_t noise, vol; };\nstatic I2SClass i2s;\nstatic Note queued[8];\nstatic volatile uint8_t queuedLen = 0;\nstatic volatile uint32_t queuedId = 0;\nstatic portMUX_TYPE soundLock = portMUX_INITIALIZER_UNLOCKED;\n\nstatic void play(const Note *notes, uint8_t n) {\n  portENTER_CRITICAL(&soundLock);\n  for (uint8_t i = 0; i < n && i < 8; i++) queued[i] = notes[i];\n  queuedLen = n; queuedId++;\n  portEXIT_CRITICAL(&soundLock);\n}\n\nstatic void soundTask(void *) {\n  static int16_t buf[128 * 2];\n  Note seq[8];\n  uint8_t len = 0, at = 0;\n  uint32_t seen = 0, sample = 0, noise = 0x1234567;\n  float phase = 0;\n  for (;;) {\n    if (queuedId != seen) {\n      portENTER_CRITICAL(&soundLock);\n      seen = queuedId; len = queuedLen; at = 0; sample = 0;\n      for (uint8_t i = 0; i < len; i++) seq[i] = queued[i];\n      portEXIT_CRITICAL(&soundLock);\n    }\n    for (int i = 0; i < 128; i++) {\n      int16_t s = 0;\n      if (at < len) {\n        const Note &n = seq[at];\n        uint32_t total = n.ms * 16;\n        float t = float(sample) / total, f = n.f0 + (float(n.f1) - n.f0) * t;\n        int16_t amp = int16_t(n.vol * 34 * (t < 0.7f ? 1.0f : (1.0f - t) / 0.3f));\n        if (n.noise) { noise ^= noise << 13; noise ^= noise >> 17; noise ^= noise << 5; s = (noise & 1) ? amp : -amp; }\n        else if (f > 0) { phase += f / 16000.0f; if (phase >= 1.0f) phase -= 1.0f; s = phase < 0.5f ? amp : -amp; }\n        if (++sample >= total) { sample = 0; at++; }\n      }\n      buf[2 * i] = buf[2 * i + 1] = s;\n    }\n    i2s.write((const uint8_t *)buf, sizeof(buf));\n  }\n}\n\nstatic const Note SND_START[] = {{523, 523, 75, 0, 125}, {659, 659, 75, 0, 125}, {784, 784, 75, 0, 125}, {1047, 1047, 150, 0, 130}};\nstatic const Note SND_CLEAR[] = {{523, 523, 95, 0, 125}, {659, 659, 95, 0, 125}, {1047, 1047, 210, 0, 135}};\nstatic const Note SND_THUD[]  = {{135, 62, 85, 0, 110}};\nstatic const Note SND_HURT[]  = {{440, 140, 220, 0, 130}};\nstatic const Note SND_PHASE[] = {{880, 260, 190, 0, 110}};\nstatic const Note SND_BLAST[] = {{0, 0, 180, 1, 125}};\nstatic const Note SND_STEP[]  = {{210, 210, 14, 0, 38}};\nstatic const Note SND_OVER[]  = {{392, 392, 160, 0, 125}, {330, 330, 160, 0, 125}, {262, 262, 160, 0, 125}, {196, 145, 340, 0, 130}};\n\nstatic void playPickup(int streak) {\n  uint16_t f0 = (uint16_t)(520 + (streak > 10 ? 10 : streak) * 70), f1 = (uint16_t)(f0 + f0 / 3);\n  Note seq[2] = {{f0, f1, 70, 0, 120}, {f1, f1, 45, 0, 95}};\n  play(seq, 2);\n}\n\n// ---------- palettes, 8x8 sprites and 4x6 HUD glyphs ----------\nstatic const int W = 16, H = 18, CELL = 8, TOP = 16;\nstatic const uint16_t C_HUD_BG = 0x0864, C_HUD_LN = 0x3A34, C_WHITE = 0xFFFF, C_GOLD = 0xFFE0;\nstatic const uint16_t C_CYAN = 0x07FF, C_CYAN_DK = 0x0412, C_RED = 0xF800, C_HEART = 0xF8A8;\nstatic const uint16_t C_DIM = 0x318A, C_ORANGE = 0xFC60, C_DARK = 0x0822, C_BG = 0x0843;\nstatic const uint16_t C_DRONE = 0xF9C2, C_DRONE_HI = 0xFC84, C_DRONE_DK = 0x7841;\n\nstruct Palette {\n  uint16_t flrA, flrB, flrDot, fixMid, fixHi, fixLo, fixIn, bldMid, bldHi, bldLo, bldCore;\n};\nstatic const Palette LEVEL_PAL[3] = {\n  {0x10A5, 0x1907, 0x298B, 0x3A34, 0x74BD, 0x18E8, 0x2970, 0xC420, 0xFFE6, 0x61C0, 0x07FF}, // L1 Deep Vault\n  {0x0945, 0x11A7, 0x224A, 0x82A4, 0xCC89, 0x4121, 0x61C2, 0x899B, 0xE4DF, 0x406D, 0x07FF}, // L2 Jade Matrix\n  {0x2085, 0x28E7, 0x396B, 0x69AA, 0xB596, 0x30C5, 0x4908, 0x0554, 0x67FF, 0x026A, 0xFFE0}, // L3 Crimson Grid\n};\n\n// 8x8 sprites ('.' transparent, '1'..'4' colour index), 2 animation frames each\n// Explorer carrying a pulsing lantern (mirrored when facing left)\nstatic const char SPR_PLAYER[2][8][9] = {\n  {\".1111...\", \".1114...\", \".2112.4.\", \".211123.\", \".2112.4.\", \".2222...\", \".2..2...\", \".2..2...\"},\n  {\".1111...\", \".1114...\", \".2112.3.\", \".2111333\", \".2112.3.\", \".2222...\", \"..22....\", \"..2.2...\"},\n};\n// Watch drone: round orange-red body with dark rim, blinking top antenna, large centred eye\nstatic const char SPR_HUNTER[2][8][9] = {\n  {\"....3...\", \"..3333..\", \".324423.\", \"31444413\", \"31444413\", \"31144113\", \".311113.\", \"..3333..\"},\n  {\"....4...\", \"..3223..\", \".314413.\", \"31444413\", \"31444413\", \"31144113\", \".311113.\", \"..3333..\"},\n};\nstatic const char SPR_BEACON[2][8][9] = {\n  {\"...11...\", \"..1221..\", \".123321.\", \"12333321\", \"12333321\", \".123321.\", \"..1221..\", \"...11...\"},\n  {\"........\", \"..1111..\", \".123321.\", \".133331.\", \".133331.\", \".123321.\", \"..1111..\", \"........\"},\n};\n\n// 4x6 HUD font: 0-9, L(10), D(11), E(12), M(13), O(14); plus heart (7x6) & diamond (6x6) icons\nstatic const uint8_t FONT4X6[15][6] = {\n  {0x6,0x9,0x9,0x9,0x9,0x6}, {0x2,0x6,0x2,0x2,0x2,0x7}, {0x6,0x9,0x1,0x6,0x8,0xF},\n  {0xE,0x1,0x6,0x1,0x9,0x6}, {0x9,0x9,0xF,0x1,0x1,0x1}, {0xF,0x8,0xE,0x1,0x9,0x6},\n  {0x6,0x8,0xE,0x9,0x9,0x6}, {0xF,0x1,0x2,0x4,0x4,0x4}, {0x6,0x9,0x6,0x9,0x9,0x6},\n  {0x6,0x9,0x7,0x1,0x1,0x6}, {0x8,0x8,0x8,0x8,0x8,0xF}, {0xE,0x9,0x9,0x9,0x9,0xE},\n  {0xF,0x8,0xE,0x8,0x8,0xF}, {0x9,0xF,0xF,0x9,0x9,0x9}, {0x6,0x9,0x9,0x9,0x9,0x6},\n};\nstatic const uint8_t ICO_HEART[6]   = {0x22,0x77,0x7F,0x3E,0x1C,0x08};\nstatic const uint8_t ICO_DIAMOND[6] = {0x0C,0x1E,0x3F,0x3F,0x1E,0x0C};\n\n// ---------- three level layouts: # wall, * beacon, P player, H hunter ----------\nstatic const char LEVEL_MAPS[3][H][W + 1] = {\n  { // Level 1: 2 hunters, 6 beacons\n    \"##............##\", \"#..H........H..#\", \"....##....##....\", \"....#......#....\",\n    \".*............*.\", \"................\", \"..##..####..##..\", \"..#..........#..\",\n    \"......*..*......\", \"................\", \"..#..........#..\", \"..##..####..##..\",\n    \"................\", \".....P..*.......\", \"..#..........#..\", \"..##........##..\",\n    \"#........*.....#\", \"##............##\",\n  },\n  { // Level 2: 3 hunters, 8 beacons\n    \"###..........###\", \"#H.....##.....H#\", \"#..*........*..#\", \"....###..###....\",\n    \"....#......#....\", \"......*..*......\", \"##............##\", \"....##.##.##....\",\n    \".......H........\", \"..*..........*..\", \"....##.##.##....\", \"##............##\",\n    \"................\", \"....#..*...#....\", \"....###..###....\", \"#......P....*..#\",\n    \"#..............#\", \"###..........###\",\n  },\n  { // Level 3: 4 hunters, 10 beacons\n    \"##....####....##\", \"#H.*........*.H#\", \"....##....##....\", \"..#..........#..\",\n    \"..#.*......*.#..\", \".....##..##.....\", \".....#....#.....\", \".*....*..*....*.\",\n    \".....#....#.....\", \".....##..##.....\", \"#H............H#\", \"..#..........#..\",\n    \"..#..........#..\", \"....##....##....\", \"#..*........*..#\", \"#......P.......#\",\n    \"#..............#\", \"##....####....##\",\n  },\n};\n\n// ---------- game state ----------\nenum Mode : uint8_t { TITLE, ATTRACT, PLAY, CLEAR, OVER };\nenum Tile : uint8_t { T_FLOOR = 0, T_FIXED = 1, T_BUILT = 2 };\nstruct Hunter { int8_t x, y, lx, ly; };\n\nstatic Mode mode = TITLE;\nstatic uint8_t grid[H][W], beacon[H][W];\nstatic uint16_t dirtyRow[H];\nstatic Hunter hunters[4];\nstatic int hunterCount = 0, px = 5, py = 13, facing = 4, pendX = -1, pendY = -1;\nstatic int level = 0, wave = 0, score = 0, bestScore = 0, lives = 3, charges = 2, beaconsLeft = 0, streak = 0;\nstatic int phaseLeft = 0, hurtLeft = 0, moveWait = 0, clearLeft = 0, thudCd = 0;\nstatic int ticks = 0, modeTicks = 0, lastDir = 0;\nstatic uint32_t titleStartMs = 0, attractStartMs = 0, lastSayMs = 0;\nstatic bool lastA = false, lastB = false;\nstatic uint8_t lastLed = 255;\nstatic int hudScore = -1, hudLevel = -1, hudLives = -1, hudBeacons = -1, hudCharges = -1, hudDemo = -1;\n\nstatic void sayEvent(const char *msg, uint32_t minGapMs = 500) {\n  uint32_t now = millis();\n  if (minGapMs && lastSayMs && (now - lastSayMs) < minGapMs) return;\n  lastSayMs = now;\n  Serial.println(msg);\n}\n\n// ---------- tile & HUD rendering ----------\nstatic inline void putPx(uint8_t *buf, int stride, int x, int y, uint16_t c) {\n  int i = (y * stride + x) * 2; buf[i] = c >> 8; buf[i + 1] = c & 255;\n}\nstatic void fillBuf(uint8_t *buf, int w, int h, uint16_t c) {\n  uint8_t hi = c >> 8, lo = c & 255;\n  for (int i = 0; i < w * h; i++) { buf[2 * i] = hi; buf[2 * i + 1] = lo; }\n}\nstatic void markDirty(int x, int y) {\n  if (x >= 0 && x < W && y >= 0 && y < H) dirtyRow[y] |= (uint16_t)(1u << x);\n}\nstatic void overlaySprite(uint8_t *buf, int ox, int stride, const char spr[8][9], const uint16_t *cols, bool flipX = false) {\n  for (int y = 0; y < CELL; y++)\n    for (int x = 0; x < CELL; x++) {\n      int sx = flipX ? (CELL - 1 - x) : x;\n      if (spr[y][sx] >= '1' && spr[y][sx] <= '4')\n        putPx(buf, stride, ox + x, y, cols[spr[y][sx] - '0']);\n    }\n}\nstatic void overlayHunter(uint8_t *buf, int ox, int stride, int frame, int dx, int dy) {\n  const uint16_t cols[5] = {0, C_DRONE, C_DRONE_HI, C_DRONE_DK, C_WHITE};\n  overlaySprite(buf, ox, stride, SPR_HUNTER[frame], cols);\n  int lx = 0, ly = 0;\n  if (abs(dx) >= abs(dy) && dx != 0) lx = dx > 0 ? 1 : -1;\n  else if (dy != 0) ly = dy > 0 ? 1 : -1;\n  for (int py_ = 3 + ly; py_ <= 4 + ly; py_++)\n    for (int px_ = 3 + lx; px_ <= 4 + lx; px_++)\n      putPx(buf, stride, ox + px_, py_, C_DARK);\n  if (frame) putPx(buf, stride, ox + 3 + lx, 3 + ly, C_GOLD);\n}\n\nstatic void renderTile(int gx, int gy, uint8_t *buf, int ox, int stride, bool flashWalls) {\n  const Palette &pal = LEVEL_PAL[level % 3];\n  uint8_t t = grid[gy][gx];\n  if (t == T_FLOOR) {\n    uint16_t base = ((gx + gy) & 1) ? pal.flrA : pal.flrB;\n    for (int y = 0; y < CELL; y++)\n      for (int x = 0; x < CELL; x++)\n        putPx(buf, stride, ox + x, y, (x == 0 && y == 0) ? pal.flrDot : base);\n  } else {\n    bool built = (t == T_BUILT);\n    uint16_t hi = flashWalls ? C_WHITE : (built ? pal.bldHi : pal.fixHi);\n    uint16_t lo = built ? pal.bldLo : pal.fixLo, mid = flashWalls ? C_GOLD : (built ? pal.bldMid : pal.fixMid);\n    uint16_t inC = built ? pal.bldMid : pal.fixIn;\n    for (int y = 0; y < CELL; y++)\n      for (int x = 0; x < CELL; x++) {\n        uint16_t c = ((y == 0 && x < 7) || (x == 0 && y < 7)) ? hi\n                   : ((y == 7 && x > 0) || (x == 7 && y > 0)) ? lo : mid;\n        if (x >= 2 && x <= 5 && y >= 2 && y <= 5) {\n          c = (built && x >= 3 && x <= 4 && y >= 3 && y <= 4) ? pal.bldCore\n            : (!built && (x == 2 || x == 5) && (y == 2 || y == 5)) ? ((x == 2 && y == 2) ? hi : lo) : inC;\n        }\n        putPx(buf, stride, ox + x, y, c);\n      }\n  }\n  if (gx == pendX && gy == pendY) {\n    putPx(buf, stride, ox, 0, pal.bldHi); putPx(buf, stride, ox + 7, 0, pal.bldHi);\n    putPx(buf, stride, ox, 7, pal.bldHi); putPx(buf, stride, ox + 7, 7, pal.bldHi);\n  }\n  if (beacon[gy][gx]) {\n    int f = (ticks / 8) & 1;\n    const uint16_t cols[5] = {0, f ? (uint16_t)0x05E6 : (uint16_t)0x0458, f ? C_GOLD : C_CYAN, C_WHITE, 0};\n    overlaySprite(buf, ox, stride, SPR_BEACON[f], cols);\n  }\n  for (int i = 0; i < hunterCount; i++) {\n    if (hunters[i].x == gx && hunters[i].y == gy) {\n      overlayHunter(buf, ox, stride, ((ticks / 7) + i) & 1, px - hunters[i].x, py - hunters[i].y);\n      break;\n    }\n  }\n  if (gx == px && gy == py) {\n    int f = (ticks / 6) & 1;\n    bool ph = phaseLeft > 0, hf = hurtLeft > 0 && ((ticks / 3) & 1);\n    uint16_t body = hf ? C_WHITE : (ph ? ((ticks & 2) ? C_CYAN : C_WHITE) : C_GOLD);\n    const uint16_t cols[5] = {0, body, hf ? C_RED : (ph ? C_CYAN_DK : C_ORANGE), f ? C_WHITE : C_CYAN, C_DARK};\n    overlaySprite(buf, ox, stride, SPR_PLAYER[f], cols, facing == 3);\n  }\n}\n\nstatic void drawFullPlayfield(bool flashWalls = false) {\n  static uint8_t rowBuf[128 * CELL * 2];\n  for (int y = 0; y < H; y++) {\n    for (int x = 0; x < W; x++) renderTile(x, y, rowBuf, x * CELL, 128, flashWalls);\n    tft.blit(0, TOP + y * CELL, 128, CELL, rowBuf);\n    dirtyRow[y] = 0;\n  }\n}\n\nstatic void flushDirtyTiles() {\n  static uint8_t tileBuf[CELL * CELL * 2];\n  for (int y = 0; y < H; y++) {\n    uint16_t mask = dirtyRow[y];\n    if (!mask) continue;\n    dirtyRow[y] = 0;\n    for (int x = 0; x < W; x++)\n      if (mask & (1u << x)) { renderTile(x, y, tileBuf, 0, CELL, false); tft.blit(x * CELL, TOP + y * CELL, CELL, CELL, tileBuf); }\n  }\n}\n\nstatic void drawBits(uint8_t *buf, int stride, int ox, int oy, const uint8_t *rows, int w, int h, uint16_t c) {\n  for (int y = 0; y < h; y++)\n    for (int x = 0; x < w; x++)\n      if (rows[y] & (1u << (w - 1 - x))) putPx(buf, stride, ox + x, oy + y, c);\n}\n\nstatic void drawHudBarFull() {\n  tft.fillRect(0, 0, 128, TOP - 2, C_HUD_BG);\n  tft.fillRect(0, TOP - 2, 128, 1, C_HUD_LN);\n  tft.fillRect(0, TOP - 1, 128, 1, 0x0000);\n  hudScore = hudLevel = hudLives = hudBeacons = hudCharges = hudDemo = -1;\n}\n\nstatic void updateHud() {\n  static uint8_t hb[30 * 8 * 2];\n  int isDemo = (mode == ATTRACT) ? 1 : 0;\n  if (score != hudScore || isDemo != hudDemo) {\n    hudScore = score; hudDemo = isDemo;\n    fillBuf(hb, 28, 8, C_HUD_BG);\n    if (isDemo) for (int i = 0; i < 4; i++) drawBits(hb, 28, 2 + i * 6, 1, FONT4X6[11 + i], 4, 6, C_CYAN);\n    else { int v = min(score, 99999); for (int i = 4; i >= 0; i--, v /= 10) drawBits(hb, 28, 1 + i * 5, 1, FONT4X6[v % 10], 4, 6, C_WHITE); }\n    tft.blit(2, 3, 28, 8, hb);\n  }\n  int dispLvl = wave * 3 + level + 1;\n  if (dispLvl != hudLevel) {\n    hudLevel = dispLvl; fillBuf(hb, 12, 8, C_HUD_BG);\n    drawBits(hb, 12, 1, 1, FONT4X6[10], 4, 6, C_GOLD); drawBits(hb, 12, 6, 1, FONT4X6[dispLvl % 10], 4, 6, C_GOLD);\n    tft.blit(33, 3, 12, 8, hb);\n  }\n  if (lives != hudLives) {\n    hudLives = lives; fillBuf(hb, 24, 8, C_HUD_BG);\n    for (int i = 0; i < 3; i++) {\n      drawBits(hb, 24, i * 8, 1, ICO_HEART, 7, 6, (i < lives) ? C_HEART : C_DIM);\n      if (i < lives) putPx(hb, 24, i * 8 + 1, 2, C_WHITE);\n    }\n    tft.blit(49, 3, 24, 8, hb);\n  }\n  if (beaconsLeft != hudBeacons) {\n    hudBeacons = beaconsLeft; fillBuf(hb, 22, 8, C_HUD_BG);\n    drawBits(hb, 22, 0, 1, ICO_DIAMOND, 6, 6, C_CYAN);\n    putPx(hb, 22, 2, 3, C_WHITE); putPx(hb, 22, 3, 3, C_WHITE);\n    drawBits(hb, 22, 9, 1, FONT4X6[(beaconsLeft / 10) % 10], 4, 6, C_CYAN);\n    drawBits(hb, 22, 15, 1, FONT4X6[beaconsLeft % 10], 4, 6, C_CYAN);\n    tft.blit(77, 3, 22, 8, hb);\n  }\n  if (charges != hudCharges) {\n    hudCharges = charges; fillBuf(hb, 20, 8, C_HUD_BG);\n    for (int i = 0; i < 3; i++)\n      for (int y = 1; y < 7; y++)\n        for (int x = 0; x < 4; x++) putPx(hb, 20, 1 + i * 6 + x, y, (i < charges) ? C_CYAN : C_DIM);\n    tft.blit(105, 3, 20, 8, hb);\n  }\n}\n\n// ---------- input, LED & level helpers ----------\nstatic int readPad() {\n  int mv = analogReadMilliVolts(PIN_PAD);\n  return mv < 300 ? 4 : mv < 820 ? 1 : mv < 1350 ? 2 : mv < 2300 ? 3 : 0;\n}\nstatic void setLed(uint8_t duty) { if (duty != lastLed) { lastLed = duty; ledcWrite(PIN_LED, duty); } }\nstatic void updateLed() {\n  if (mode == TITLE || mode == ATTRACT) {\n    int p = modeTicks % 120, tri = (p < 60) ? p : (120 - p);\n    setLed((uint8_t)(12 + (tri * 138) / 60));\n  } else if (mode == PLAY) {\n    bool danger = false;\n    for (int i = 0; i < hunterCount; i++)\n      if (abs(hunters[i].x - px) + abs(hunters[i].y - py) <= 2) { danger = true; break; }\n    setLed(danger ? (((ticks / 4) & 1) ? 255 : 0) : 255);\n  } else if (mode == CLEAR) setLed(((ticks / 4) & 1) ? 255 : 30);\n  else setLed(((ticks / 18) & 1) ? 50 : 0);\n}\nstatic bool isFree(int x, int y) { return x >= 0 && y >= 0 && x < W && y < H && grid[y][x] == T_FLOOR; }\nstatic bool hasHunterAt(int x, int y, int skip = -1) {\n  for (int i = 0; i < hunterCount; i++) if (i != skip && hunters[i].x == x && hunters[i].y == y) return true;\n  return false;\n}\n\nstatic void loadLevel(int idx) {\n  level = idx % 3;\n  memset(grid, 0, sizeof(grid)); memset(beacon, 0, sizeof(beacon)); memset(dirtyRow, 0, sizeof(dirtyRow));\n  hunterCount = beaconsLeft = phaseLeft = hurtLeft = moveWait = thudCd = 0; pendX = pendY = -1;\n  for (int y = 0; y < H; y++)\n    for (int x = 0; x < W; x++) {\n      char ch = LEVEL_MAPS[level][y][x];\n      if (ch == '#') grid[y][x] = T_FIXED;\n      else if (ch == '*') { beacon[y][x] = 1; beaconsLeft++; }\n      else if (ch == 'P') { px = x; py = y; }\n      else if (ch == 'H' && hunterCount < 4) hunters[hunterCount++] = {(int8_t)x, (int8_t)y, (int8_t)x, (int8_t)y};\n    }\n  drawHudBarFull(); drawFullPlayfield(false); updateHud();\n}\n\n// ---------- screens: title, level clear, game over ----------\nstatic void drawTitleSpr(int sx, int sy, const char spr[8][9], const uint16_t *cols) {\n  static uint8_t buf[8 * 8 * 2];\n  fillBuf(buf, 8, 8, C_BG); overlaySprite(buf, 0, 8, spr, cols); tft.blit(sx, sy, 8, 8, buf);\n}\n\nstatic void showTitle(bool playTune) {\n  mode = TITLE; modeTicks = 0; titleStartMs = millis();\n  tft.fillScreen(C_BG); tft.drawRect(3, 3, 122, 154, 0x2169);\n  uint32_t s = 2026;\n  for (int i = 0; i < 36; i++) {\n    s ^= s << 13; s ^= s >> 17; s ^= s << 5;\n    tft.fillRect(6 + (s % 116), 6 + ((s >> 8) % 148), 2, 2, (i % 3) ? 0x218A : C_CYAN_DK);\n  }\n  tft.setTextColor(C_CYAN); tft.setTextSize(3); tft.setCursor(10, 20); tft.print(\"BEACON\");\n  tft.setTextColor(C_GOLD); tft.setCursor(37, 48); tft.print(\"RUN\");\n  const uint16_t pCol[5] = {0, C_GOLD, C_ORANGE, C_CYAN, C_DARK}, bCol[5] = {0, 0x0458, C_CYAN, C_WHITE, 0};\n  drawTitleSpr(28, 79, SPR_PLAYER[0], pCol); drawTitleSpr(50, 79, SPR_BEACON[0], bCol);\n  tft.fillRect(72, 79, 8, 8, LEVEL_PAL[0].bldMid);\n  tft.drawFastHLine(72, 79, 7, LEVEL_PAL[0].bldHi); tft.drawFastVLine(72, 79, 7, LEVEL_PAL[0].bldHi);\n  tft.fillRect(75, 82, 2, 2, C_CYAN);\n  static uint8_t hBuf[8 * 8 * 2];\n  fillBuf(hBuf, 8, 8, C_BG); overlayHunter(hBuf, 0, 8, 0, -1, 0); tft.blit(94, 79, 8, 8, hBuf);\n  tft.setTextSize(1); tft.setTextColor(C_WHITE);\n  tft.setCursor(10, 99); tft.print(\"grab beacons, they\");\n  tft.setCursor(10, 110); tft.print(\"become your walls\");\n  tft.setTextColor(C_ORANGE); tft.setCursor(38, 134); tft.print(\"PRESS  A\");\n  if (playTune) play(SND_START, 4);\n  sayEvent(\"Beacon Run ready. Press A.\", 0);\n}\n\nstatic void startGame(bool attract) {\n  mode = attract ? ATTRACT : PLAY; modeTicks = wave = score = streak = 0; lives = 3; charges = 2; facing = 4;\n  if (attract) attractStartMs = millis();\n  loadLevel(0);\n  if (!attract) play(SND_START, 4);\n  sayEvent(attract ? \"Demo\" : \"Level 1\", 0);\n}\n\nstatic void showGameOver() {\n  mode = OVER; modeTicks = 0; if (score > bestScore) bestScore = score;\n  play(SND_OVER, 4);\n  tft.fillScreen(C_BG);\n  tft.drawRect(6, 12, 116, 136, C_RED); tft.drawRect(8, 14, 112, 132, 0x6000);\n  tft.setTextColor(C_RED); tft.setTextSize(2); tft.setCursor(11, 28); tft.print(\"GAME OVER\");\n  tft.setTextSize(1);\n  tft.setTextColor(C_GOLD);   tft.setCursor(26, 62); tft.print(\"SCORE  \"); tft.setTextColor(C_WHITE); tft.print(score);\n  tft.setTextColor(C_CYAN);   tft.setCursor(26, 78); tft.print(\"LEVEL  \"); tft.setTextColor(C_WHITE); tft.print(wave * 3 + level + 1);\n  tft.setTextColor(C_ORANGE); tft.setCursor(26, 94); tft.print(\"BEST   \"); tft.setTextColor(C_WHITE); tft.print(bestScore);\n  tft.setTextColor(C_GOLD);   tft.setCursor(38, 124); tft.print(\"PRESS  A\");\n  char msg[32]; snprintf(msg, sizeof(msg), \"Game over. Score %d\", score);\n  sayEvent(msg, 0);\n}\n\nstatic void startLevelClear() {\n  if (mode == ATTRACT) { loadLevel((level + 1) % 3); return; }\n  int dispLvl = wave * 3 + level + 1, bonus = 100 * dispLvl;\n  score += bonus; updateHud();\n  mode = CLEAR; modeTicks = 0; clearLeft = 34;\n  play(SND_CLEAR, 3); drawFullPlayfield(true);\n  tft.fillRect(12, 68, 104, 34, C_HUD_BG); tft.drawRect(12, 68, 104, 34, C_GOLD);\n  tft.setTextSize(1);\n  tft.setTextColor(C_GOLD); tft.setCursor(24, 76); tft.print(\"LEVEL \"); tft.print(dispLvl); tft.print(\" CLEAR!\");\n  tft.setTextColor(C_CYAN); tft.setCursor(30, 89); tft.print(\"BONUS +\"); tft.print(bonus);\n  char msg[40]; snprintf(msg, sizeof(msg), \"Level %d clear, bonus %d\", dispLvl, bonus);\n  sayEvent(msg, 0);\n}\n\n// ---------- AI, hunter chase & main game tick ----------\nstatic const int8_t DX[5] = {0, 0, 0, -1, 1}, DY[5] = {0, -1, 1, 0, 0};\n\nstatic int pickAttractDir() {\n  static uint8_t dist[H][W];\n  static uint16_t q[W * H];\n  memset(dist, 0xFF, sizeof(dist));\n  int head = 0, tail = 0;\n  for (int y = 0; y < H; y++)\n    for (int x = 0; x < W; x++) if (beacon[y][x]) { dist[y][x] = 0; q[tail++] = (uint16_t)(y * W + x); }\n  while (head < tail) {\n    int cur = q[head++], cx = cur % W, cy = cur / W;\n    for (int d = 1; d <= 4; d++) {\n      int nx = cx + DX[d], ny = cy + DY[d];\n      if (!isFree(nx, ny) || dist[ny][nx] != 0xFF || hasHunterAt(nx, ny)) continue;\n      dist[ny][nx] = dist[cy][cx] + 1; q[tail++] = (uint16_t)(ny * W + nx);\n    }\n  }\n  int bestDir = 0, bestScore = 9999;\n  for (int d = 1; d <= 4; d++) {\n    int nx = px + DX[d], ny = py + DY[d];\n    if (!isFree(nx, ny) || hasHunterAt(nx, ny)) continue;\n    int s = (dist[ny][nx] == 0xFF) ? 500 : (int)dist[ny][nx] * 4;\n    for (int i = 0; i < hunterCount; i++) {\n      int hd = abs(hunters[i].x - nx) + abs(hunters[i].y - ny);\n      if (hd <= 1) s += 80; else if (hd == 2) s += 16;\n    }\n    if (s < bestScore) { bestScore = s; bestDir = d; }\n  }\n  return bestDir;\n}\n\nstatic void stepHunters(bool sfx) {\n  bool blocked = false;\n  for (int i = 0; i < hunterCount; i++) {\n    Hunter &h = hunters[i];\n    int dx = px - h.x, dy = py - h.y;\n    int pri = (abs(dx) >= abs(dy)) ? (dx > 0 ? 4 : (dx < 0 ? 3 : 0)) : (dy > 0 ? 2 : (dy < 0 ? 1 : 0));\n    int sec = (abs(dx) >= abs(dy)) ? (dy > 0 ? 2 : (dy < 0 ? 1 : 0)) : (dx > 0 ? 4 : (dx < 0 ? 3 : 0));\n    if (pri && !isFree(h.x + DX[pri], h.y + DY[pri])) blocked = true;\n    int order[4] = {pri, sec, 0, 0}, k = 2;\n    for (int d = 1; d <= 4; d++) if (d != pri && d != sec && k < 4) order[k++] = d;\n    int chosen = 0;\n    for (int pass = 0; pass < 2 && !chosen; pass++)\n      for (int j = 0; j < 4; j++) {\n        int d = order[j], nx = h.x + DX[d], ny = h.y + DY[d];\n        if (!d || !isFree(nx, ny) || hasHunterAt(nx, ny, i)) continue;\n        if (pass == 0 && nx == h.lx && ny == h.ly) continue;\n        chosen = d; break;\n      }\n    if (chosen) { markDirty(h.x, h.y); h.lx = h.x; h.ly = h.y; h.x += DX[chosen]; h.y += DY[chosen]; markDirty(h.x, h.y); }\n    else blocked = true;\n  }\n  if (blocked && sfx && thudCd == 0) { play(SND_THUD, 1); thudCd = 16; }\n}\n\nstatic void tick() {\n  ticks++; modeTicks++;\n  bool a = !digitalRead(PIN_A), b = !digitalRead(PIN_B);\n  bool aNow = a && !lastA, bNow = b && !lastB;\n  lastA = a; lastB = b;\n  int pad = readPad();\n\n  if (mode == TITLE) { updateLed(); if (aNow) startGame(false); else if (millis() - titleStartMs >= 4000) startGame(true); return; }\n  if (mode == OVER)  { updateLed(); if (aNow) startGame(false); return; }\n  if (mode == CLEAR) {\n    updateLed();\n    if (--clearLeft <= 0) {\n      if (level == 2) wave++;\n      mode = PLAY; modeTicks = 0; loadLevel((level + 1) % 3);\n      char msg[24]; snprintf(msg, sizeof(msg), \"Level %d\", wave * 3 + level + 1);\n      sayEvent(msg, 0);\n    }\n    return;\n  }\n\n  bool isAttract = (mode == ATTRACT);\n  if (isAttract) {\n    if (aNow) { startGame(false); return; }\n    if (bNow || pad != 0 || millis() - attractStartMs >= 20000) { showTitle(false); return; }\n  }\n\n  if (!isAttract && aNow && charges > 0 && !phaseLeft) { charges--; phaseLeft = 75; play(SND_PHASE, 1); markDirty(px, py); }\n  if (!isAttract && bNow && charges > 0) {\n    charges--;\n    for (int y = py - 2; y <= py + 2; y++)\n      for (int x = px - 2; x <= px + 2; x++)\n        if (x >= 0 && y >= 0 && x < W && y < H && grid[y][x] != T_FLOOR) { grid[y][x] = T_FLOOR; markDirty(x, y); }\n    play(SND_BLAST, 1);\n  }\n  if (phaseLeft > 0) { phaseLeft--; markDirty(px, py); }\n  if (hurtLeft > 0)  { hurtLeft--;  markDirty(px, py); }\n  if (thudCd > 0) thudCd--;\n\n  int dir = isAttract ? pickAttractDir() : pad;\n  if (!isAttract && dir != lastDir) moveWait = 0;\n  lastDir = dir;\n  if (dir && moveWait-- <= 0) {\n    moveWait = isAttract ? 6 : 5; facing = dir;\n    int nx = px + DX[dir], ny = py + DY[dir];\n    if (nx >= 0 && ny >= 0 && nx < W && ny < H && (grid[ny][nx] == T_FLOOR || phaseLeft > 0)) {\n      if (pendX == px && pendY == py) {\n        grid[py][px] = T_BUILT; pendX = pendY = -1;\n        if (!isAttract) sayEvent(\"Wall built\", 500);\n      }\n      markDirty(px, py); px = nx; py = ny; markDirty(px, py);\n      if (!isAttract) play(SND_STEP, 1);\n    }\n  }\n\n  if (beacon[py][px]) {\n    beacon[py][px] = 0; beaconsLeft--; streak++; score += 10 * streak;\n    if (streak % 3 == 0 && charges < 3) charges++;\n    pendX = px; pendY = py; markDirty(px, py);\n    if (beaconsLeft <= 0) { grid[py][px] = T_BUILT; pendX = pendY = -1; startLevelClear(); return; }\n    if (!isAttract) {\n      playPickup(streak);\n      char msg[32]; snprintf(msg, sizeof(msg), \"Beacon! %d points\", score);\n      sayEvent(msg, 350);\n    }\n  }\n\n  if (ticks % max(6, 12 - level * 2 - wave) == 0) stepHunters(!isAttract);\n\n  if (!phaseLeft && !hurtLeft && hasHunterAt(px, py)) {\n    lives--; streak = 0; hurtLeft = 55; markDirty(px, py);\n    if (lives <= 0) { if (isAttract) showTitle(false); else showGameOver(); return; }\n    if (!isAttract) {\n      play(SND_HURT, 1);\n      char msg[32]; snprintf(msg, sizeof(msg), \"Caught. %d %s left\", lives, lives == 1 ? \"life\" : \"lives\");\n      sayEvent(msg, 0);\n    }\n  }\n\n  if ((ticks % 6) == 0 || (ticks % 7) == 0 || (ticks % 8) == 0) {\n    markDirty(px, py);\n    for (int i = 0; i < hunterCount; i++) markDirty(hunters[i].x, hunters[i].y);\n    for (int y = 0; y < H; y++) for (int x = 0; x < W; x++) if (beacon[y][x]) markDirty(x, y);\n  }\n\n  flushDirtyTiles(); updateHud(); updateLed();\n}\n\nvoid setup() {\n  Serial.begin(115200);\n  pinMode(PIN_A, INPUT_PULLUP); pinMode(PIN_B, INPUT_PULLUP);\n  ledcAttach(PIN_LED, 1000, 8);\n  analogReadResolution(12); analogSetAttenuation(ADC_11db);\n  tft.begin();\n  i2s.setPins(PIN_BCLK, PIN_LRC, PIN_DIN);\n  i2s.begin(I2S_MODE_STD, 16000, I2S_DATA_BIT_WIDTH_16BIT, I2S_SLOT_MODE_STEREO);\n  xTaskCreate(soundTask, \"sound\", 4096, nullptr, 2, nullptr);\n  showTitle(true);\n}\n\nvoid loop() {\n  static uint32_t next = 0;\n  uint32_t now = millis();\n  if ((int32_t)(now - next) < 0) { delay(1); return; }\n  next = now + 20;\n  tick();\n}\n"
+  }
+}

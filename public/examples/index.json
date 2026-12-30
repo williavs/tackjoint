@@ -1,0 +1,120 @@
+[
+ {
+  "slug": "pocket-arcade",
+  "title": "Pocket arcade",
+  "blurb": "Handheld console with an original maze game, colour screen, sound and six buttons.",
+  "board": "7 x 9 cm",
+  "file": "pocket-arcade/pocket-arcade.perfboard.json",
+  "code": "firmware",
+  "firmware": "pocket-arcade/pocket-arcade.bin",
+  "firmwareName": "pocket-arcade.bin",
+  "press": [
+   "btnA",
+   "btnB",
+   "up",
+   "down",
+   "left",
+   "right"
+  ]
+ },
+ {
+  "slug": "weather-clock",
+  "title": "Desk weather clock",
+  "blurb": "Clock, climate and temperature trend on a small screen, with a light bar and two buttons.",
+  "board": "7 x 9 cm",
+  "file": "weather-clock/weather-clock.perfboard.json",
+  "code": "micropython",
+  "press": [
+   "next",
+   "prev"
+  ]
+ },
+ {
+  "slug": "message-marquee",
+  "title": "Message marquee",
+  "blurb": "Four light matrices make one scrolling sign, with a speed knob, two buttons and a beeper.",
+  "board": "7 x 14 cm",
+  "file": "message-marquee/message-marquee.perfboard.json",
+  "code": "micropython",
+  "press": [
+   "msg",
+   "mode",
+   "knob"
+  ]
+ },
+ {
+  "slug": "step-sequencer",
+  "title": "Step sequencer",
+  "blurb": "Eight-step drum machine: two light bars, tempo digits, a knob, a pattern screen, a beeper.",
+  "board": "9 x 15 cm",
+  "file": "step-sequencer/step-sequencer.perfboard.json",
+  "code": "micropython",
+  "press": [
+   "play",
+   "track",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7",
+   "s8",
+   "knob"
+  ]
+ },
+ {
+  "slug": "launch-console",
+  "title": "Launch console",
+  "blurb": "Desk launch panel: four switches with lamps, throttle, two light bars, digits and screen.",
+  "board": "12 x 18 cm",
+  "file": "launch-console/launch-console.perfboard.json",
+  "code": "micropython",
+  "press": [
+   "fuel",
+   "pwr",
+   "guid",
+   "arm",
+   "launch",
+   "abort",
+   "throttle"
+  ]
+ },
+ {
+  "slug": "synth-workstation",
+  "title": "Synth workstation",
+  "blurb": "Eight-key playable synthesizer: patch LCD, live scope, spectrum matrices, RGB bars.",
+  "board": "15 x 20 cm",
+  "file": "synth-workstation/synth-workstation.perfboard.json",
+  "code": "micropython",
+  "press": [
+   "arp",
+   "hold",
+   "patch",
+   "k1",
+   "k2",
+   "k3",
+   "k4",
+   "k5",
+   "k6",
+   "k7",
+   "k8",
+   "pitch",
+   "rate",
+   "wave"
+  ]
+ },
+ {
+  "slug": "reaction-timer",
+  "title": "Reaction timer",
+  "blurb": "Stripboard reaction game: Arduino Nano, 4-digit ms readout, five LEDs, knob and beeper.",
+  "board": "7 x 10 cm stripboard",
+  "file": "reaction-timer/reaction-timer.perfboard.json",
+  "code": "arduino",
+  "press": [
+   "start",
+   "stop",
+   "pace"
+  ]
+ }
+]

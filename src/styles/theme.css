@@ -1,0 +1,37 @@
+/* The theme: every colour, font and size the page and the 3D scene use, and nothing else. ui.css reads only these;
+   the scene reads the scene ones at start (themed() in view.ts). A new look is a new copy of this file. */
+:root {
+  color-scheme: light;
+  --font: 'Geist', 'SF Pro Text', 'Helvetica Neue', 'Switzer', sans-serif;
+  --mono: 'Geist Mono', 'SF Mono', 'JetBrains Mono', 'JetBrainsMono NF', ui-monospace, monospace;
+  --text: 14px;
+  --text-sm: 13px;
+  --heading: 17px;
+  --radius: 8px;
+  --radius-sm: 6px;
+
+  --bg: #f7f6f3;        /* page, behind the board */
+  --field: #ffffff;     /* panel, buttons, floating controls */
+  --primary: #23282a;   /* the one main action on screen */
+  --primary-hover: #3b4244;
+  --on-primary: #ffffff;
+  --ink: #23282a;
+  --dim: #676b68;       /* secondary text: 5.3:1 on white, 4.9:1 on the page */
+  --line: #e7e5e0;      /* every hairline */
+  --line-strong: #8b8f8a; /* control outlines that must be seen: checkbox, focus */
+  --hover: #f3f2ee;
+  --good: #2f7a53; --good-bg: #edf3ec;
+  --bad: #9f2f2d;  --bad-bg: #fdebec;
+  --warn: #8a5a00; --warn-bg: #fbf3db;
+  --shade: #eceae5;
+  --scrim: rgb(0 0 0 / .4);
+  --float: 0 1px 2px rgb(0 0 0 / .04), 0 4px 16px rgb(0 0 0 / .05);
+
+  --accent: #4ecdc4;    /* rings on the board: what to touch now */
+  --accent-deep: #25847e;
+  --on-accent: #0c2c2a;
+
+  /* the scene */
+  --base: #f7f6f3;
+  --case: #d5dae1; --bottom: #9aa1ab; --print: #b8bec7; --pcb: #2f8a5f; --grid: #8a919b; --cap: #f1f3f6; --legend: #3d4451;
+}

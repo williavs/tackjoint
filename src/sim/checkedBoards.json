@@ -1,0 +1,78 @@
+{
+  "fz-arduino-pro-mini-v13": {
+    "engineId": "pro-mini",
+    "logicV": 5,
+    "supply": {
+      "RAW": "Unregulated DC input to onboard 5 V regulator, 5-16 V",
+      "VCC": "Regulated 5 V rail, output up to 150 mA or input",
+      "GND": "Common ground (0 V reference)"
+    },
+    "sources": [
+      "https://www.sparkfun.com/products/11113",
+      "https://cdn.sparkfun.com/assets/d/5/2/f/0/ProMini16MHzv2.pdf",
+      "https://learn.sparkfun.com/tutorials/using-the-arduino-pro-mini-33v/all",
+      "https://raw.githubusercontent.com/sparkfun/Arduino_Pro_Mini_328/master/README.md",
+      "https://raw.githubusercontent.com/fritzing/fritzing-parts/develop/core/Arduino-Pro-Mini-v13-a4%2B5.fzp"
+    ],
+    "note": "this PCB also exists as a 3.3 V / 8 MHz version; this plan assumes the 5 V / 16 MHz board"
+  },
+  "real-esp32-s3-supermini-hw747": {
+    "engineId": "esp32-s3-devkitc-1",
+    "logicV": 3.3,
+    "supply": {
+      "5V": "USB-C VBUS: 5 V output on USB, otherwise 5 V input",
+      "3V3": "3.3 V LDO regulator output (part varies across clones)",
+      "GND": "Ground connection"
+    },
+    "sources": [
+      "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+      "https://circuitpython.org/board/generic_esp32s3_supermini/",
+      "https://www.espboards.dev/esp32/esp32-s3-super-mini/",
+      "https://projedefteri.com/en/blog/esp32-s3-supermini-pinout-guide/",
+      "https://olerast.com/en/tools/pinout/esp32-s3-supermini"
+    ],
+    "note": "a clone board with no single maker; its 5V pin is not 5 V on battery power"
+  },
+  "af-adafruit-usb-boarduin": {
+    "engineId": "arduino-nano",
+    "logicV": 5,
+    "pinNames": {
+      "5V": "VCC",
+      "3V3": "3V"
+    },
+    "supply": {
+      "VCC": "5 V supply from mini-USB port through 500 mA fuse by default (PWR solder jumper intact)",
+      "3V": "FT232RL internal 3.3 V regulator output, max ~50 mA",
+      "GND": "Common ground (two header pins)"
+    },
+    "sources": [
+      "https://learn.adafruit.com/boarduino-kits/usb-boarduino-assembly.md",
+      "https://www.adafruit.com/product/91"
+    ],
+    "note": "its VCC pin gives 5 V only while USB is plugged in (with the PWR jumper intact); its 3V pin is limited to 50 mA"
+  },
+  "af-adafruit-feather-esp3": {
+    "engineId": "esp32-c6-devkitc-1",
+    "logicV": 3.3,
+    "pinNames": {
+      "5V": "VBUS",
+      "3V3": "3.3V"
+    },
+    "supply": {
+      "VBUS": "USB pin on PCB: 5 V positive voltage to/from USB-C jack only when USB is connected",
+      "3.3V": "3.3 V regulator output (two pins), 500 mA peak",
+      "GND": "Common ground for all power and logic"
+    },
+    "sources": [
+      "https://learn.adafruit.com/adafruit-esp32-c6-feather/pinouts.md",
+      "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf"
+    ],
+    "note": "its USB pin gives 5 V only while USB is plugged in"
+  },
+  "ds-esp32-c3-supermini": {
+    "engineId": "esp32-c3-devkitm-1", "logicV": 3.3,
+    "supply": { "5V": "USB-C VBUS: 5 V output on USB, or 3.3-6 V external input (do not use both at once)", "3V3": "3.3 V ME6211 LDO output (part varies across clones)", "GND": "Ground connection" },
+    "sources": ["https://cdn.espboards.net/boards/esp32-c3-super-mini/docs/datasheet.pdf", "https://github.com/thiesgerken/hoermann-hcp2-adapter/blob/main/pcb/HCP.pretty/ESP32-C3_SuperMini.kicad_mod", "https://raw.githubusercontent.com/espressif/arduino-esp32/master/variants/nologo_esp32c3_super_mini/pins_arduino.h"],
+    "note": "a clone board with no single maker; do not feed 5V while USB is plugged in"
+  }
+}

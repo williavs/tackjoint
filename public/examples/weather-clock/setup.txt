@@ -1,0 +1,33 @@
+# Desk weather clock: parts (modules sit on 2.5 mm header spacers)
+add pw-ssd1306-i2c-vcc-gnd --id oled --label "Screen 0.96in" --raised 2.5
+add pw-bme280 --id bme --label "Climate sensor" --raised 2.5
+add af-adafruit-ds3231-stemm --id rtc --label "Clock with coin cell" --raised 2.5
+add real-esp32-s3-supermini-hw747 --id u1 --raised 2.5
+add pw-ws2812b-strip --id bar --label "8-light bar"
+add kc-sw-push-6mm --id prev --label Back
+add kc-sw-push-6mm --id next --label Next
+add pw-ldr-gl5528 --id ldr --label "Room light"
+add kc-r-axial-din0207-l6-3m --id rldr --value 10k
+add kc-r-axial-din0207-l6-3m --id rbar --value 330
+# connections
+connect 3V3 u1.3V3 oled.VCC bme.VCC bme.CSB rtc.VCC ldr.1
+connect GND u1.GND oled.GND bme.GND bme.SDO rtc.GND bar.GND prev.2 next.2 rldr.2
+connect 5V u1.5V bar.+5V
+connect SCL u1.IO7 oled.SCL bme.SCL rtc.SCL
+connect SDA u1.IO6 oled.SDA bme.SDA rtc.SDA
+connect BAR_DRIVE u1.IO12 rbar.1
+connect BAR_DIN rbar.2 bar.DIN
+connect BTN_BACK u1.IO13 prev.1
+connect BTN_NEXT u1.IO9 next.1
+connect LIGHT u1.IO1 ldr.2 rldr.1
+# placement
+place oled 12X
+place ldr 20X
+place u1 05G --rot 270
+place bme 16H
+place prev 05C
+place next 19C
+place bar 13AC
+place rtc 21L --side back
+place rldr auto
+place rbar auto

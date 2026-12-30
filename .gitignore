@@ -1,0 +1,6 @@
+node_modules/
+dist/
+shots/
+.vite/
+__pycache__/
+.dev-hosts

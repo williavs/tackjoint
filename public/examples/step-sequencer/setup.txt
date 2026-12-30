@@ -1,0 +1,71 @@
+# Step sequencer: 8-step 3-track drum machine on a 9 x 15 cm plated board (56 x 34 holes)
+add pw-rpi-pico --id u1
+add pw-ssd1306-i2c-vcc-gnd --id oled --label "Pattern OLED" --raised 2.5
+add pw-tm1637-display --id bpm --label "BPM display" --raised 2.5
+add pw-ws2812b-strip --id headbar --label "Playhead lights" --raised 2.5
+add pw-ws2812b-strip --id patbar --label "Pattern lights" --raised 2.5
+add pw-rv09-pot --id knob --label "Tempo" --value 10k
+add pw-buzzer-passive --id bz --label "Beeper"
+add kc-sw-push-6mm --id play --label "Play/Stop"
+add kc-sw-push-6mm --id track --label "Track"
+add kc-sw-push-6mm --id s1 --label "Step 1"
+add kc-sw-push-6mm --id s2 --label "Step 2"
+add kc-sw-push-6mm --id s3 --label "Step 3"
+add kc-sw-push-6mm --id s4 --label "Step 4"
+add kc-sw-push-6mm --id s5 --label "Step 5"
+add kc-sw-push-6mm --id s6 --label "Step 6"
+add kc-sw-push-6mm --id s7 --label "Step 7"
+add kc-sw-push-6mm --id s8 --label "Step 8"
+add kc-r-axial-din0207-l6-3m --id rhead --value 330
+add kc-r-axial-din0207-l6-3m --id rpat --value 330
+add kc-cp-radial-d6-3mm-p2-5 --id cbulk --value 100uF
+add kc-c-disc-d5-0mm-w2-5mm --id cdec --value 100nF
+# power
+connect 5V u1.VBUS headbar.+5V patbar.+5V cbulk.+
+connect 3V3 u1.3V3 oled.VCC bpm.VCC knob.3 cdec.1
+connect GND u1.GND oled.GND bpm.GND headbar.GND patbar.GND knob.1 bz.- cbulk.- cdec.2 play.2 track.2 s1.2 s2.2 s3.2 s4.2 s5.2 s6.2 s7.2 s8.2
+# displays, light bars, tempo knob and beeper
+connect SCL u1.GP9 oled.SCL
+connect SDA u1.GP12 oled.SDA
+connect TM_DIO u1.GP10 bpm.DIO
+connect TM_CLK u1.GP11 bpm.CLK
+connect BEEP u1.GP13 bz.+
+connect HEAD_DRV u1.GP14 rhead.1
+connect HEAD_DIN rhead.2 headbar.DIN
+connect PAT_DRV u1.GP15 rpat.1
+connect PAT_DIN rpat.2 patbar.DIN
+connect TEMPO u1.GP26 knob.W
+# transport and step buttons (left-to-right physical pin order)
+connect BTN_PLAY u1.GP1 play.1b
+connect BTN_TRACK u1.GP28 track.1b
+connect BTN_S1 u1.GP27 s1.1b
+connect BTN_S2 u1.GP22 s2.1b
+connect BTN_S3 u1.GP21 s3.1b
+connect BTN_S4 u1.GP20 s4.1b
+connect BTN_S5 u1.GP19 s5.1b
+connect BTN_S6 u1.GP18 s6.1b
+connect BTN_S7 u1.GP17 s7.1b
+connect BTN_S8 u1.GP16 s8.1b
+# placement: OLED and BPM digits side by side at top, two 8-light bars centred over
+# 8 step buttons at the front edge, transport left, knob and beeper right, Pico on back
+place u1 02V --side back --rot 90
+place oled 13AG
+place bpm 40Z --rot 270
+place bz 51AD --rot 180
+place knob 51N --rot 270
+place headbar 27R
+place patbar 27L
+place play 05C --rot 270
+place track 10C --rot 270
+place s1 17C --rot 270
+place s2 20C --rot 270
+place s3 23C --rot 270
+place s4 26C --rot 270
+place s5 29C --rot 270
+place s6 32C --rot 270
+place s7 35C --rot 270
+place s8 38C --rot 270
+place rhead 24U
+place rpat 24I
+place cbulk 03Z
+place cdec 45W

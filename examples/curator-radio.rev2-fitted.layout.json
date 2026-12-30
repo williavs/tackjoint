@@ -1,0 +1,256 @@
+{
+  "placed": {
+    "mcu": {
+      "side": "back",
+      "col": "07",
+      "row": "T",
+      "rot": 0,
+      "fitted": true
+    },
+    "tft": {
+      "side": "front",
+      "col": "08",
+      "row": "T",
+      "rot": 0,
+      "fitted": true
+    },
+    "rr": {
+      "side": "back",
+      "col": "02",
+      "row": "J",
+      "rot": 180
+    },
+    "er": {
+      "side": "back",
+      "col": "07",
+      "row": "I",
+      "rot": 90
+    },
+    "rl": {
+      "side": "back",
+      "col": "02",
+      "row": "F",
+      "rot": 180
+    },
+    "el": {
+      "side": "back",
+      "col": "07",
+      "row": "F",
+      "rot": 180
+    }
+  },
+  "wires": [
+    {
+      "id": "f_3v3_mcu",
+      "a": "07R",
+      "b": "enc.+",
+      "side": "front"
+    },
+    {
+      "id": "f_gnd_jack",
+      "a": "13M",
+      "b": "jack.SLEEVE",
+      "side": "back"
+    },
+    {
+      "id": "p2a",
+      "a": "07Q",
+      "b": "03K",
+      "side": "front"
+    },
+    {
+      "id": "p2b",
+      "a": "03K",
+      "b": "08T",
+      "side": "back",
+      "via": [
+        "08K"
+      ]
+    },
+    {
+      "id": "p3a",
+      "a": "07P",
+      "b": "09C",
+      "side": "front",
+      "via": [
+        "06O",
+        "02D"
+      ]
+    },
+    {
+      "id": "p3b",
+      "a": "09C",
+      "b": "09T",
+      "side": "back"
+    },
+    {
+      "id": "p4a",
+      "a": "07O",
+      "b": "10D",
+      "side": "front",
+      "via": [
+        "06N",
+        "03F",
+        "07D"
+      ]
+    },
+    {
+      "id": "p4b",
+      "a": "10D",
+      "b": "10T",
+      "side": "back"
+    },
+    {
+      "id": "p5a",
+      "a": "07N",
+      "b": "11E",
+      "side": "front",
+      "via": [
+        "06M",
+        "04G",
+        "06E"
+      ]
+    },
+    {
+      "id": "p5b",
+      "a": "11E",
+      "b": "11T",
+      "side": "back"
+    },
+    {
+      "id": "p6a",
+      "a": "07M",
+      "b": "12G",
+      "side": "front",
+      "via": [
+        "06L",
+        "05I",
+        "07G"
+      ]
+    },
+    {
+      "id": "p6b",
+      "a": "12G",
+      "b": "12T",
+      "side": "back"
+    },
+    {
+      "id": "p7",
+      "a": "01L",
+      "b": "02J",
+      "side": "front"
+    },
+    {
+      "id": "p8",
+      "a": "06J",
+      "b": "07I",
+      "side": "front"
+    },
+    {
+      "id": "p9",
+      "a": "07H",
+      "b": "jack.RING1",
+      "side": "front"
+    },
+    {
+      "id": "p10",
+      "a": "01M",
+      "b": "02F",
+      "side": "front",
+      "via": [
+        "03J"
+      ]
+    },
+    {
+      "id": "p11",
+      "a": "06F",
+      "b": "07F",
+      "side": "front"
+    },
+    {
+      "id": "p12",
+      "a": "08F",
+      "b": "jack.TIP",
+      "side": "front"
+    },
+    {
+      "id": "p13",
+      "a": "07S",
+      "b": "jack.RING2",
+      "side": "front"
+    },
+    {
+      "id": "p14",
+      "a": "jack.RING2",
+      "b": "jack.SLEEVE",
+      "side": "back"
+    },
+    {
+      "id": "wmy0hssiw9xx",
+      "a": "01R",
+      "b": "enc.CLK",
+      "side": "front"
+    },
+    {
+      "id": "wmy0hssjiz25",
+      "a": "01Q",
+      "b": "enc.DT",
+      "side": "front"
+    },
+    {
+      "id": "wmy0hssk47q1",
+      "a": "01O",
+      "b": "enc.SW",
+      "side": "front"
+    },
+    {
+      "id": "wmy0hssl3hs9",
+      "a": "01N",
+      "b": "bnext.leg0",
+      "side": "front"
+    },
+    {
+      "id": "f_bprev",
+      "a": "07L",
+      "b": "bprev.leg0",
+      "side": "front"
+    },
+    {
+      "id": "wmy0hssnxr5t",
+      "a": "14T",
+      "b": "enc.+",
+      "side": "back"
+    },
+    {
+      "id": "wmy0hssou92j",
+      "a": "13T",
+      "b": "13R",
+      "side": "back"
+    },
+    {
+      "id": "wmy0hsspm6i5",
+      "a": "13R",
+      "b": "13L",
+      "side": "back",
+      "kind": "solder"
+    },
+    {
+      "id": "wmy0hssqf58u",
+      "a": "13P",
+      "b": "enc.GND",
+      "side": "back"
+    },
+    {
+      "id": "wmy0hssr6pjz",
+      "a": "13N",
+      "b": "bnext.leg1",
+      "side": "back"
+    },
+    {
+      "id": "wmy0hsss7wpq",
+      "a": "13L",
+      "b": "bprev.leg1",
+      "side": "back"
+    }
+  ]
+}

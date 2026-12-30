@@ -1,0 +1,2719 @@
+{
+  "format": "perfboard-project",
+  "v": 1,
+  "id": "b_091441fd35",
+  "name": "Launch console",
+  "board": {
+    "cols": 68,
+    "rows": 45,
+    "pitch_mm": 2.54,
+    "colLabels": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68"
+    ],
+    "rowLabels": [
+      "AS",
+      "AR",
+      "AQ",
+      "AP",
+      "AO",
+      "AN",
+      "AM",
+      "AL",
+      "AK",
+      "AJ",
+      "AI",
+      "AH",
+      "AG",
+      "AF",
+      "AE",
+      "AD",
+      "AC",
+      "AB",
+      "AA",
+      "Z",
+      "Y",
+      "X",
+      "W",
+      "V",
+      "U",
+      "T",
+      "S",
+      "R",
+      "Q",
+      "P",
+      "O",
+      "N",
+      "M",
+      "L",
+      "K",
+      "J",
+      "I",
+      "H",
+      "G",
+      "F",
+      "E",
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "size_mm": [
+      176.72,
+      118.3
+    ],
+    "thickness_mm": 1.6,
+    "pads": "both",
+    "silkscreen": "both",
+    "flip": "page",
+    "plated": true
+  },
+  "parts": {
+    "u1": {
+      "label": "Raspberry Pi Pico",
+      "kind": "onboard",
+      "w": 8,
+      "h": 20,
+      "pins": [
+        [
+          0,
+          0,
+          "GP0"
+        ],
+        [
+          0,
+          1,
+          "GP1"
+        ],
+        [
+          0,
+          2,
+          "GND"
+        ],
+        [
+          0,
+          3,
+          "GP2"
+        ],
+        [
+          0,
+          4,
+          "GP3"
+        ],
+        [
+          0,
+          5,
+          "GP4"
+        ],
+        [
+          0,
+          6,
+          "GP5"
+        ],
+        [
+          0,
+          7,
+          "GND 2"
+        ],
+        [
+          0,
+          8,
+          "GP6"
+        ],
+        [
+          0,
+          9,
+          "GP7"
+        ],
+        [
+          0,
+          10,
+          "GP8"
+        ],
+        [
+          0,
+          11,
+          "GP9"
+        ],
+        [
+          0,
+          12,
+          "GND 3"
+        ],
+        [
+          0,
+          13,
+          "GP10"
+        ],
+        [
+          0,
+          14,
+          "GP11"
+        ],
+        [
+          0,
+          15,
+          "GP12"
+        ],
+        [
+          0,
+          16,
+          "GP13"
+        ],
+        [
+          0,
+          17,
+          "GND 4"
+        ],
+        [
+          0,
+          18,
+          "GP14"
+        ],
+        [
+          0,
+          19,
+          "GP15"
+        ],
+        [
+          7,
+          0,
+          "VBUS"
+        ],
+        [
+          7,
+          1,
+          "VSYS"
+        ],
+        [
+          7,
+          2,
+          "GND 5"
+        ],
+        [
+          7,
+          3,
+          "3V3_EN"
+        ],
+        [
+          7,
+          4,
+          "3V3"
+        ],
+        [
+          7,
+          5,
+          "ADC_VREF"
+        ],
+        [
+          7,
+          6,
+          "GP28"
+        ],
+        [
+          7,
+          7,
+          "AGND"
+        ],
+        [
+          7,
+          8,
+          "GP27"
+        ],
+        [
+          7,
+          9,
+          "GP26"
+        ],
+        [
+          7,
+          10,
+          "RUN"
+        ],
+        [
+          7,
+          11,
+          "GP22"
+        ],
+        [
+          7,
+          12,
+          "GND 6"
+        ],
+        [
+          7,
+          13,
+          "GP21"
+        ],
+        [
+          7,
+          14,
+          "GP20"
+        ],
+        [
+          7,
+          15,
+          "GP19"
+        ],
+        [
+          7,
+          16,
+          "GP18"
+        ],
+        [
+          7,
+          17,
+          "GND 7"
+        ],
+        [
+          7,
+          18,
+          "GP17"
+        ],
+        [
+          7,
+          19,
+          "GP16"
+        ]
+      ],
+      "size_mm": [
+        21,
+        52.3,
+        8.5
+      ],
+      "pin1_at_mm": [
+        -8.89,
+        23.48
+      ],
+      "standoff_mm": 2.5,
+      "credit": {
+        "name": "Perfwright",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-rpi-pico"
+    },
+    "oled": {
+      "label": "Flight OLED",
+      "kind": "onboard",
+      "w": 4,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "VCC"
+        ],
+        [
+          1,
+          0,
+          "GND"
+        ],
+        [
+          2,
+          0,
+          "SCL"
+        ],
+        [
+          3,
+          0,
+          "SDA"
+        ]
+      ],
+      "size_mm": [
+        27.3,
+        27.8,
+        2.1
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        12.45
+      ],
+      "standoff_mm": 2.5,
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-ssd1306-i2c-vcc-gnd"
+    },
+    "digits": {
+      "label": "Countdown / Alt",
+      "kind": "onboard",
+      "w": 4,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "CLK"
+        ],
+        [
+          1,
+          0,
+          "DIO"
+        ],
+        [
+          2,
+          0,
+          "VCC"
+        ],
+        [
+          3,
+          0,
+          "GND"
+        ]
+      ],
+      "size_mm": [
+        24,
+        42,
+        12
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        -18.46
+      ],
+      "standoff_mm": 2.5,
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-tm1637-display"
+    },
+    "thrust": {
+      "label": "Thrust bar",
+      "kind": "onboard",
+      "w": 3,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "+5V"
+        ],
+        [
+          1,
+          0,
+          "DIN"
+        ],
+        [
+          2,
+          0,
+          "GND"
+        ]
+      ],
+      "size_mm": [
+        51.2,
+        10.2,
+        5.7
+      ],
+      "pin1_at_mm": [
+        -2.54,
+        0
+      ],
+      "standoff_mm": 2.5,
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-ws2812b-strip"
+    },
+    "fuelbar": {
+      "label": "Fuel bar",
+      "kind": "onboard",
+      "w": 3,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "+5V"
+        ],
+        [
+          1,
+          0,
+          "DIN"
+        ],
+        [
+          2,
+          0,
+          "GND"
+        ]
+      ],
+      "size_mm": [
+        51.2,
+        10.2,
+        5.7
+      ],
+      "pin1_at_mm": [
+        -2.54,
+        0
+      ],
+      "standoff_mm": 2.5,
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-ws2812b-strip"
+    },
+    "throttle": {
+      "label": "Throttle",
+      "kind": "onboard",
+      "w": 3,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "W"
+        ],
+        [
+          2,
+          0,
+          "3"
+        ]
+      ],
+      "size_mm": [
+        10.6,
+        12.5,
+        20
+      ],
+      "pin1_at_mm": [
+        -2.54,
+        -6.25
+      ],
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "value": "10k",
+      "source": "pw-rv09-pot"
+    },
+    "bz": {
+      "label": "Beeper",
+      "kind": "onboard",
+      "w": 4,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ]
+      ],
+      "size_mm": [
+        12,
+        12,
+        9.5
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        0
+      ],
+      "credit": {
+        "name": "Perfwright",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-buzzer-passive"
+    },
+    "fuel": {
+      "label": "Fuel",
+      "kind": "onboard",
+      "w": 3,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "COM"
+        ],
+        [
+          2,
+          0,
+          "3"
+        ]
+      ],
+      "size_mm": [
+        7.62,
+        2.54,
+        5
+      ],
+      "pin1_at_mm": [
+        -2.54,
+        0
+      ],
+      "credit": {
+        "name": "Perfwright",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-toggle-spdt"
+    },
+    "pwr": {
+      "label": "Power",
+      "kind": "onboard",
+      "w": 3,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "COM"
+        ],
+        [
+          2,
+          0,
+          "3"
+        ]
+      ],
+      "size_mm": [
+        7.62,
+        2.54,
+        5
+      ],
+      "pin1_at_mm": [
+        -2.54,
+        0
+      ],
+      "credit": {
+        "name": "Perfwright",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-toggle-spdt"
+    },
+    "guid": {
+      "label": "Guidance",
+      "kind": "onboard",
+      "w": 3,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "COM"
+        ],
+        [
+          2,
+          0,
+          "3"
+        ]
+      ],
+      "size_mm": [
+        7.62,
+        2.54,
+        5
+      ],
+      "pin1_at_mm": [
+        -2.54,
+        0
+      ],
+      "credit": {
+        "name": "Perfwright",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-toggle-spdt"
+    },
+    "arm": {
+      "label": "Arm",
+      "kind": "onboard",
+      "w": 3,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "COM"
+        ],
+        [
+          2,
+          0,
+          "3"
+        ]
+      ],
+      "size_mm": [
+        7.62,
+        2.54,
+        5
+      ],
+      "pin1_at_mm": [
+        -2.54,
+        0
+      ],
+      "credit": {
+        "name": "Perfwright",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-toggle-spdt"
+    },
+    "launch": {
+      "label": "Launch",
+      "kind": "onboard",
+      "w": 6,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          5,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          5,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        12,
+        12,
+        8.5
+      ],
+      "pin1_at_mm": [
+        -6.25,
+        2.5
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH-12mm_Wuerth-430476085716.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-12mm-wuerth-4"
+    },
+    "abort": {
+      "label": "Abort",
+      "kind": "onboard",
+      "w": 6,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          5,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          5,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        12,
+        12,
+        8.5
+      ],
+      "pin1_at_mm": [
+        -6.25,
+        2.5
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH-12mm_Wuerth-430476085716.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-12mm-wuerth-4"
+    },
+    "lfuel": {
+      "label": "Fuel lamp",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        5.4,
+        5.8,
+        11.6
+      ],
+      "pin1_at_mm": [
+        -1.47,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D5.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "yellow",
+      "source": "kc-led-d5-0mm"
+    },
+    "lpwr": {
+      "label": "Power lamp",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        5.4,
+        5.8,
+        11.6
+      ],
+      "pin1_at_mm": [
+        -1.47,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D5.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "green",
+      "source": "kc-led-d5-0mm"
+    },
+    "lguid": {
+      "label": "Guidance lamp",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        5.4,
+        5.8,
+        11.6
+      ],
+      "pin1_at_mm": [
+        -1.47,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D5.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "yellow",
+      "source": "kc-led-d5-0mm"
+    },
+    "larm": {
+      "label": "Arm lamp",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        5.4,
+        5.8,
+        11.6
+      ],
+      "pin1_at_mm": [
+        -1.47,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D5.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "red",
+      "source": "kc-led-d5-0mm"
+    },
+    "lgo": {
+      "label": "Launch lamp",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        8.5,
+        9,
+        14
+      ],
+      "pin1_at_mm": [
+        -1.52,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D8.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "green",
+      "source": "kc-led-d8-0mm"
+    },
+    "labort": {
+      "label": "Abort lamp",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        8.5,
+        9,
+        14
+      ],
+      "pin1_at_mm": [
+        -1.52,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D8.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "red",
+      "source": "kc-led-d8-0mm"
+    },
+    "rfuel": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "220",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "rpwr": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "220",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "rguid": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "220",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "rarm": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "220",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "rgo": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "220",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "rabort": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "220",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "rthr": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "330",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "rfbar": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "330",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "cbulk": {
+      "label": "Electrolytic capacitor 6.3 mm",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "+"
+        ],
+        [
+          1,
+          0,
+          "-"
+        ]
+      ],
+      "size_mm": [
+        6.3,
+        6.3,
+        6.3
+      ],
+      "pin1_at_mm": [
+        -1.25,
+        0
+      ],
+      "guess": true,
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Capacitor_THT.3dshapes%2FCP_Radial_D6.3mm_P2.50mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        2
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "100uF",
+      "source": "kc-cp-radial-d6-3mm-p2-5"
+    },
+    "cdec": {
+      "label": "Ceramic capacitor 5 mm",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        5,
+        2.5,
+        5.1
+      ],
+      "pin1_at_mm": [
+        -1.25,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Capacitor_THT.3dshapes%2FC_Disc_D5.0mm_W2.5mm_P2.50mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "100nF",
+      "source": "kc-c-disc-d5-0mm-w2-5mm"
+    }
+  },
+  "nets": {
+    "5V": [
+      "u1.VBUS",
+      "thrust.+5V",
+      "fuelbar.+5V",
+      "cbulk.+"
+    ],
+    "3V3": [
+      "u1.3V3",
+      "oled.VCC",
+      "digits.VCC",
+      "throttle.3",
+      "cdec.1"
+    ],
+    "GND": [
+      "u1.GND",
+      "oled.GND",
+      "digits.GND",
+      "thrust.GND",
+      "fuelbar.GND",
+      "throttle.1",
+      "bz.-",
+      "cbulk.-",
+      "cdec.2",
+      "fuel.COM",
+      "pwr.COM",
+      "guid.COM",
+      "arm.COM",
+      "launch.2",
+      "abort.2",
+      "lfuel.K",
+      "lpwr.K",
+      "lguid.K",
+      "larm.K",
+      "lgo.K",
+      "labort.K"
+    ],
+    "SDA": [
+      "u1.GP8",
+      "oled.SDA"
+    ],
+    "SCL": [
+      "u1.GP9",
+      "oled.SCL"
+    ],
+    "TM_DIO": [
+      "u1.GP10",
+      "digits.DIO"
+    ],
+    "TM_CLK": [
+      "u1.GP11",
+      "digits.CLK"
+    ],
+    "BEEP": [
+      "u1.GP13",
+      "bz.+"
+    ],
+    "THR_DRV": [
+      "u1.GP14",
+      "rthr.1"
+    ],
+    "THR_DIN": [
+      "rthr.2",
+      "thrust.DIN"
+    ],
+    "FBAR_DRV": [
+      "u1.GP15",
+      "rfbar.1"
+    ],
+    "FBAR_DIN": [
+      "rfbar.2",
+      "fuelbar.DIN"
+    ],
+    "THROTTLE": [
+      "u1.GP26",
+      "throttle.W"
+    ],
+    "SW_FUEL": [
+      "u1.GP28",
+      "fuel.3"
+    ],
+    "SW_PWR": [
+      "u1.GP27",
+      "pwr.3"
+    ],
+    "SW_GUID": [
+      "u1.GP22",
+      "guid.3"
+    ],
+    "SW_ARM": [
+      "u1.GP21",
+      "arm.3"
+    ],
+    "BTN_LAUNCH": [
+      "u1.GP20",
+      "launch.1b"
+    ],
+    "BTN_ABORT": [
+      "u1.GP19",
+      "abort.1b"
+    ],
+    "LED_FUEL_DRV": [
+      "u1.GP2",
+      "rfuel.1"
+    ],
+    "LED_FUEL": [
+      "rfuel.2",
+      "lfuel.A"
+    ],
+    "LED_PWR_DRV": [
+      "u1.GP3",
+      "rpwr.1"
+    ],
+    "LED_PWR": [
+      "rpwr.2",
+      "lpwr.A"
+    ],
+    "LED_GUID_DRV": [
+      "u1.GP4",
+      "rguid.1"
+    ],
+    "LED_GUID": [
+      "rguid.2",
+      "lguid.A"
+    ],
+    "LED_ARM_DRV": [
+      "u1.GP16",
+      "rarm.1"
+    ],
+    "LED_ARM": [
+      "rarm.2",
+      "larm.A"
+    ],
+    "LED_GO_DRV": [
+      "u1.GP18",
+      "rgo.1"
+    ],
+    "LED_GO": [
+      "rgo.2",
+      "lgo.A"
+    ],
+    "LED_ABORT_DRV": [
+      "u1.GP17",
+      "rabort.1"
+    ],
+    "LED_ABORT": [
+      "rabort.2",
+      "labort.A"
+    ]
+  },
+  "layout": {
+    "placed": {
+      "u1": {
+        "side": "back",
+        "col": "15",
+        "row": "X",
+        "rot": 90,
+        "pin1_checked": "yes"
+      },
+      "oled": {
+        "side": "front",
+        "col": "20",
+        "row": "AS",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "digits": {
+        "side": "front",
+        "col": "48",
+        "row": "AL",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "bz": {
+        "side": "front",
+        "col": "61",
+        "row": "AO",
+        "rot": 180,
+        "pin1_checked": "yes"
+      },
+      "thrust": {
+        "side": "front",
+        "col": "16",
+        "row": "AF",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "fuelbar": {
+        "side": "front",
+        "col": "51",
+        "row": "AF",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "cbulk": {
+        "side": "front",
+        "col": "14",
+        "row": "AB",
+        "rot": 90,
+        "pin1_checked": "yes"
+      },
+      "cdec": {
+        "side": "front",
+        "col": "19",
+        "row": "AB",
+        "rot": 90,
+        "pin1_checked": "yes"
+      },
+      "rthr": {
+        "side": "front",
+        "col": "34",
+        "row": "AB",
+        "rot": 180,
+        "pin1_checked": "yes"
+      },
+      "rfbar": {
+        "side": "front",
+        "col": "44",
+        "row": "AB",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "rfuel": {
+        "side": "front",
+        "col": "11",
+        "row": "M",
+        "rot": 180,
+        "pin1_checked": "yes"
+      },
+      "rpwr": {
+        "side": "front",
+        "col": "18",
+        "row": "M",
+        "rot": 180,
+        "pin1_checked": "yes"
+      },
+      "rguid": {
+        "side": "front",
+        "col": "25",
+        "row": "M",
+        "rot": 180,
+        "pin1_checked": "yes"
+      },
+      "rarm": {
+        "side": "front",
+        "col": "32",
+        "row": "M",
+        "rot": 180,
+        "pin1_checked": "yes"
+      },
+      "rgo": {
+        "side": "front",
+        "col": "42",
+        "row": "M",
+        "rot": 180,
+        "pin1_checked": "yes"
+      },
+      "rabort": {
+        "side": "front",
+        "col": "52",
+        "row": "M",
+        "rot": 180,
+        "pin1_checked": "yes"
+      },
+      "lfuel": {
+        "side": "front",
+        "col": "07",
+        "row": "J",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "lpwr": {
+        "side": "front",
+        "col": "14",
+        "row": "J",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "lguid": {
+        "side": "front",
+        "col": "21",
+        "row": "J",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "larm": {
+        "side": "front",
+        "col": "28",
+        "row": "J",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "lgo": {
+        "side": "front",
+        "col": "38",
+        "row": "J",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "labort": {
+        "side": "front",
+        "col": "48",
+        "row": "J",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "fuel": {
+        "side": "front",
+        "col": "07",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "pwr": {
+        "side": "front",
+        "col": "14",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "guid": {
+        "side": "front",
+        "col": "21",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "arm": {
+        "side": "front",
+        "col": "28",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "launch": {
+        "side": "front",
+        "col": "35",
+        "row": "F",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "abort": {
+        "side": "front",
+        "col": "45",
+        "row": "F",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "throttle": {
+        "side": "front",
+        "col": "61",
+        "row": "E",
+        "rot": 270,
+        "pin1_checked": "yes"
+      }
+    },
+    "wires": [
+      {
+        "id": "aw1",
+        "a": "48M",
+        "b": "48K",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "aw2",
+        "a": "28M",
+        "b": "28K",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "aw3",
+        "a": "07M",
+        "b": "07K",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "aw4",
+        "a": "38M",
+        "b": "38K",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "aw5",
+        "a": "21M",
+        "b": "21K",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "aw6",
+        "a": "14M",
+        "b": "14K",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "aw7",
+        "a": "33X",
+        "b": "34AA",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "33W",
+          "40W",
+          "40AC",
+          "35AC",
+          "35AA"
+        ]
+      },
+      {
+        "id": "aw8",
+        "a": "34AA",
+        "b": "34AB",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw9",
+        "a": "34Q",
+        "b": "33O",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "35Q",
+          "35N",
+          "33N"
+        ]
+      },
+      {
+        "id": "aw10",
+        "a": "33O",
+        "b": "32M",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw11",
+        "a": "48AB",
+        "b": "52AF",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw12",
+        "a": "19X",
+        "b": "18N",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw13",
+        "a": "18N",
+        "b": "18M",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw14",
+        "a": "28Q",
+        "b": "27M",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw15",
+        "a": "27M",
+        "b": "28E",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw16",
+        "a": "34X",
+        "b": "39Z",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw17",
+        "a": "39Z",
+        "b": "44AB",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw18",
+        "a": "31Q",
+        "b": "34O",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw19",
+        "a": "34O",
+        "b": "42M",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw20",
+        "a": "20X",
+        "b": "24O",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw21",
+        "a": "24O",
+        "b": "25M",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "25O"
+        ]
+      },
+      {
+        "id": "aw22",
+        "a": "26Q",
+        "b": "24N",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "26S",
+          "39S",
+          "39N",
+          "36N",
+          "36M",
+          "35M",
+          "35I",
+          "26I",
+          "26N"
+        ]
+      },
+      {
+        "id": "aw23",
+        "a": "24N",
+        "b": "21E",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw24",
+        "a": "30AB",
+        "b": "17AF",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "30AE",
+          "17AE"
+        ]
+      },
+      {
+        "id": "aw25",
+        "a": "18X",
+        "b": "13P",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw26",
+        "a": "13P",
+        "b": "11M",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw27",
+        "a": "23Q",
+        "b": "17I",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw28",
+        "a": "17I",
+        "b": "14E",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw29",
+        "a": "29Q",
+        "b": "30O",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw30",
+        "a": "30O",
+        "b": "35F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw31",
+        "a": "33Q",
+        "b": "38P",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "33R",
+          "38R"
+        ]
+      },
+      {
+        "id": "aw32",
+        "a": "38P",
+        "b": "52M",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw33",
+        "a": "25X",
+        "b": "28AI",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "25AC",
+          "28AC"
+        ]
+      },
+      {
+        "id": "aw34",
+        "a": "28AI",
+        "b": "23AS",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw35",
+        "a": "26X",
+        "b": "26Z",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw36",
+        "a": "26Z",
+        "b": "22AS",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw37",
+        "a": "21Q",
+        "b": "17K",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw38",
+        "a": "17K",
+        "b": "07E",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw39",
+        "a": "30Q",
+        "b": "34K",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw40",
+        "a": "34K",
+        "b": "45F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw41",
+        "a": "29X",
+        "b": "31AA",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw42",
+        "a": "31AA",
+        "b": "48AL",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw43",
+        "a": "28X",
+        "b": "30AA",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw44",
+        "a": "30AA",
+        "b": "48AM",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw45",
+        "a": "31X",
+        "b": "38AB",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw46",
+        "a": "38AB",
+        "b": "61AO",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw47",
+        "a": "24Q",
+        "b": "27O",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw48",
+        "a": "27O",
+        "b": "61F",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "27P",
+          "37P",
+          "37O",
+          "41O",
+          "41N",
+          "46N",
+          "46J",
+          "47J",
+          "47C",
+          "62C",
+          "62F"
+        ]
+      },
+      {
+        "id": "aw49",
+        "a": "15Q",
+        "b": "12Y",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw50",
+        "a": "12Y",
+        "b": "14AB",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw51",
+        "a": "14AB",
+        "b": "16AF",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw52",
+        "a": "16AF",
+        "b": "51AF",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "13AF",
+          "13Y",
+          "47Y",
+          "47AF"
+        ]
+      },
+      {
+        "id": "aw53",
+        "a": "19Q",
+        "b": "20AA",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw54",
+        "a": "20AA",
+        "b": "19AB",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw55",
+        "a": "20AA",
+        "b": "20AS",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw56",
+        "a": "20AS",
+        "b": "48AN",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "05AS",
+          "05B",
+          "63B",
+          "63AQ",
+          "47AQ",
+          "47AN"
+        ]
+      },
+      {
+        "id": "aw57",
+        "a": "20AS",
+        "b": "61G",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "20AP",
+          "04AP",
+          "04A",
+          "64A",
+          "64G"
+        ]
+      },
+      {
+        "id": "aw58",
+        "a": "17X",
+        "b": "18Z",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw59",
+        "a": "18Z",
+        "b": "19AA",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw60",
+        "a": "19AA",
+        "b": "14AA",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "aw61",
+        "a": "18Z",
+        "b": "18AF",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw62",
+        "a": "18AF",
+        "b": "21AS",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw63",
+        "a": "17X",
+        "b": "17O",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "17AC",
+          "16AC",
+          "16AD",
+          "12AD",
+          "12Z",
+          "11Z",
+          "11O"
+        ]
+      },
+      {
+        "id": "aw64",
+        "a": "17O",
+        "b": "14J",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw65",
+        "a": "14J",
+        "b": "14D",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "13J",
+          "13I",
+          "12I",
+          "12N",
+          "13N",
+          "13O",
+          "16O",
+          "16P",
+          "19P",
+          "19D"
+        ]
+      },
+      {
+        "id": "aw66",
+        "a": "14D",
+        "b": "07D",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw67",
+        "a": "07D",
+        "b": "07J",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "06D",
+          "06J"
+        ]
+      },
+      {
+        "id": "aw68",
+        "a": "07J",
+        "b": "21J",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "13J",
+          "13N",
+          "17N",
+          "17L",
+          "20L",
+          "20J"
+        ]
+      },
+      {
+        "id": "aw69",
+        "a": "21J",
+        "b": "21D",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "21F",
+          "20F",
+          "20D"
+        ]
+      },
+      {
+        "id": "aw70",
+        "a": "21D",
+        "b": "28D",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw71",
+        "a": "28D",
+        "b": "28J",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "29D",
+          "29J"
+        ]
+      },
+      {
+        "id": "aw72",
+        "a": "28J",
+        "b": "35D",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw73",
+        "a": "40D",
+        "b": "45D",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "aw74",
+        "a": "40D",
+        "b": "38J",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "40E",
+          "46E",
+          "46I",
+          "39I",
+          "39J"
+        ]
+      },
+      {
+        "id": "aw75",
+        "a": "50D",
+        "b": "48J",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw76",
+        "a": "50D",
+        "b": "61E",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw77",
+        "a": "48J",
+        "b": "53AF",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "53J"
+        ]
+      },
+      {
+        "id": "aw78",
+        "a": "53AF",
+        "b": "48AO",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "62AF",
+          "62AP",
+          "48AP"
+        ]
+      },
+      {
+        "id": "aw79",
+        "a": "48AO",
+        "b": "58AO",
+        "side": "back",
+        "kind": "jumper"
+      }
+    ]
+  },
+  "updated": "2026-12-29T07:35:25.181Z",
+  "code": {
+    "name": "main.py",
+    "text": "# Launch console: mission control panel for Raspberry Pi Pico (MicroPython).\n# Flip Fuel, Power, Guidance and Arm on, then press Launch; throttle sets thrust in flight.\n# Copy ssd1306.py and tm1637.py to the Pico alongside main.py.\nfrom machine import Pin, I2C, ADC, PWM\nimport neopixel, ssd1306, tm1637, time\n\nFAST = True  # True = 5 s demo countdown; set False for full 10 s countdown\nTARGET_ALT, DEMO_AFTER_MS = 200.0, 8000\n\noled = ssd1306.SSD1306_I2C(128, 64, I2C(0, scl=Pin(9), sda=Pin(8), freq=400000))\ndigits = tm1637.TM1637(clk=Pin(11), dio=Pin(10))\nthrust_bar = neopixel.NeoPixel(Pin(14), 8)\nfuel_bar = neopixel.NeoPixel(Pin(15), 8)\nthrottle = ADC(26)\nbeeper = PWM(Pin(13))\nbeeper.duty_u16(0)\n\nSW_NAMES = (\"FUEL\", \"PWR\", \"GUID\", \"ARM\")\nsw_pins = [Pin(p, Pin.IN, Pin.PULL_UP) for p in (28, 27, 22, 21)]\nlaunch_btn, abort_btn = Pin(20, Pin.IN, Pin.PULL_UP), Pin(19, Pin.IN, Pin.PULL_UP)\nsw_leds = [Pin(p, Pin.OUT, value=0) for p in (2, 3, 4, 16)]\ngo_led, abort_led = Pin(18, Pin.OUT, value=0), Pin(17, Pin.OUT, value=0)\n\nCHECK, READY, COUNT, FLIGHT, ORBIT, NOFUEL, ABORT, DEMO = range(8)\nSTARS = ((72, 16), (86, 26), (114, 19), (78, 42), (108, 36), (96, 52), (120, 48))\nT_LIFTOFF = ((440, 80), (660, 80), (880, 90), (1175, 130))\nT_ABORT = ((420, 100), (300, 100), (200, 110), (130, 160))\nT_ORBIT = ((523, 90), (659, 90), (784, 90), (1047, 180))\n\nstate = CHECK\nt_start = last_sim = last_anim = last_blink = time.ticks_ms()\nhad_input = blink_on = arm_cleared = False\ncount_sec = next_tick = last_rumble = star_off = demo_step = 0\nalt, fuel, shown_txt = 0.0, 100.0, \"\"\ntone_q, tone_end = [], 0\n\n\ndef play(seq):\n    global tone_q, tone_end\n    tone_q, tone_end = list(seq), 0\n\ndef step_audio(now):\n    global tone_end\n    if tone_end and time.ticks_diff(now, tone_end) < 0: return\n    if tone_q:\n        hz, ms = tone_q.pop(0)\n        if hz > 0: beeper.freq(hz); beeper.duty_u16(20000)\n        else: beeper.duty_u16(0)\n        tone_end = time.ticks_add(now, ms)\n    elif tone_end:\n        beeper.duty_u16(0); tone_end = 0\n\ndef set_digits(txt):\n    global shown_txt\n    if txt != shown_txt:\n        shown_txt = txt\n        digits.show(txt)\n\ndef thr_col(i): return (30, 210, 60) if i < 3 else ((235, 175, 20) if i < 6 else (235, 45, 25))\ndef fuel_col(n): return (235, 45, 25) if n <= 2 else ((235, 175, 20) if n <= 4 else (25, 185, 235))\n\ndef fill_bar(bar, fn):\n    for i in range(8): bar[i] = fn(i)\n    bar.write()\n\ndef update_bars(sw, thr):\n    nf = min(8, int((fuel / 100.0) * 8 + 0.99)) if fuel > 0 else 0\n    if state == DEMO:\n        p = demo_step % 8\n        fill_bar(thrust_bar, lambda i: thr_col(i) if i == p else (0, 0, 0))\n        fill_bar(fuel_bar, lambda i: (25, 185, 235) if i == 7 - p else (0, 0, 0))\n    elif state == FLIGHT:\n        nt = max(1, min(8, int(thr * 7.99) + 1)) if thr >= 0.04 else 0\n        fill_bar(thrust_bar, lambda i: thr_col(i) if i < nt else (0, 0, 0))\n        fill_bar(fuel_bar, lambda i: fuel_col(nf) if i < nf else (0, 0, 0))\n    else:\n        fill_bar(thrust_bar, lambda i: (0, 0, 0))\n        if state == ORBIT: fill_bar(fuel_bar, lambda i: fuel_col(nf) if i < nf else (0, 0, 0))\n        else: fill_bar(fuel_bar, lambda i: (25, 185, 235) if sw[0] else (0, 0, 0))\n\ndef draw_rocket(cx, cy, flame):\n    oled.line(cx, cy - 11, cx - 4, cy - 4, 1); oled.line(cx, cy - 11, cx + 4, cy - 4, 1)\n    oled.rect(cx - 4, cy - 4, 9, 13, 1); oled.fill_rect(cx - 1, cy - 1, 3, 3, 1)\n    oled.line(cx - 4, cy + 5, cx - 8, cy + 10, 1); oled.line(cx + 4, cy + 5, cx + 8, cy + 10, 1)\n    if flame > 0:\n        oled.line(cx - 2, cy + 9, cx, cy + 9 + flame, 1)\n        oled.line(cx + 2, cy + 9, cx, cy + 9 + flame, 1)\n        oled.vline(cx, cy + 9, max(1, flame - 2), 1)\n\ndef draw_pad(flame=0):\n    oled.hline(74, 58, 44, 1); oled.vline(78, 22, 36, 1)\n    draw_rocket(98, 46, flame)\n\ndef draw_oled(sw, thr):\n    oled.fill(0)\n    if state == DEMO:\n        oled.text(\"LAUNCH\", 2, 6); oled.text(\"CONSOLE\", 2, 18); oled.text(\"DEMO\", 2, 38)\n        oled.hline(0, 56, 128, 1); draw_rocket(96, 38, 4 + (demo_step % 3) * 3)\n        oled.show(); return\n    hdr = (\"CHECK\", \"READY\", \"T-%02d\" % count_sec, \"FLIGHT\", \"ORBIT\", \"NO FUEL\", \"ABORT\")[state]\n    oled.text(hdr, 0, 0); oled.hline(0, 10, 128, 1)\n    if state == CHECK:\n        y = 14\n        for i, name in enumerate(SW_NAMES):\n            if not sw[i]: oled.text(\"-\" + name, 0, y); y += 11\n        draw_pad()\n    elif state in (READY, COUNT):\n        oled.text(\"PRESS\" if state == READY else \"COUNT\", 0, 24)\n        oled.text(\"LAUNCH\" if state == READY else \"DOWN\", 0, 36)\n        draw_pad(3 if state == COUNT and count_sec <= 2 else 0)\n    elif state == FLIGHT:\n        oled.text(\"%3dkm\" % int(alt), 80, 0)\n        oled.text(\"THR%3d\" % int(thr * 100), 0, 22); oled.text(\"FUL%3d\" % int(fuel), 0, 36)\n        for sx, sy in STARS: oled.pixel(sx, 12 + ((sy + star_off) % 50), 1)\n        draw_rocket(96, 32, 3 + int(thr * 13))\n    elif state == ORBIT:\n        oled.text(\"200 km\", 0, 20); oled.text(\"ARM RST\", 0, 42)\n        oled.ellipse(98, 72, 36, 24, 1)\n        for sx, sy in STARS[:5]: oled.pixel(sx, sy, 1)\n        oled.fill_rect(94, 28, 8, 4, 1); oled.hline(90, 30, 16, 1)\n    else:\n        oled.text(\"ARM RST\", 0, 32)\n        oled.line(82, 22, 114, 54, 1); oled.line(114, 22, 82, 54, 1)\n    oled.show()\n\ndef update_lamps(sw):\n    if state == DEMO:\n        k = demo_step % 6\n        for i, led in enumerate(sw_leds): led.value(1 if i == k else 0)\n        go_led.value(1 if k == 4 else 0); abort_led.value(1 if k == 5 else 0)\n        return\n    for i, led in enumerate(sw_leds): led.value(sw[i])\n    go_led.value(1 if (state == READY and blink_on) or state in (COUNT, FLIGHT, ORBIT) else 0)\n    abort_led.value(1 if state in (ABORT, NOFUEL) else 0)\n\ndef end_state(new_st, txt, tune, msg, arm_on):\n    global state, arm_cleared\n    state, arm_cleared = new_st, not arm_on\n    set_digits(txt); play(tune); print(msg)\n\n\nsw = [0 if p.value() else 1 for p in sw_pins]\nthr = throttle.read_u16() / 65535.0\nset_digits(\"chck\")\nupdate_lamps(sw)\nupdate_bars(sw, thr)\ndraw_oled(sw, thr)\nprev_sw, was_l, was_a = list(sw), 1, 1\n\nwhile True:\n    now = time.ticks_ms()\n    step_audio(now)\n    sw = [0 if p.value() else 1 for p in sw_pins]\n    thr = throttle.read_u16() / 65535.0\n    lv, av = launch_btn.value(), abort_btn.value()\n    l_edge, a_edge = was_l and not lv, was_a and not av\n    was_l, was_a = lv, av\n\n    sw_chg = sw != prev_sw\n    if sw_chg or l_edge or a_edge:\n        had_input = True\n        if state == DEMO:\n            state = CHECK\n            set_digits(\"chck\")\n    prev_sw = list(sw)\n    dirty = sw_chg\n\n    if state == CHECK:\n        if all(sw):\n            state, blink_on, last_blink = READY, True, now\n            set_digits(\"rdy \")\n            print(\"ready\")\n            dirty = True\n        elif not had_input and time.ticks_diff(now, t_start) >= DEMO_AFTER_MS:\n            state, demo_step, last_anim, dirty = DEMO, 0, now, True\n    elif state == DEMO:\n        if time.ticks_diff(now, last_anim) >= 220:\n            last_anim, demo_step, dirty = now, demo_step + 1, True\n            set_digits(\"%4d\" % (demo_step % 1000))\n    elif state == READY:\n        if not all(sw):\n            state, dirty = CHECK, True\n            set_digits(\"chck\")\n        elif l_edge:\n            state, count_sec = COUNT, 5 if FAST else 10\n            next_tick = time.ticks_add(now, 1000)\n            set_digits(\"t-%02d\" % count_sec)\n            play(((880, 70),))\n            print(\"T-%d\" % count_sec)\n            dirty = True\n        elif time.ticks_diff(now, last_blink) >= 300:\n            last_blink, blink_on = now, not blink_on\n            update_lamps(sw)\n    elif state == COUNT:\n        if a_edge or not sw[3]:\n            end_state(ABORT, \"abrt\", T_ABORT, \"abort\", bool(sw[3]))\n            dirty = True\n        elif time.ticks_diff(now, next_tick) >= 0:\n            count_sec -= 1\n            next_tick = time.ticks_add(next_tick, 1000)\n            if count_sec > 0:\n                set_digits(\"t-%02d\" % count_sec)\n                play(((880, 70),))\n                print(\"T-%d\" % count_sec)\n            else:\n                state, alt, fuel, last_sim = FLIGHT, 0.0, 100.0, now\n                last_rumble = time.ticks_add(now, 420)\n                set_digits(\"   0\")\n                play(T_LIFTOFF)\n                print(\"lift-off\")\n            dirty = True\n    elif state == FLIGHT:\n        if a_edge:\n            end_state(ABORT, \"abrt\", T_ABORT, \"abort\", bool(sw[3]))\n            dirty = True\n        elif time.ticks_diff(now, last_sim) >= 120:\n            dt = time.ticks_diff(now, last_sim) / 1000.0\n            last_sim = now\n            alt += max(0.0, 100.0 * thr - 15.0) * dt\n            fuel = max(0.0, fuel - (8.0 + 16.0 * thr) * dt)\n            star_off = (star_off + 2 + int(thr * 4)) % 50\n            if alt >= TARGET_ALT:\n                alt = TARGET_ALT\n                end_state(ORBIT, \"orbt\", T_ORBIT, \"orbit\", bool(sw[3]))\n            elif fuel <= 0.0:\n                end_state(NOFUEL, \"fuel\", T_ABORT, \"no fuel\", bool(sw[3]))\n            else:\n                set_digits(\"%4d\" % int(alt))\n                if not tone_q and time.ticks_diff(now, last_rumble) >= 220:\n                    last_rumble = now\n                    play(((90 + int(thr * 60), 85),))\n            dirty = True\n    else:\n        if not sw[3]:\n            arm_cleared = True\n        elif arm_cleared and sw[3]:\n            state, arm_cleared, dirty = CHECK, False, True\n            set_digits(\"chck\")\n\n    if dirty:\n        update_lamps(sw)\n        update_bars(sw, thr)\n        draw_oled(sw, thr)\n    time.sleep_ms(20)\n"
+  }
+}

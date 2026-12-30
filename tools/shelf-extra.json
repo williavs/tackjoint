@@ -1,0 +1,212 @@
+{
+  "about": "Parts that hang on leads and get glued, with sizes read from a maker datasheet or an open footprint. Applied by tools/merge-perfwright-shelf.py after the Perfwright merge. `read` is what was read at `page`; it is not copied into shelf.json. Sizes are [w across, l along, h] in mm; pin spots are rounded to the 2.54 mm grid (the part sits off the board, so they only place its picture when glued).",
+  "credit": {
+    "name": "Maker datasheets and open footprints (sizes only)",
+    "licence": "Dimensions only (facts); no drawings, text or models copied",
+    "url": "https://github.com/williavs/tackjoint"
+  },
+  "fix": {
+    "pw-speaker-8r": {
+      "name": "Speaker 8 ohm 40 mm, 2 W (wires)",
+      "body": { "w": 40, "l": 40, "h": 5 },
+      "at": [1.27, 0],
+      "off": true,
+      "guess": true,
+      "page": "https://docs.rs-online.com/d0d5/A700000015754162.pdf",
+      "read": "PUI Audio AS04008MR-2-LWC80 data sheet: 40 mm diameter x 5.0 mm, 8 ohm, rated 2 W, lead wire connector; same on puiaudio.com/products/as04008mr-2-lwc80 (40 x 40 x 5 mm). Old body 5.08 x 2.54 x 8.5 was Perfwright's two solder pads."
+    },
+    "pw-ws2812b-strip": {
+      "body": { "w": 51.2, "l": 10.2, "h": 5.7 },
+      "at": [2.54, 0],
+      "page": "https://www.adafruit.com/product/1426",
+      "read": "Adafruit NeoPixel Stick 8 x 5050 RGB LED (product 1426): 51.1 x 10.2 x 3.2 mm (8 LEDs at 6.4 mm pitch), standing on a 2.5 mm 3-pin header -> 51.2 x 10.2 x 5.7 mm."
+    },
+    "fz-rotary-encoder-fix": {
+      "at": [2.54, -7.5],
+      "body": { "h": 5, "l": 13.2, "w": 12.4 },
+      "page": "https://tech.alpsalpine.com/cms.media/product_catalog_ec_02_ec12e_en_83b4ff2fe9.pdf",
+      "read": "Alps Alpine EC12E (STEC12E07) Drawing No. 1 (p. 2): body 12.4 x 13.2 x 5.0 mm, centred horizontally on pin C (x=2.54 mm) and 7.5 mm from A-C-B pin row to mounting-tab/body centreline -> centre [2.54, -7.5]."
+    },
+    "pw-ds3231-rtc": {
+      "at": [6.35, 16.46],
+      "page": "https://elecrow.com/rtc-eeprom-module-ds3231-at24c32-p-863.html",
+      "read": "ZS-042 38 x 22 x 14 mm (perfwright sizes.json); pins GND..32K are reversed 180 deg vs pw-ds3231 (32K..GND), so the board extends +y (+16.46 mm) instead of -16.46 mm."
+    },
+    "af-adafruit-esp32-feathe": {
+      "at": [19.04, -10.15],
+      "body": { "h": 7.2, "l": 22.86, "w": 50.8 },
+      "page": "https://www.adafruit.com/product/5400",
+      "read": "Adafruit ESP32 Feather V2: Eagle .brd layer 20 PCB is 50.80 x 22.86 mm (https://raw.githubusercontent.com/adafruit/Adafruit-ESP32-Feather-V2-PCB/main/Adafruit%20ESP32%20Feather%20V2.brd); product page gives height 7.2 mm (52.3 x 22.8 x 7.2 mm). Position [19.04, -10.15] from drawing outline [-6.37..44.45] x [-21.57..1.27] (50.82 x 22.84 mm, within 0.02 mm of source)."
+    },
+    "af-adafruit-feather-esp3": {
+      "at": [19.07, -10.14],
+      "body": { "h": 3, "l": 22.86, "w": 50.8 },
+      "guess": true,
+      "page": "https://raw.githubusercontent.com/adafruit/Adafruit-ESP32-C6-Feather-PCB/main/Adafruit%20Feather%20ESP32-C6.brd",
+      "read": "Adafruit Feather ESP32-C6: Eagle .brd layer 20 PCB and fab print (2.00 x 0.90 in) give 50.80 x 22.86 mm; height not found so h=3 and guess=true stay. Position [19.07, -10.14] from drawing outline [-6.32..44.45] x [-21.56..1.27] (50.77 x 22.83 mm, within 0.03 mm of source)."
+    },
+    "af-adafruit-feather-m0-a": {
+      "at": [19.05, -10.16],
+      "body": { "h": 8, "l": 22.86, "w": 50.8 },
+      "page": "https://www.adafruit.com/product/2796",
+      "read": "Adafruit Feather M0 Adalogger: Eagle .brd layer 20 PCB is x:0..50.80, y:0..22.86 mm with JP1 1X16_ROUND at (25.4,1.27) R180 (!RESET pad 16 at 6.35,1.27) and JP3 1X12_ROUND at (30.48,21.59) R0 -> PCB [-6.35..44.45] x [-21.59..1.27], centre [19.05, -10.16] (https://raw.githubusercontent.com/adafruit/Adafruit-Feather-M0-Adalogger-PCB/master/Adafruit%20Feather%20M0%20Adalogger.brd); product page gives height 8 mm."
+    },
+    "af-adafruit-feather-m0-w": {
+      "at": [20.3, -10.16],
+      "body": { "h": 8, "l": 22.86, "w": 53.34 },
+      "page": "https://www.adafruit.com/product/3010",
+      "read": "Adafruit Feather M0 WINC1500: Eagle .brd layer 20 PCB is 53.34 x 22.86 mm (https://raw.githubusercontent.com/adafruit/Adafruit-Feather-M0-WiFi-WINC1500-PCB/master/Adafruit%20Feather%20M0%20WiFi.brd); product page gives height 8 mm (53.65 x 22.8 x 8 mm). Position [20.3, -10.16] from drawing outline [-6.38..46.98] x [-21.59..1.27] (53.36 x 22.86 mm, within 0.02 mm of source)."
+    },
+    "af-adafruit-feather-nrf5": {
+      "at": [19.05, -10.16],
+      "body": { "h": 7.1, "l": 22.86, "w": 50.8 },
+      "page": "https://www.adafruit.com/product/3406",
+      "read": "Adafruit Feather nRF52: Eagle .brd rev G layer 20 PCB is 50.80 x 22.86 mm (https://raw.githubusercontent.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB/master/Adafruit%20nRF52%20Bluefruit%20Feather%20rev%20G.brd); product page gives height 7.1 mm (51 x 22.9 x 7.1 mm). Position [19.05, -10.16] from drawing outline [-6.36..44.45] x [-21.59..1.27] (50.81 x 22.86 mm, within 0.01 mm of source)."
+    },
+    "af-adafruit-feather-rp20": {
+      "at": [19.04, -10.14],
+      "body": { "h": 7.2, "l": 22.86, "w": 50.8 },
+      "page": "https://www.adafruit.com/product/5980",
+      "read": "Adafruit Feather RP2040 Adalogger: Eagle .brd layer 20 PCB is 50.80 x 22.86 mm (https://raw.githubusercontent.com/adafruit/Adafruit-Feather-RP2040-Adalogger-PCB/main/Adafruit%20Feather%20RP2040%20Adalogger.brd); product page gives height 7.2 mm (52.1 x 23.0 x 7.2 mm). Position [19.04, -10.14] from drawing outline [-6.34..44.42] x [-21.57..1.28] (50.76 x 22.85 mm, within 0.04 mm of source)."
+    },
+    "af-adafruit-huzzah32-esp": {
+      "at": [19.05, -10.16],
+      "body": { "h": 7.3, "l": 22.86, "w": 50.8 },
+      "page": "https://www.adafruit.com/product/3405",
+      "read": "Adafruit HUZZAH32 ESP32 Feather: Eagle .brd layer 20 PCB is 50.80 x 22.86 mm (https://raw.githubusercontent.com/adafruit/Adafruit-HUZZAH32-ESP32-Feather-PCB/master/Adafruit%20HUZZAH32%20ESP32%20Feather.brd); product page gives height 7.3 mm (51.0 x 22.7 x 7.3 mm). Position [19.05, -10.16] from drawing outline [-6.36..44.47] x [-21.59..1.27] (50.83 x 22.86 mm, within 0.03 mm of source)."
+    },
+    "af-adafruit-itsybitsy-es": {
+      "at": [16.5, 7.62],
+      "body": { "h": 6.9, "l": 17.78, "w": 35.56 },
+      "page": "https://www.adafruit.com/product/5889",
+      "read": "Adafruit ItsyBitsy ESP32: Eagle .brd layer 20 PCB is 35.56 x 17.78 mm (https://raw.githubusercontent.com/adafruit/Adafruit-ItsyBitsy-ESP32-PCB/main/Adafruit%20ItsyBitsy%20ESP32.brd); product page gives height 6.9 mm (36.0 x 17.6 x 6.9 mm). Position [16.5, 7.62] from drawing outline [-1.3..34.29] x [-1.27..16.51] (35.59 x 17.78 mm, within 0.03 mm of source)."
+    },
+    "fz-arduino-fio-v22-fix-b": {
+      "at": [11.43, 1.91],
+      "body": { "h": 3, "l": 64.77, "w": 27.94 },
+      "guess": true,
+      "page": "https://raw.githubusercontent.com/sparkfun/Arduino_Fio/master/Hardware/ArduinoFio.brd",
+      "read": "SparkFun Arduino Fio: Eagle .brd layer 20 PCB is x:-1.27..26.67, y:0..64.77 (27.94 x 64.77 mm); JP5 1X14 at (24.13,34.29) R270 (shelf x=0, y=0..33.02) and JP1 1X14 at (1.27,34.29) R270 (bottom-view shelf x=22.86) -> PCB [-2.54..25.40] x [-30.48..34.29], centre [11.43, 1.91]. Height not found so h=3 and guess=true stay."
+    },
+    "fz-digital-panel-meter-v": {
+      "at": [13.97, 6.35],
+      "body": { "h": 3, "l": 22.4, "w": 35.1 },
+      "guess": true,
+      "page": "https://static.datasheets.com/doc/25229376-c-d-dms-20pc-0-bs-ds.pdf",
+      "read": "Murata DMS-20PC 12-pin DIP datasheet (p. 6) and DMS-20PC-9-DCM (https://web.archive.org/web/20190208142525id_/https://www.murata-ps.com/data/meters/dms-20pc-9-dcm.pdf): case front 1.38 x 0.88 in (35.1 x 22.4 mm), 12-pin DIP (1.10 x 0.50 in = 27.94 x 12.70 mm) centred at [13.97, 6.35] (also agrees with drawing outline 35.42 x 22.65 centred at [13.75, 6.39]). Height not sourced in sizes.json so h=3 and guess=true stay."
+    },
+    "fz-hc-sr04-bf8299a-002": {
+      "body": { "w": 45, "l": 15, "h": 20 },
+      "at": [3.83, 5.47],
+      "guess": true,
+      "page": "https://cdn.sparkfun.com/assets/a/8/9/c/a/HC-SR04-33_Datasheet.pdf",
+      "read": "HC-SR04 standing pose: 45 wide x 20 tall x 15 deep (perfwright sizes.json citing SparkFun datasheet; defaultShelfStandoff adds the 2.5 mm header bar -> 22.5 mm above board). With pins VCC..GND left-to-right (+x) and standing up (+z), the cans face +y_2d (matching sizes.json dy=+4.5); keeps guess because pin-to-can-face offset is not dimensioned on the datasheet."
+    },
+    "fz-stm32f103c8t6-blue-mi": {
+      "body": { "w": 23, "l": 53, "h": 3 },
+      "at": [7.62, 24.05],
+      "guess": true,
+      "page": "https://stm32-base.org/boards/STM32F103C8T6-Blue-Pill.html",
+      "read": "STM32-base Blue Pill PCB section states Size (w x l) 23mm x 53mm; pin-to-edge position along the length and height are not stated, so current at [7.62, 24.05], h=3, and guess=true are kept."
+    },
+    "pw-esp32-c6-devkitc-1": {
+      "body": { "w": 25.4, "l": 58.64, "h": 3.5 },
+      "at": [11.43, 21.37],
+      "page": "https://github.com/espressif/kicad-libraries/blob/d5b68fd9269c639b3a60681e00b91df33b4db4a3/footprints/Espressif.pretty/ESP32-C6-DevKitC-1.kicad_mod",
+      "read": "Official Espressif KiCad footprint ESP32-C6-DevKitC-1.kicad_mod (F.SilkS physical outlines, no F.Fab/Edge.Cuts): header rows at x = 0..22.86, y = 0..38.1, PCB y = -1.575..50.225 (51.8 mm), overhanging physical WROOM antenna to y = -7.95, overhanging USB-C shells to y = 50.70 -> 25.4 x 58.64 mm centred at [11.43, 21.37]."
+    }
+  },
+  "parts": [
+    {
+      "id": "ds-speaker-8r-20mm", "name": "Speaker 8 ohm 20 mm, 0.5 W (PUI AS02008MR-LW152-R, wires)", "kind": "buzzer",
+      "pins": [[0, 0, "1"], [1, 0, "2"]], "body": { "w": 20, "l": 20, "h": 3 }, "at": [1.27, 0], "off": true, "credit": "extra",
+      "page": "https://puiaudio.com/product/speakers-and-receivers/as02008mr-lw152-r",
+      "read": "Round, width 20 mm, length 20 mm, height 3 mm, 8 ohm, rated 0.5 W (0.8 W max), lead wire."
+    },
+    {
+      "id": "ds-speaker-8r-28mm", "name": "Speaker 8 ohm 28 mm, 1 W (PUI AS02808MR-LW152-R, wires)", "kind": "buzzer",
+      "pins": [[0, 0, "1"], [1, 0, "2"]], "body": { "w": 28, "l": 28, "h": 5.2 }, "at": [1.27, 0], "off": true, "credit": "extra",
+      "page": "https://puiaudio.com/products/AS02808MR-LW152-R",
+      "read": "Round, width 28 mm, length 28 mm, height 5.2 mm, 8 ohm, rated 1 W (1.5 W max), lead wire."
+    },
+    {
+      "id": "ds-speaker-8r-oval-30x20", "name": "Speaker 8 ohm oval 30 x 20 mm, 1 W (Adafruit 3923, wires)", "kind": "buzzer",
+      "pins": [[0, 0, "1"], [1, 0, "2"]], "body": { "w": 20, "l": 30, "h": 5 }, "at": [1.27, 0], "off": true, "credit": "extra",
+      "page": "https://www.adafruit.com/product/3923",
+      "read": "Mini Oval Speaker - 8 Ohm 1 Watt: 30 x 20 x 5 mm; 30 mm wire to a Molex PicoBlade 1.25 mm plug."
+    },
+    {
+      "id": "ds-lipo-402030", "name": "LiPo cell 402030, 3.7 V about 190 mAh (EEMB LP402030, wires)", "kind": "battery",
+      "pins": [[0, 0, "+"], [3, 0, "-"]], "body": { "w": 20.5, "l": 31, "h": 4.3 }, "at": [3.81, 15.5], "off": true, "guess": true, "credit": "extra",
+      "page": "https://www.eemb.com/product-128",
+      "read": "LP402030, 190 mAh, 3.7 V, 20.5 mm x 31 mm x 4.3 mm."
+    },
+    {
+      "id": "ds-lipo-502030", "name": "LiPo cell 502030, 3.7 V about 250 mAh (EEMB LP502030, wires)", "kind": "battery",
+      "pins": [[0, 0, "+"], [3, 0, "-"]], "body": { "w": 20.5, "l": 31, "h": 5.3 }, "at": [3.81, 15.5], "off": true, "guess": true, "credit": "extra",
+      "page": "https://macrogroup.ru/upload/iblock/e3d/mn6d0finupmn2dsbdzdql60028vz1xp7/LP502030.pdf",
+      "read": "EEMB LP502030-PCM-LD spec ZJQM-RD-SPC-A03249 (2017-12-15): 250 mAh, 3.7 V; T max 5.3, W max 20.5, L max 31, L1 (with PCM) max 32 mm; + and - leads leave the short end 8.5 +-1 mm apart."
+    },
+    {
+      "id": "ds-lipo-503450", "name": "LiPo cell 503450, 3.7 V about 950 mAh (EEMB LP503450, wires)", "kind": "battery",
+      "pins": [[0, 0, "+"], [3, 0, "-"]], "body": { "w": 34.5, "l": 52, "h": 5.3 }, "at": [3.81, 26], "off": true, "guess": true, "credit": "extra",
+      "page": "https://www.eemb.com/product-138",
+      "read": "LP503450, 950 mAh, 3.7 V, 34.5 mm x 52.00 mm x 5.3 mm."
+    },
+    {
+      "id": "ds-lipo-103450", "name": "LiPo cell 103450, 3.7 V about 1850 mAh (EEMB LP103450LC, wires)", "kind": "battery",
+      "pins": [[0, 0, "+"], [3, 0, "-"]], "body": { "w": 34.5, "l": 51, "h": 10.3 }, "at": [3.81, 25.5], "off": true, "guess": true, "credit": "extra",
+      "page": "https://www.eemb.com/product-159",
+      "read": "LP103450LC, 1850 mAh, 3.7 V, 34.5 mm x 51 mm x 10.3 mm."
+    },
+    {
+      "id": "ds-tp4056-microusb-protected", "name": "TP4056 charger board, micro-USB, with protection (26 x 17 mm)", "kind": "power",
+      "pins": [[0, 0, "IN+"], [5, 0, "IN-"], [0, 9, "OUT+"], [1, 9, "B+"], [4, 9, "B-"], [5, 9, "OUT-"]],
+      "body": { "w": 17.2, "l": 26, "h": 4.9 }, "at": [6.35, 11.49], "off": true, "check": true, "credit": "extra",
+      "page": "https://github.com/klein0r/pcb-footprint-collection-kicad/blob/master/haus-automatisierung.pretty/TP4056.kicad_mod",
+      "read": "Pads IN+, IN-, OUT+, B+, B-, OUT-: IN pads 14.0 mm apart at one end, the four others 23.0 mm away at 0, 3.0, 11.0, 14.0 mm; outline 26.0 x 17.0 (MIT). Outline 26.0 x 17.2 in ZeroPhone TP4056_BREAKOUT (GPL-3.0) and plut0nium 0xLib (CC BY-SA 4.0); spread 26.0-28.4 x 17.0-17.8 across 6 open footprints. Height 4.86 mm measured on the lilka tp4056_pcb_asm.stp model (GPL-2.0)."
+    },
+    {
+      "id": "ds-tp4056-usbc-protected", "name": "TP4056 charger board, USB-C, with protection (29 x 17.3 mm)", "kind": "power",
+      "pins": [[0, 0, "IN+"], [5, 0, "IN-"], [0, 9, "OUT+"], [1, 9, "B+"], [4, 9, "B-"], [5, 9, "OUT-"]],
+      "body": { "w": 17.3, "l": 29, "h": 4.3 }, "at": [6.35, 11.6], "off": true, "check": true, "credit": "extra",
+      "page": "https://cdn.shopify.com/s/files/1/1509/1638/files/TP4056-TypeC_datasheet.pdf",
+      "read": "AZ-Delivery TP4056 Type C with protection data sheet: dimensions 29 x 17.3 x 4.3 mm; photo shows + and - at the USB end, OUT+, B+, B-, OUT- at the other. Pad spacing from kholia/mShuffle TP4056_USB-C_module.kicad_mod (23.0 mm end to end, 0/2.6/11.4/14.0 mm across)."
+    },
+    {
+      "id": "ds-mpd-bh-18650-pc", "name": "Battery holder MPD BH-18650-PC, 18650 cell", "kind": "battery",
+      "pins": [[0, 0, "+"], [29, 0, "-"]], "body": { "w": 77.7, "l": 20.9, "h": 21.31 }, "at": [36.45, 0], "off": true, "credit": "kicad",
+      "page": "https://www.batteryholders.com/uploads/parts/BH-18650-PC/datasheets/BH-18650-PC-datasheet.pdf",
+      "read": "MPD drawing BH-18650-PC rev G: 77.7 x 20.9 x 21.31 mm, PC pins 72.90 mm apart (29 holes = 73.66 here, so it is glued and wired: the drawing says adhesives and double sided tape work well). KiCad Battery.pretty/BatteryHolder_MPD_BH-18650-PC.kicad_mod: pad 1 = +, F.Fab -2.4..75.3 x -10.45..10.45."
+    },
+    {
+      "id": "ds-vibration-motor-10mm", "name": "Vibration motor disc 10 mm (Adafruit 1201, wires)", "kind": "motor",
+      "pins": [[0, 0, "+"], [1, 0, "-"]], "body": { "w": 10, "l": 10, "h": 2.7 }, "at": [1.27, 0], "off": true, "credit": "extra",
+      "page": "https://www.adafruit.com/product/1201",
+      "read": "Vibrating Mini Motor Disc: 10 mm diameter, 2.7 mm thick; red is positive, blue is negative."
+    },
+    {
+      "id": "ds-inmp441-i2s-mic", "name": "INMP441 I2S MEMS microphone module (14 mm)", "kind": "sensor",
+      "pins": [[0, 0, "L/R"], [0, 1, "WS"], [0, 2, "SCK"], [3, 0, "GND"], [3, 1, "VDD"], [3, 2, "SD"]],
+      "body": { "w": 12, "l": 14, "h": 5.5 }, "at": [3.81, 2.54], "standoff": 2.5, "check": true, "credit": "extra",
+      "page": "https://datasheet.octopart.com/INMP441-InvenSense-datasheet-155375882.pdf",
+      "read": "TDK InvenSense DS-INMP441-00 Rev 1.1 (4.72 x 3.76 x 1.00 mm bottom-port LGA, 0.25 mm sound port, 1.56 mm center ring, I2S pins L/R, WS, SCK, SD, VDD, GND); module page https://robiz.net/en-gb/inmp441 states approx. 14 mm round board with two notches, 6 pins at 2.54 mm pitch, and pin names SCK, WS, L/R, SD, VDD, GND; the 12.0 mm width across the notches, 7.62 mm row spacing, pin sides (L/R, WS, SCK left; GND, VDD, SD right), centre [3.81, 2.54] and 5.5 mm height (3.0 mm board+chip on a 2.5 mm header) are taken as dimensions only from QEDA footprint SENSOR_INMP441-BOARD (https://git.cuvoodoo.info/kingkevin/qeda_library, no licence stated, nothing copied)."
+    },
+    {
+      "id": "ds-esp32-c3-supermini", "name": "ESP32-C3 SuperMini", "kind": "board",
+      "pins": [[0, 0, "IO5"], [0, 1, "IO6"], [0, 2, "IO7"], [0, 3, "IO8"], [0, 4, "IO9"], [0, 5, "IO10"], [0, 6, "IO20"], [0, 7, "IO21"], [6, 0, "5V"], [6, 1, "GND"], [6, 2, "3V3"], [6, 3, "IO4"], [6, 4, "IO3"], [6, 5, "IO2"], [6, 6, "IO1"], [6, 7, "IO0"]],
+      "roles": ["io", "io", "io", "io", "io", "io", "io", "io", "power", "ground", "power", "io", "io", "io", "io", "io"],
+      "body": { "w": 18, "l": 22.52, "h": 4.2 }, "at": [7.62, 9.68], "standoff": 2.5, "check": true, "credit": "extra",
+      "page": "https://github.com/thiesgerken/hoermann-hcp2-adapter/blob/main/pcb/HCP.pretty/ESP32-C3_SuperMini.kicad_mod",
+      "read": "18.0 x 22.52 mm PCB, 2x8 pins at 2.54 mm pitch, rows 15.24 mm apart (6 holes), top view USB-C at top: left IO5..IO10, IO20, IO21; right 5V, GND, 3V3, IO4..IO0. Agrees across thiesgerken/hoermann-hcp2-adapter (MIT, 18.0x22.52, symmetric Y margin 2.37 mm), jkramarz/TheTick MODULE_ESP32-C3_SUPERMINI_THT (GPL-3.0, 18.0x22.70 + 1.30 mm USB overhang, Y margin 1.45/3.47 mm), Feather-Research/fr-kicad (CERN-OHL-W-2.0, 18.0x22.52 + 1.94 mm USB overhang, Y margin 1.58/3.16 mm -> at [7.62, 9.68]), gorbit99/tiny-slime (MIT, 18.0x22.70, STEP height 4.20 mm), maker datasheet/schematic https://cdn.espboards.net/boards/esp32-c3-super-mini/docs/datasheet.pdf (18.00x22.52, H1=GPIO5..10,20,21; H2=VBUS,GND,3.3V,GPIO4..0), and espressif/arduino-esp32 nologo_esp32c3_super_mini."
+    },
+    {
+      "id": "ds-tp4056-usbc-unprotected", "name": "TP4056 charger board, USB-C, without protection (21 x 17.4 mm)", "kind": "power",
+      "pins": [[0, 0, "IN-"], [6, 0, "IN+"], [0, 7, "B-"], [6, 7, "B+"]],
+      "body": { "w": 17.4, "l": 21, "h": 4.3 }, "at": [7.62, 8.8], "off": true, "check": true, "credit": "extra",
+      "page": "https://github.com/gorbit99/tiny-slime/blob/master/Custom_Parts.pretty/TP4056.kicad_mod",
+      "read": "gorbit99/tiny-slime (MIT; README BOM specifies unprotected USB-C TP4056): F.SilkS outline 17.4 x 21.0 mm (21.98 mm with 0.98 mm USB-C overhang in custom_models/tp4056.step; height 4.26 mm measured on STEP); symbol Custom_Parts.kicad_sym names pad 1 IN+ (7.1,-8.8), pad 2 IN- (-7.1,-8.8), pad 3 B+ (7.1,8.3), pad 4 B- (-7.1,8.3) -> 14.2 mm across x 17.1 mm along (rounded to 6x7 holes for off-board picture). Compared with candykingdom/homebrew.pretty USB_LIPO_CHARGER_TP4056 (no licence stated; micro-USB 4-pad, 18.0 x 23.0 mm, pads 13.5 x 18.0 mm, same + right / - left handedness) and sellers (22x17x3.8 to 24x18x4 mm); lilka 4-pin (27.94x17.15) is the 6-pad protected board using 4 pads."
+    }
+  ],
+  "missing": []
+}

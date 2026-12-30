@@ -1,0 +1,177 @@
+{
+ "placed": {
+  "mcu": {
+   "side": "back",
+   "col": "07",
+   "row": "T",
+   "rot": 0
+  },
+  "tft": {
+   "side": "front",
+   "col": "08",
+   "row": "T",
+   "rot": 0
+  },
+  "rr": {
+   "side": "back",
+   "col": "02",
+   "row": "J",
+   "rot": 180
+  },
+  "er": {
+   "side": "back",
+   "col": "07",
+   "row": "J",
+   "rot": 180
+  },
+  "rl": {
+   "side": "back",
+   "col": "02",
+   "row": "F",
+   "rot": 180
+  },
+  "el": {
+   "side": "back",
+   "col": "07",
+   "row": "F",
+   "rot": 180
+  }
+ },
+ "wires": [
+  {
+   "id": "p0a",
+   "a": "07R",
+   "b": "14R",
+   "side": "front"
+  },
+  {
+   "id": "p0b",
+   "a": "14R",
+   "b": "14T",
+   "side": "back"
+  },
+  {
+   "id": "p1a",
+   "a": "07S",
+   "b": "13S",
+   "side": "front"
+  },
+  {
+   "id": "p1b",
+   "a": "13S",
+   "b": "13T",
+   "side": "back"
+  },
+  {
+   "id": "p2a",
+   "a": "07Q",
+   "b": "08Q",
+   "side": "front"
+  },
+  {
+   "id": "p2b",
+   "a": "08Q",
+   "b": "08T",
+   "side": "back"
+  },
+  {
+   "id": "p3a",
+   "a": "07P",
+   "b": "09P",
+   "side": "front"
+  },
+  {
+   "id": "p3b",
+   "a": "09P",
+   "b": "09T",
+   "side": "back"
+  },
+  {
+   "id": "p4a",
+   "a": "07O",
+   "b": "10O",
+   "side": "front"
+  },
+  {
+   "id": "p4b",
+   "a": "10O",
+   "b": "10T",
+   "side": "back"
+  },
+  {
+   "id": "p5a",
+   "a": "07N",
+   "b": "11N",
+   "side": "front"
+  },
+  {
+   "id": "p5b",
+   "a": "11N",
+   "b": "11T",
+   "side": "back"
+  },
+  {
+   "id": "p6a",
+   "a": "07M",
+   "b": "12M",
+   "side": "front"
+  },
+  {
+   "id": "p6b",
+   "a": "12M",
+   "b": "12T",
+   "side": "back"
+  },
+  {
+   "id": "p7",
+   "a": "01L",
+   "b": "02J",
+   "side": "front"
+  },
+  {
+   "id": "p8",
+   "a": "06J",
+   "b": "07J",
+   "side": "front"
+  },
+  {
+   "id": "p9",
+   "a": "08J",
+   "b": "jack.RING1",
+   "side": "front"
+  },
+  {
+   "id": "p10",
+   "a": "01M",
+   "b": "02F",
+   "side": "front",
+   "via": [
+    "03K"
+   ]
+  },
+  {
+   "id": "p11",
+   "a": "06F",
+   "b": "07F",
+   "side": "front"
+  },
+  {
+   "id": "p12",
+   "a": "08F",
+   "b": "jack.TIP",
+   "side": "front"
+  },
+  {
+   "id": "p13",
+   "a": "07S",
+   "b": "jack.RING2",
+   "side": "front"
+  },
+  {
+   "id": "p14",
+   "a": "jack.RING2",
+   "b": "jack.SLEEVE",
+   "side": "back"
+  }
+ ]
+}

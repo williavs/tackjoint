@@ -1,0 +1,1422 @@
+{
+  "format": "perfboard-project",
+  "v": 1,
+  "id": "b_46564bbf5b",
+  "name": "Reaction timer",
+  "board": {
+    "cols": 40,
+    "rows": 27,
+    "pitch_mm": 2.54,
+    "colLabels": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "rowLabels": [
+      "AA",
+      "Z",
+      "Y",
+      "X",
+      "W",
+      "V",
+      "U",
+      "T",
+      "S",
+      "R",
+      "Q",
+      "P",
+      "O",
+      "N",
+      "M",
+      "L",
+      "K",
+      "J",
+      "I",
+      "H",
+      "G",
+      "F",
+      "E",
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "size_mm": [
+      105.6,
+      72.58
+    ],
+    "thickness_mm": 1.6,
+    "pads": "back",
+    "silkscreen": "both",
+    "flip": "page",
+    "strips": true
+  },
+  "parts": {
+    "u1": {
+      "label": "Arduino Nano",
+      "kind": "onboard",
+      "w": 7,
+      "h": 15,
+      "pins": [
+        [
+          0,
+          0,
+          "D1/TX"
+        ],
+        [
+          0,
+          1,
+          "D0/RX"
+        ],
+        [
+          0,
+          2,
+          "RESET"
+        ],
+        [
+          0,
+          3,
+          "GND"
+        ],
+        [
+          0,
+          4,
+          "D2"
+        ],
+        [
+          0,
+          5,
+          "D3"
+        ],
+        [
+          0,
+          6,
+          "D4"
+        ],
+        [
+          0,
+          7,
+          "D5"
+        ],
+        [
+          0,
+          8,
+          "D6"
+        ],
+        [
+          0,
+          9,
+          "D7"
+        ],
+        [
+          0,
+          10,
+          "D8"
+        ],
+        [
+          0,
+          11,
+          "D9"
+        ],
+        [
+          0,
+          12,
+          "D10"
+        ],
+        [
+          0,
+          13,
+          "D11/MOSI"
+        ],
+        [
+          0,
+          14,
+          "D12/MISO"
+        ],
+        [
+          6,
+          0,
+          "VIN"
+        ],
+        [
+          6,
+          1,
+          "GND 2"
+        ],
+        [
+          6,
+          2,
+          "RESET 2"
+        ],
+        [
+          6,
+          3,
+          "5V"
+        ],
+        [
+          6,
+          4,
+          "A7"
+        ],
+        [
+          6,
+          5,
+          "A6"
+        ],
+        [
+          6,
+          6,
+          "A5"
+        ],
+        [
+          6,
+          7,
+          "A4"
+        ],
+        [
+          6,
+          8,
+          "A3"
+        ],
+        [
+          6,
+          9,
+          "A2"
+        ],
+        [
+          6,
+          10,
+          "A1"
+        ],
+        [
+          6,
+          11,
+          "A0"
+        ],
+        [
+          6,
+          12,
+          "AREF"
+        ],
+        [
+          6,
+          13,
+          "3V3"
+        ],
+        [
+          6,
+          14,
+          "D13/SCK"
+        ]
+      ],
+      "size_mm": [
+        17.78,
+        43.2,
+        3
+      ],
+      "pin1_at_mm": [
+        -7.62,
+        17.79
+      ],
+      "standoff_mm": 2.5,
+      "guess": true,
+      "joined": [
+        [
+          "GND",
+          "GND 2"
+        ],
+        [
+          "RESET",
+          "RESET 2"
+        ]
+      ],
+      "credit": {
+        "name": "Fritzing Parts Library (core)",
+        "licence": "CC BY-SA 3.0"
+      },
+      "source": "fz-arduino-nano3-fix"
+    },
+    "digits": {
+      "label": "Time ms",
+      "kind": "onboard",
+      "w": 4,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "CLK"
+        ],
+        [
+          1,
+          0,
+          "DIO"
+        ],
+        [
+          2,
+          0,
+          "VCC"
+        ],
+        [
+          3,
+          0,
+          "GND"
+        ]
+      ],
+      "size_mm": [
+        24,
+        42,
+        12
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        -18.46
+      ],
+      "standoff_mm": 2.5,
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-tm1637-display"
+    },
+    "bz": {
+      "label": "Beeper",
+      "kind": "onboard",
+      "w": 4,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ]
+      ],
+      "size_mm": [
+        12,
+        12,
+        9.5
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        0
+      ],
+      "credit": {
+        "name": "Perfwright",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-buzzer-passive"
+    },
+    "pace": {
+      "label": "Pace",
+      "kind": "onboard",
+      "w": 3,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "W"
+        ],
+        [
+          2,
+          0,
+          "3"
+        ]
+      ],
+      "size_mm": [
+        10.6,
+        12.5,
+        20
+      ],
+      "pin1_at_mm": [
+        -2.54,
+        -6.25
+      ],
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "value": "10k",
+      "source": "pw-rv09-pot"
+    },
+    "start": {
+      "label": "Start",
+      "kind": "onboard",
+      "w": 6,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          5,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          5,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        12,
+        12,
+        8.5
+      ],
+      "pin1_at_mm": [
+        -6.25,
+        2.5
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH-12mm_Wuerth-430476085716.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-12mm-wuerth-4"
+    },
+    "stop": {
+      "label": "Stop",
+      "kind": "onboard",
+      "w": 6,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          5,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          5,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        12,
+        12,
+        8.5
+      ],
+      "pin1_at_mm": [
+        -6.25,
+        2.5
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH-12mm_Wuerth-430476085716.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-12mm-wuerth-4"
+    },
+    "l1": {
+      "label": "Ready 1",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        5.4,
+        5.8,
+        11.6
+      ],
+      "pin1_at_mm": [
+        -1.47,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D5.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "red",
+      "source": "kc-led-d5-0mm"
+    },
+    "l2": {
+      "label": "Ready 2",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        5.4,
+        5.8,
+        11.6
+      ],
+      "pin1_at_mm": [
+        -1.47,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D5.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "red",
+      "source": "kc-led-d5-0mm"
+    },
+    "l3": {
+      "label": "Ready 3",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        5.4,
+        5.8,
+        11.6
+      ],
+      "pin1_at_mm": [
+        -1.47,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D5.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "red",
+      "source": "kc-led-d5-0mm"
+    },
+    "l4": {
+      "label": "Go",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        5.4,
+        5.8,
+        11.6
+      ],
+      "pin1_at_mm": [
+        -1.47,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D5.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "green",
+      "source": "kc-led-d5-0mm"
+    },
+    "l5": {
+      "label": "Best",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "K"
+        ],
+        [
+          1,
+          0,
+          "A"
+        ]
+      ],
+      "size_mm": [
+        5.4,
+        5.8,
+        11.6
+      ],
+      "pin1_at_mm": [
+        -1.47,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/LED_THT.3dshapes%2FLED_D5.0mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "yellow",
+      "source": "kc-led-d5-0mm"
+    },
+    "r1": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "220",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "r2": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "220",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "r3": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "220",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "r4": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "220",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "r5": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "220",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "c1": {
+      "label": "Ceramic capacitor 5 mm",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        5,
+        2.5,
+        5.1
+      ],
+      "pin1_at_mm": [
+        -1.25,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Capacitor_THT.3dshapes%2FC_Disc_D5.0mm_W2.5mm_P2.50mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "100nF",
+      "source": "kc-c-disc-d5-0mm-w2-5mm"
+    }
+  },
+  "nets": {
+    "5V": [
+      "u1.5V",
+      "digits.VCC",
+      "pace.3",
+      "c1.1"
+    ],
+    "GND": [
+      "u1.GND",
+      "digits.GND",
+      "pace.1",
+      "c1.2",
+      "bz.-",
+      "start.2",
+      "stop.2",
+      "l1.K",
+      "l2.K",
+      "l3.K",
+      "l4.K",
+      "l5.K"
+    ],
+    "LED1_DRV": [
+      "u1.D2",
+      "r1.1"
+    ],
+    "LED1_A": [
+      "r1.2",
+      "l1.A"
+    ],
+    "LED2_DRV": [
+      "u1.D3",
+      "r2.1"
+    ],
+    "LED2_A": [
+      "r2.2",
+      "l2.A"
+    ],
+    "LED3_DRV": [
+      "u1.D4",
+      "r3.1"
+    ],
+    "LED3_A": [
+      "r3.2",
+      "l3.A"
+    ],
+    "LED4_DRV": [
+      "u1.D5",
+      "r4.1"
+    ],
+    "LED4_A": [
+      "r4.2",
+      "l4.A"
+    ],
+    "LED5_DRV": [
+      "u1.D6",
+      "r5.1"
+    ],
+    "LED5_A": [
+      "r5.2",
+      "l5.A"
+    ],
+    "BUZZ": [
+      "u1.D7",
+      "bz.+"
+    ],
+    "TM_CLK": [
+      "u1.D8",
+      "digits.CLK"
+    ],
+    "TM_DIO": [
+      "u1.D9",
+      "digits.DIO"
+    ],
+    "BTN_START": [
+      "u1.D10",
+      "start.1"
+    ],
+    "BTN_STOP": [
+      "u1.D11/MOSI",
+      "stop.1"
+    ],
+    "POT_PACE": [
+      "u1.A0",
+      "pace.W"
+    ]
+  },
+  "layout": {
+    "placed": {
+      "u1": {
+        "side": "front",
+        "col": "10",
+        "row": "J",
+        "rot": 180,
+        "pin1_checked": "yes"
+      },
+      "digits": {
+        "side": "front",
+        "col": "32",
+        "row": "T",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "c1": {
+        "side": "front",
+        "col": "35",
+        "row": "V",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "l1": {
+        "side": "front",
+        "col": "15",
+        "row": "M",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "l2": {
+        "side": "front",
+        "col": "20",
+        "row": "M",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "l3": {
+        "side": "front",
+        "col": "25",
+        "row": "M",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "l4": {
+        "side": "front",
+        "col": "30",
+        "row": "M",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "l5": {
+        "side": "front",
+        "col": "35",
+        "row": "M",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "r1": {
+        "side": "front",
+        "col": "17",
+        "row": "J",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "r2": {
+        "side": "front",
+        "col": "22",
+        "row": "J",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "r3": {
+        "side": "front",
+        "col": "27",
+        "row": "J",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "r4": {
+        "side": "front",
+        "col": "32",
+        "row": "J",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "r5": {
+        "side": "front",
+        "col": "37",
+        "row": "J",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "pace": {
+        "side": "front",
+        "col": "09",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "start": {
+        "side": "front",
+        "col": "14",
+        "row": "E",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "stop": {
+        "side": "front",
+        "col": "22",
+        "row": "E",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "bz": {
+        "side": "front",
+        "col": "34",
+        "row": "F",
+        "rot": 90,
+        "pin1_checked": "yes"
+      }
+    },
+    "wires": [
+      {
+        "id": "aw1",
+        "a": "12N",
+        "b": "15J",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw2",
+        "a": "23O",
+        "b": "23J",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw3",
+        "a": "13V",
+        "b": "13E",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "11V",
+          "11F",
+          "13F"
+        ]
+      },
+      {
+        "id": "aw4",
+        "a": "01U",
+        "b": "01D",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw5",
+        "a": "28P",
+        "b": "28J",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw6",
+        "a": "34Q",
+        "b": "33J",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw7",
+        "a": "16W",
+        "b": "28E",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "16O",
+          "18O",
+          "18G",
+          "28G"
+        ]
+      },
+      {
+        "id": "aw8",
+        "a": "38R",
+        "b": "38J",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw9",
+        "a": "39S",
+        "b": "39F",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw10",
+        "a": "02K",
+        "b": "02C",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw11",
+        "a": "40M",
+        "b": "40W",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw12",
+        "a": "03M",
+        "b": "03E",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw13",
+        "a": "02M",
+        "b": "22V",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "02AA",
+          "22AA"
+        ]
+      }
+    ],
+    "cuts": [
+      "07J",
+      "14J",
+      "20J",
+      "25J",
+      "30J",
+      "35J",
+      "07K",
+      "07M",
+      "07N",
+      "13N",
+      "19N",
+      "24N",
+      "29N",
+      "34N",
+      "07O",
+      "07P",
+      "07Q",
+      "07R",
+      "07S",
+      "07T",
+      "07U",
+      "07V",
+      "21V",
+      "07W",
+      "21W",
+      "07X",
+      "12E",
+      "21E"
+    ]
+  },
+  "updated": "2026-12-30T04:31:47.364Z",
+  "code": {
+    "name": "reaction-timer.ino",
+    "text": "// Reaction timer for Arduino Nano on stripboard.\n// Press Start to launch the 3-step red countdown, wait for the green Go lamp, then press Stop.\n// Turn Pace to adjust the countdown speed (fast to slow).\n\n#include <TM1637Display.h>\n\nconst int PIN_LED[5] = { 2, 3, 4, 5, 6 }; // Ready 1, Ready 2, Ready 3, Go, Best\nconst int PIN_BUZZ   = 7;\nconst int PIN_CLK    = 8;\nconst int PIN_DIO    = 9;\nconst int PIN_START  = 10;\nconst int PIN_STOP   = 11;\nconst int PIN_PACE   = A0;\n\nTM1637Display digits(PIN_CLK, PIN_DIO);\n\nconst uint8_t SEG_DASH[4] = { SEG_G, SEG_G, SEG_G, SEG_G };\nconst uint8_t SEG_FOUL[4] = {\n  SEG_A | SEG_E | SEG_F | SEG_G,                         // F\n  SEG_A | SEG_B | SEG_C | SEG_D | SEG_E | SEG_F,         // 0\n  SEG_B | SEG_C | SEG_D | SEG_E | SEG_F,                 // U\n  SEG_D | SEG_E | SEG_F                                  // L\n};\n\nconst int ST_IDLE   = 0;\nconst int ST_ARMED  = 1;\nconst int ST_GO     = 2;\nconst int ST_RESULT = 3;\nconst int ST_FOUL   = 4;\n\nint state = ST_IDLE;\nunsigned long stateAt = 0;\nunsigned long lastTick = 0;\nunsigned long stepMs = 200;\nunsigned long holdExtra = 0;\nint armedStep = 0;\nint idleIdx = 0;\nint lastShownPace = -1;\nint lastResultMs = 0;\nint bestMs = 9999;\nbool prevStart = false;\nbool prevStop = false;\n\nvoid setLeds(int mask) {\n  for (int i = 0; i < 5; i++) {\n    digitalWrite(PIN_LED[i], (mask & (1 << i)) ? HIGH : LOW);\n  }\n}\n\nint readStepMs() {\n  int raw = analogRead(PIN_PACE);\n  return 120 + (raw * 200L) / 1023; // 120..320 ms per countdown step\n}\n\nvoid beginRound(unsigned long now) {\n  state = ST_ARMED;\n  stateAt = now;\n  stepMs = readStepMs();\n  holdExtra = (now % 5) * 12; // 0..48 ms jitter\n  armedStep = 1;\n  setLeds(1 << 0);\n  digits.setSegments(SEG_DASH);\n  tone(PIN_BUZZ, 440, 70);\n  Serial.println(\"start\");\n}\n\nvoid setup() {\n  Serial.begin(9600);\n  for (int i = 0; i < 5; i++) {\n    pinMode(PIN_LED[i], OUTPUT);\n    digitalWrite(PIN_LED[i], LOW);\n  }\n  pinMode(PIN_BUZZ, OUTPUT);\n  pinMode(PIN_START, INPUT_PULLUP);\n  pinMode(PIN_STOP, INPUT_PULLUP);\n  digits.setBrightness(6);\n\n  int ms = readStepMs();\n  lastShownPace = ms * 3;\n  digits.showNumberDec(lastShownPace, true);\n  setLeds(1 << 0);\n  tone(PIN_BUZZ, 660, 70);\n  delay(80);\n  tone(PIN_BUZZ, 880, 90);\n  lastTick = millis();\n  Serial.println(\"ready\");\n}\n\nvoid loop() {\n  unsigned long now = millis();\n  bool startDown = (digitalRead(PIN_START) == LOW);\n  bool stopDown  = (digitalRead(PIN_STOP)  == LOW);\n  bool startEdge = startDown && !prevStart;\n  bool stopEdge  = stopDown  && !prevStop;\n  prevStart = startDown;\n  prevStop  = stopDown;\n\n  if (state == ST_IDLE) {\n    if (startEdge) {\n      beginRound(now);\n      return;\n    }\n    int totalWait = readStepMs() * 3;\n    if (totalWait != lastShownPace) {\n      lastShownPace = totalWait;\n      digits.showNumberDec(totalWait, true);\n    }\n    if (now - lastTick >= 220) {\n      lastTick = now;\n      idleIdx = (idleIdx + 1) % 5;\n      setLeds(1 << idleIdx);\n    }\n    return;\n  }\n\n  if (state == ST_ARMED) {\n    if (stopEdge) {\n      state = ST_FOUL;\n      stateAt = now;\n      setLeds((1 << 0) | (1 << 1) | (1 << 2) | (1 << 4));\n      digits.setSegments(SEG_FOUL);\n      tone(PIN_BUZZ, 220, 120);\n      delay(130);\n      tone(PIN_BUZZ, 140, 180);\n      Serial.println(\"foul\");\n      return;\n    }\n    unsigned long elapsed = now - stateAt;\n    if (armedStep == 1 && elapsed >= stepMs) {\n      armedStep = 2;\n      setLeds((1 << 0) | (1 << 1));\n      tone(PIN_BUZZ, 440, 70);\n    } else if (armedStep == 2 && elapsed >= stepMs * 2) {\n      armedStep = 3;\n      setLeds((1 << 0) | (1 << 1) | (1 << 2));\n      tone(PIN_BUZZ, 523, 70);\n    } else if (armedStep == 3 && elapsed >= stepMs * 3 + holdExtra) {\n      state = ST_GO;\n      stateAt = now;\n      lastTick = now;\n      setLeds(1 << 3);\n      digits.showNumberDec(0, true);\n      tone(PIN_BUZZ, 1047, 110);\n      Serial.println(\"go\");\n    }\n    return;\n  }\n\n  if (state == ST_GO) {\n    unsigned long react = now - stateAt;\n    if (react > 9999) react = 9999;\n    if (stopEdge) {\n      state = ST_RESULT;\n      stateAt = now;\n      lastResultMs = (int)react;\n      digits.showNumberDec(lastResultMs, true);\n      bool isBest = lastResultMs < bestMs;\n      if (isBest) bestMs = lastResultMs;\n      setLeds((1 << 3) | (isBest ? (1 << 4) : 0));\n      Serial.print(\"time:\");\n      Serial.println(lastResultMs);\n      if (isBest) {\n        Serial.print(\"best:\");\n        Serial.println(bestMs);\n        tone(PIN_BUZZ, 880, 70);\n        delay(80);\n        tone(PIN_BUZZ, 1175, 70);\n        delay(80);\n        tone(PIN_BUZZ, 1568, 120);\n      } else {\n        tone(PIN_BUZZ, 784, 110);\n      }\n      return;\n    }\n    if (now - lastTick >= 40) {\n      lastTick = now;\n      digits.showNumberDec((int)react, true);\n    }\n    return;\n  }\n\n  // ST_RESULT or ST_FOUL: press Start to play again\n  if (startEdge) {\n    beginRound(now);\n  }\n}\n"
+  }
+}

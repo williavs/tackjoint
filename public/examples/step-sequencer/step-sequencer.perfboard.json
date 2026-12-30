@@ -1,0 +1,2263 @@
+{
+  "format": "perfboard-project",
+  "v": 1,
+  "id": "b_d02387e0f6",
+  "name": "Step sequencer",
+  "board": {
+    "cols": 56,
+    "rows": 34,
+    "pitch_mm": 2.54,
+    "colLabels": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56"
+    ],
+    "rowLabels": [
+      "AH",
+      "AG",
+      "AF",
+      "AE",
+      "AD",
+      "AC",
+      "AB",
+      "AA",
+      "Z",
+      "Y",
+      "X",
+      "W",
+      "V",
+      "U",
+      "T",
+      "S",
+      "R",
+      "Q",
+      "P",
+      "O",
+      "N",
+      "M",
+      "L",
+      "K",
+      "J",
+      "I",
+      "H",
+      "G",
+      "F",
+      "E",
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "size_mm": [
+      146.24,
+      90.36
+    ],
+    "thickness_mm": 1.6,
+    "pads": "both",
+    "silkscreen": "both",
+    "flip": "page",
+    "plated": true
+  },
+  "parts": {
+    "u1": {
+      "label": "Raspberry Pi Pico",
+      "kind": "onboard",
+      "w": 8,
+      "h": 20,
+      "pins": [
+        [
+          0,
+          0,
+          "GP0"
+        ],
+        [
+          0,
+          1,
+          "GP1"
+        ],
+        [
+          0,
+          2,
+          "GND"
+        ],
+        [
+          0,
+          3,
+          "GP2"
+        ],
+        [
+          0,
+          4,
+          "GP3"
+        ],
+        [
+          0,
+          5,
+          "GP4"
+        ],
+        [
+          0,
+          6,
+          "GP5"
+        ],
+        [
+          0,
+          7,
+          "GND 2"
+        ],
+        [
+          0,
+          8,
+          "GP6"
+        ],
+        [
+          0,
+          9,
+          "GP7"
+        ],
+        [
+          0,
+          10,
+          "GP8"
+        ],
+        [
+          0,
+          11,
+          "GP9"
+        ],
+        [
+          0,
+          12,
+          "GND 3"
+        ],
+        [
+          0,
+          13,
+          "GP10"
+        ],
+        [
+          0,
+          14,
+          "GP11"
+        ],
+        [
+          0,
+          15,
+          "GP12"
+        ],
+        [
+          0,
+          16,
+          "GP13"
+        ],
+        [
+          0,
+          17,
+          "GND 4"
+        ],
+        [
+          0,
+          18,
+          "GP14"
+        ],
+        [
+          0,
+          19,
+          "GP15"
+        ],
+        [
+          7,
+          0,
+          "VBUS"
+        ],
+        [
+          7,
+          1,
+          "VSYS"
+        ],
+        [
+          7,
+          2,
+          "GND 5"
+        ],
+        [
+          7,
+          3,
+          "3V3_EN"
+        ],
+        [
+          7,
+          4,
+          "3V3"
+        ],
+        [
+          7,
+          5,
+          "ADC_VREF"
+        ],
+        [
+          7,
+          6,
+          "GP28"
+        ],
+        [
+          7,
+          7,
+          "AGND"
+        ],
+        [
+          7,
+          8,
+          "GP27"
+        ],
+        [
+          7,
+          9,
+          "GP26"
+        ],
+        [
+          7,
+          10,
+          "RUN"
+        ],
+        [
+          7,
+          11,
+          "GP22"
+        ],
+        [
+          7,
+          12,
+          "GND 6"
+        ],
+        [
+          7,
+          13,
+          "GP21"
+        ],
+        [
+          7,
+          14,
+          "GP20"
+        ],
+        [
+          7,
+          15,
+          "GP19"
+        ],
+        [
+          7,
+          16,
+          "GP18"
+        ],
+        [
+          7,
+          17,
+          "GND 7"
+        ],
+        [
+          7,
+          18,
+          "GP17"
+        ],
+        [
+          7,
+          19,
+          "GP16"
+        ]
+      ],
+      "size_mm": [
+        21,
+        52.3,
+        8.5
+      ],
+      "pin1_at_mm": [
+        -8.89,
+        23.48
+      ],
+      "standoff_mm": 2.5,
+      "credit": {
+        "name": "Perfwright",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-rpi-pico"
+    },
+    "oled": {
+      "label": "Pattern OLED",
+      "kind": "onboard",
+      "w": 4,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "VCC"
+        ],
+        [
+          1,
+          0,
+          "GND"
+        ],
+        [
+          2,
+          0,
+          "SCL"
+        ],
+        [
+          3,
+          0,
+          "SDA"
+        ]
+      ],
+      "size_mm": [
+        27.3,
+        27.8,
+        2.1
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        12.45
+      ],
+      "standoff_mm": 2.5,
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-ssd1306-i2c-vcc-gnd"
+    },
+    "bpm": {
+      "label": "BPM display",
+      "kind": "onboard",
+      "w": 4,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "CLK"
+        ],
+        [
+          1,
+          0,
+          "DIO"
+        ],
+        [
+          2,
+          0,
+          "VCC"
+        ],
+        [
+          3,
+          0,
+          "GND"
+        ]
+      ],
+      "size_mm": [
+        24,
+        42,
+        12
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        -18.46
+      ],
+      "standoff_mm": 2.5,
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-tm1637-display"
+    },
+    "headbar": {
+      "label": "Playhead lights",
+      "kind": "onboard",
+      "w": 3,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "+5V"
+        ],
+        [
+          1,
+          0,
+          "DIN"
+        ],
+        [
+          2,
+          0,
+          "GND"
+        ]
+      ],
+      "size_mm": [
+        51.2,
+        10.2,
+        5.7
+      ],
+      "pin1_at_mm": [
+        -2.54,
+        0
+      ],
+      "standoff_mm": 2.5,
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-ws2812b-strip"
+    },
+    "patbar": {
+      "label": "Pattern lights",
+      "kind": "onboard",
+      "w": 3,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "+5V"
+        ],
+        [
+          1,
+          0,
+          "DIN"
+        ],
+        [
+          2,
+          0,
+          "GND"
+        ]
+      ],
+      "size_mm": [
+        51.2,
+        10.2,
+        5.7
+      ],
+      "pin1_at_mm": [
+        -2.54,
+        0
+      ],
+      "standoff_mm": 2.5,
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-ws2812b-strip"
+    },
+    "knob": {
+      "label": "Tempo",
+      "kind": "onboard",
+      "w": 3,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "W"
+        ],
+        [
+          2,
+          0,
+          "3"
+        ]
+      ],
+      "size_mm": [
+        10.6,
+        12.5,
+        20
+      ],
+      "pin1_at_mm": [
+        -2.54,
+        -6.25
+      ],
+      "credit": {
+        "name": "medinstech Perfboard Studio (via Perfwright)",
+        "licence": "Apache-2.0"
+      },
+      "value": "10k",
+      "source": "pw-rv09-pot"
+    },
+    "bz": {
+      "label": "Beeper",
+      "kind": "onboard",
+      "w": 4,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "+"
+        ],
+        [
+          3,
+          0,
+          "-"
+        ]
+      ],
+      "size_mm": [
+        12,
+        12,
+        9.5
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        0
+      ],
+      "credit": {
+        "name": "Perfwright",
+        "licence": "Apache-2.0"
+      },
+      "source": "pw-buzzer-passive"
+    },
+    "play": {
+      "label": "Play/Stop",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "track": {
+      "label": "Track",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "s1": {
+      "label": "Step 1",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "s2": {
+      "label": "Step 2",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "s3": {
+      "label": "Step 3",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "s4": {
+      "label": "Step 4",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "s5": {
+      "label": "Step 5",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "s6": {
+      "label": "Step 6",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "s7": {
+      "label": "Step 7",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "s8": {
+      "label": "Step 8",
+      "kind": "onboard",
+      "w": 4,
+      "h": 3,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          3,
+          0,
+          "1b"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          3,
+          2,
+          "2b"
+        ]
+      ],
+      "size_mm": [
+        6,
+        6,
+        4.3
+      ],
+      "pin1_at_mm": [
+        -3.81,
+        2.54
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Button_Switch_THT.3dshapes%2FSW_PUSH_6mm.step/raw?ref=master",
+        "offset": [
+          0.56,
+          -0.29,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "joined": [
+        [
+          "1",
+          "1b"
+        ],
+        [
+          "2",
+          "2b"
+        ]
+      ],
+      "bend_mm": 0.56,
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "source": "kc-sw-push-6mm"
+    },
+    "rhead": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "330",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "rpat": {
+      "label": "Resistor 1/4 W",
+      "kind": "onboard",
+      "w": 5,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          4,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        10.16,
+        2.5,
+        2.5
+      ],
+      "pin1_at_mm": [
+        -5.08,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        3,
+        6
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "330",
+      "source": "kc-r-axial-din0207-l6-3m"
+    },
+    "cbulk": {
+      "label": "Electrolytic capacitor 6.3 mm",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "+"
+        ],
+        [
+          1,
+          0,
+          "-"
+        ]
+      ],
+      "size_mm": [
+        6.3,
+        6.3,
+        6.3
+      ],
+      "pin1_at_mm": [
+        -1.25,
+        0
+      ],
+      "guess": true,
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Capacitor_THT.3dshapes%2FCP_Radial_D6.3mm_P2.50mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        2
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "100uF",
+      "source": "kc-cp-radial-d6-3mm-p2-5"
+    },
+    "cdec": {
+      "label": "Ceramic capacitor 5 mm",
+      "kind": "onboard",
+      "w": 2,
+      "h": 1,
+      "pins": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "2"
+        ]
+      ],
+      "size_mm": [
+        5,
+        2.5,
+        5.1
+      ],
+      "pin1_at_mm": [
+        -1.25,
+        0
+      ],
+      "step": {
+        "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Capacitor_THT.3dshapes%2FC_Disc_D5.0mm_W2.5mm_P2.50mm.step/raw?ref=master",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "rotate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "spread": [
+        1,
+        3
+      ],
+      "credit": {
+        "name": "KiCad Official Footprints and 3D Libraries",
+        "licence": "CC BY-SA 4.0 (electronic designs exempt)"
+      },
+      "value": "100nF",
+      "source": "kc-c-disc-d5-0mm-w2-5mm"
+    }
+  },
+  "nets": {
+    "5V": [
+      "u1.VBUS",
+      "headbar.+5V",
+      "patbar.+5V",
+      "cbulk.+"
+    ],
+    "3V3": [
+      "u1.3V3",
+      "oled.VCC",
+      "bpm.VCC",
+      "knob.3",
+      "cdec.1"
+    ],
+    "GND": [
+      "u1.GND",
+      "oled.GND",
+      "bpm.GND",
+      "headbar.GND",
+      "patbar.GND",
+      "knob.1",
+      "bz.-",
+      "cbulk.-",
+      "cdec.2",
+      "play.2",
+      "track.2",
+      "s1.2",
+      "s2.2",
+      "s3.2",
+      "s4.2",
+      "s5.2",
+      "s6.2",
+      "s7.2",
+      "s8.2"
+    ],
+    "SCL": [
+      "u1.GP9",
+      "oled.SCL"
+    ],
+    "SDA": [
+      "u1.GP12",
+      "oled.SDA"
+    ],
+    "TM_DIO": [
+      "u1.GP10",
+      "bpm.DIO"
+    ],
+    "TM_CLK": [
+      "u1.GP11",
+      "bpm.CLK"
+    ],
+    "BEEP": [
+      "u1.GP13",
+      "bz.+"
+    ],
+    "HEAD_DRV": [
+      "u1.GP14",
+      "rhead.1"
+    ],
+    "HEAD_DIN": [
+      "rhead.2",
+      "headbar.DIN"
+    ],
+    "PAT_DRV": [
+      "u1.GP15",
+      "rpat.1"
+    ],
+    "PAT_DIN": [
+      "rpat.2",
+      "patbar.DIN"
+    ],
+    "TEMPO": [
+      "u1.GP26",
+      "knob.W"
+    ],
+    "BTN_PLAY": [
+      "u1.GP1",
+      "play.1b"
+    ],
+    "BTN_TRACK": [
+      "u1.GP28",
+      "track.1b"
+    ],
+    "BTN_S1": [
+      "u1.GP27",
+      "s1.1b"
+    ],
+    "BTN_S2": [
+      "u1.GP22",
+      "s2.1b"
+    ],
+    "BTN_S3": [
+      "u1.GP21",
+      "s3.1b"
+    ],
+    "BTN_S4": [
+      "u1.GP20",
+      "s4.1b"
+    ],
+    "BTN_S5": [
+      "u1.GP19",
+      "s5.1b"
+    ],
+    "BTN_S6": [
+      "u1.GP18",
+      "s6.1b"
+    ],
+    "BTN_S7": [
+      "u1.GP17",
+      "s7.1b"
+    ],
+    "BTN_S8": [
+      "u1.GP16",
+      "s8.1b"
+    ]
+  },
+  "layout": {
+    "placed": {
+      "u1": {
+        "side": "back",
+        "col": "02",
+        "row": "V",
+        "rot": 90,
+        "pin1_checked": "yes"
+      },
+      "oled": {
+        "side": "front",
+        "col": "13",
+        "row": "AG",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "bpm": {
+        "side": "front",
+        "col": "40",
+        "row": "Z",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "bz": {
+        "side": "front",
+        "col": "51",
+        "row": "AD",
+        "rot": 180,
+        "pin1_checked": "yes"
+      },
+      "knob": {
+        "side": "front",
+        "col": "51",
+        "row": "N",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "headbar": {
+        "side": "front",
+        "col": "27",
+        "row": "R",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "patbar": {
+        "side": "front",
+        "col": "27",
+        "row": "L",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "play": {
+        "side": "front",
+        "col": "05",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "track": {
+        "side": "front",
+        "col": "10",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "s1": {
+        "side": "front",
+        "col": "17",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "s2": {
+        "side": "front",
+        "col": "20",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "s3": {
+        "side": "front",
+        "col": "23",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "s4": {
+        "side": "front",
+        "col": "26",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "s5": {
+        "side": "front",
+        "col": "29",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "s6": {
+        "side": "front",
+        "col": "32",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "s7": {
+        "side": "front",
+        "col": "35",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "s8": {
+        "side": "front",
+        "col": "38",
+        "row": "C",
+        "rot": 270,
+        "pin1_checked": "yes"
+      },
+      "rhead": {
+        "side": "front",
+        "col": "24",
+        "row": "U",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "rpat": {
+        "side": "front",
+        "col": "24",
+        "row": "I",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "cbulk": {
+        "side": "front",
+        "col": "03",
+        "row": "Z",
+        "rot": 0,
+        "pin1_checked": "yes"
+      },
+      "cdec": {
+        "side": "front",
+        "col": "45",
+        "row": "W",
+        "rot": 0,
+        "pin1_checked": "yes"
+      }
+    },
+    "wires": [
+      {
+        "id": "aw1",
+        "a": "04V",
+        "b": "06X",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw2",
+        "a": "06X",
+        "b": "04Z",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw3",
+        "a": "04Z",
+        "b": "14AG",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw4",
+        "a": "04V",
+        "b": "07H",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw5",
+        "a": "07H",
+        "b": "07F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw6",
+        "a": "07C",
+        "b": "12C",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "07D",
+          "12D"
+        ]
+      },
+      {
+        "id": "aw7",
+        "a": "12C",
+        "b": "19C",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "12B",
+          "19B"
+        ]
+      },
+      {
+        "id": "aw8",
+        "a": "19C",
+        "b": "22C",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "19D",
+          "22D"
+        ]
+      },
+      {
+        "id": "aw9",
+        "a": "22C",
+        "b": "25C",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "22B",
+          "25B"
+        ]
+      },
+      {
+        "id": "aw10",
+        "a": "25C",
+        "b": "28C",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "25D",
+          "28D"
+        ]
+      },
+      {
+        "id": "aw11",
+        "a": "28C",
+        "b": "31C",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "28B",
+          "31B"
+        ]
+      },
+      {
+        "id": "aw12",
+        "a": "31C",
+        "b": "34C",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "31D",
+          "34D"
+        ]
+      },
+      {
+        "id": "aw13",
+        "a": "34C",
+        "b": "37C",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "34B",
+          "37B"
+        ]
+      },
+      {
+        "id": "aw14",
+        "a": "37C",
+        "b": "40C",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "37D",
+          "40D"
+        ]
+      },
+      {
+        "id": "aw15",
+        "a": "28F",
+        "b": "29L",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw16",
+        "a": "29L",
+        "b": "29R",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw17",
+        "a": "40F",
+        "b": "51N",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw18",
+        "a": "51N",
+        "b": "46W",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "52N",
+          "52W"
+        ]
+      },
+      {
+        "id": "aw19",
+        "a": "46W",
+        "b": "48AD",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "46AB",
+          "44AB",
+          "44AD"
+        ]
+      },
+      {
+        "id": "aw20",
+        "a": "48AD",
+        "b": "40AC",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw21",
+        "a": "06O",
+        "b": "07AC",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw22",
+        "a": "07AC",
+        "b": "13AG",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw23",
+        "a": "13AG",
+        "b": "40AB",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "13AH",
+          "39AH",
+          "39AB"
+        ]
+      },
+      {
+        "id": "aw24",
+        "a": "40AB",
+        "b": "45W",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw25",
+        "a": "45W",
+        "b": "51P",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw26",
+        "a": "18V",
+        "b": "45AC",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "18U",
+          "20U",
+          "20R",
+          "29R",
+          "29V",
+          "44V",
+          "44AC"
+        ]
+      },
+      {
+        "id": "aw27",
+        "a": "45AC",
+        "b": "51AD",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw28",
+        "a": "11O",
+        "b": "40M",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "11P",
+          "22P",
+          "22O",
+          "40O"
+        ]
+      },
+      {
+        "id": "aw29",
+        "a": "40M",
+        "b": "51O",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw30",
+        "a": "02O",
+        "b": "01X",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw31",
+        "a": "01X",
+        "b": "03Z",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw32",
+        "a": "03Z",
+        "b": "27R",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "03W",
+          "27W"
+        ]
+      },
+      {
+        "id": "aw33",
+        "a": "27R",
+        "b": "27L",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw34",
+        "a": "15V",
+        "b": "22Z",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "15Z"
+        ]
+      },
+      {
+        "id": "aw35",
+        "a": "22Z",
+        "b": "40AA",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw36",
+        "a": "16V",
+        "b": "21Y",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw37",
+        "a": "21Y",
+        "b": "40Z",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw38",
+        "a": "21O",
+        "b": "35H",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw39",
+        "a": "35H",
+        "b": "38F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw40",
+        "a": "20O",
+        "b": "32H",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw41",
+        "a": "32H",
+        "b": "35F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw42",
+        "a": "18O",
+        "b": "31H",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw43",
+        "a": "31H",
+        "b": "32F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw44",
+        "a": "17O",
+        "b": "24H",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw45",
+        "a": "24H",
+        "b": "29F",
+        "side": "back",
+        "kind": "jumper",
+        "via": [
+          "27H",
+          "27E",
+          "29E"
+        ]
+      },
+      {
+        "id": "aw46",
+        "a": "16O",
+        "b": "23H",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw47",
+        "a": "23H",
+        "b": "26F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw48",
+        "a": "03V",
+        "b": "04H",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw49",
+        "a": "04H",
+        "b": "05F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw50",
+        "a": "15O",
+        "b": "22G",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw51",
+        "a": "22G",
+        "b": "23F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw52",
+        "a": "10O",
+        "b": "13K",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw53",
+        "a": "13K",
+        "b": "17F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw54",
+        "a": "13O",
+        "b": "16K",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw55",
+        "a": "16K",
+        "b": "20F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw56",
+        "a": "21V",
+        "b": "23V",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw57",
+        "a": "23V",
+        "b": "24I",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw58",
+        "a": "13V",
+        "b": "14AA",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw59",
+        "a": "14AA",
+        "b": "15AG",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw60",
+        "a": "17V",
+        "b": "21X",
+        "side": "front",
+        "kind": "jumper",
+        "via": [
+          "17Q",
+          "30Q",
+          "30U",
+          "47U",
+          "47AA",
+          "46AA",
+          "46AG",
+          "23AG",
+          "23X"
+        ]
+      },
+      {
+        "id": "aw61",
+        "a": "21X",
+        "b": "16AG",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw62",
+        "a": "08O",
+        "b": "09J",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw63",
+        "a": "09J",
+        "b": "10F",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw64",
+        "a": "20V",
+        "b": "24S",
+        "side": "front",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw65",
+        "a": "24S",
+        "b": "24U",
+        "side": "back",
+        "kind": "jumper"
+      },
+      {
+        "id": "aw66",
+        "a": "28U",
+        "b": "28R",
+        "side": "back",
+        "kind": "solder"
+      },
+      {
+        "id": "aw67",
+        "a": "28I",
+        "b": "28L",
+        "side": "back",
+        "kind": "solder"
+      }
+    ]
+  },
+  "updated": "2026-12-28T19:43:22.280Z",
+  "code": {
+    "name": "main.py",
+    "text": "# Step sequencer: 8-step, 3-track drum machine for Raspberry Pi Pico (MicroPython).\n# Top light bar = moving playhead. Bottom light bar = active track's 8-step pattern.\n# OLED = 3x8 pattern grid + active track name. 4-digit display = tempo in BPM (60-240).\n# Controls: Play/Stop pauses, Track cycles Kick / Snare / Hat, Step 1..8 toggle steps,\n# Tempo knob sets BPM. Copy the ssd1306 and tm1637 drivers to the Pico alongside main.py.\nfrom machine import Pin, I2C, ADC, PWM\nimport neopixel, ssd1306, tm1637, time\n\ni2c = I2C(0, scl=Pin(9), sda=Pin(12), freq=400000)\noled = ssd1306.SSD1306_I2C(128, 64, i2c)\ndigits = tm1637.TM1637(clk=Pin(11), dio=Pin(10))\nhead_bar = neopixel.NeoPixel(Pin(14), 8)\npat_bar = neopixel.NeoPixel(Pin(15), 8)\nknob = ADC(26)\nbeeper = PWM(Pin(13))\nbeeper.duty_u16(0)\n\nplay_btn = Pin(1, Pin.IN, Pin.PULL_UP)\ntrack_btn = Pin(28, Pin.IN, Pin.PULL_UP)\nstep_btns = [Pin(p, Pin.IN, Pin.PULL_UP) for p in (27, 22, 21, 20, 19, 18, 17, 16)]\n\nTRACKS = (\"KICK\", \"SNARE\", \"HAT\")\nCOLOURS = ((220, 45, 30), (25, 190, 230), (235, 190, 20))\nVOICES = ((130, 60), (340, 50), (1250, 40))  # (frequency Hz, length ms) per track\n\n# Built-in 8-step demo beat so the board is alive the moment Run is pressed\npattern = [\n    [1, 0, 0, 0, 1, 1, 0, 0],  # Kick\n    [0, 0, 1, 0, 0, 0, 1, 0],  # Snare\n    [0, 1, 0, 1, 0, 1, 0, 1],  # Hat\n]\n\nplaying = True\ntrack = 0\nstep = 0\nshown_bpm = -1\nbeep_until = 0\n\n\ndef read_bpm():\n    return 60 + round(180 * knob.read_u16() / 65535)\n\n\ndef trigger_step(s):\n    global beep_until\n    # Play the highest-priority active drum voice on this step\n    for t in (0, 1, 2):\n        if pattern[t][s]:\n            freq, ms = VOICES[t]\n            beeper.freq(freq)\n            beeper.duty_u16(20000)\n            beep_until = time.ticks_add(time.ticks_ms(), ms)\n            return\n    beeper.duty_u16(0)\n    beep_until = 0\n\n\ndef draw_bars():\n    r, g, b = COLOURS[track]\n    hit = bool(pattern[track][step])\n    for i in range(8):\n        if i == step:\n            head_bar[i] = (255, 255, 255) if playing else (80, 80, 120)\n        else:\n            head_bar[i] = (0, 0, 0)\n        if pattern[track][i]:\n            if i == step and playing and hit:\n                pat_bar[i] = (min(255, r + 90), min(255, g + 90), min(255, b + 90))\n            else:\n                pat_bar[i] = (r, g, b)\n        else:\n            pat_bar[i] = (0, 0, 0)\n    head_bar.write()\n    pat_bar.write()\n\n\ndef draw_oled(bpm):\n    oled.fill(0)\n    state = \"PLAY\" if playing else \"STOP\"\n    oled.text(TRACKS[track], 0, 0)\n    oled.text(\"%s %d\" % (state, bpm), 52, 0)\n    oled.hline(0, 10, 128, 1)\n    # 3-row x 8-step grid with the playhead column framed\n    for t in range(3):\n        y = 16 + t * 15\n        tag = \">\" + TRACKS[t][0] if t == track else \" \" + TRACKS[t][0]\n        oled.text(tag, 0, y + 3)\n        for s in range(8):\n            x = 22 + s * 13\n            if pattern[t][s]:\n                oled.fill_rect(x + 2, y + 2, 7, 9, 1)\n            else:\n                oled.rect(x + 4, y + 5, 3, 3, 1)\n    oled.rect(22 + step * 13, 14, 11, 47, 1)\n    oled.show()\n\n\ndef startup_sweep():\n    for i in range(8):\n        head_bar.fill((0, 0, 0))\n        pat_bar.fill((0, 0, 0))\n        head_bar[i] = (180, 220, 255)\n        pat_bar[i] = COLOURS[i % 3]\n        head_bar.write()\n        pat_bar.write()\n        time.sleep_ms(18)\n    head_bar.fill((0, 0, 0))\n    pat_bar.fill((0, 0, 0))\n\n\nstartup_sweep()\nbpm = read_bpm()\nshown_bpm = bpm\ndigits.number(bpm)\ntrigger_step(step)\ndraw_bars()\ndraw_oled(bpm)\n\nlast_step = time.ticks_ms()\nwas_play = was_track = 1\nwas_steps = [1] * 8\n\nwhile True:\n    now = time.ticks_ms()\n    dirty = False\n\n    if beep_until and time.ticks_diff(now, beep_until) >= 0:\n        beeper.duty_u16(0)\n        beep_until = 0\n\n    bpm = read_bpm()\n    if abs(bpm - shown_bpm) >= 2:\n        shown_bpm = bpm\n        digits.number(bpm)\n        dirty = True\n\n    p = play_btn.value()\n    if was_play and not p:\n        playing = not playing\n        if not playing:\n            beeper.duty_u16(0)\n            beep_until = 0\n        else:\n            last_step = now\n        dirty = True\n    was_play = p\n\n    tr = track_btn.value()\n    if was_track and not tr:\n        track = (track + 1) % 3\n        dirty = True\n    was_track = tr\n\n    for i, btn in enumerate(step_btns):\n        v = btn.value()\n        if was_steps[i] and not v:\n            pattern[track][i] ^= 1\n            dirty = True\n        was_steps[i] = v\n\n    # Eighth-note step interval (two steps per beat)\n    step_ms = 30000 // shown_bpm\n    if playing and time.ticks_diff(now, last_step) >= step_ms:\n        last_step = now\n        step = (step + 1) % 8\n        trigger_step(step)\n        dirty = True\n\n    if dirty:\n        draw_bars()\n        draw_oled(shown_bpm)\n\n    time.sleep_ms(10)\n"
+  }
+}

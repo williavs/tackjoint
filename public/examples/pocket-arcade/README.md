@@ -1,0 +1,9 @@
+# Pocket arcade (7 x 9 cm)
+
+A handheld game console with an original game, Beacon Run: grab all glowing beacons on a tiled maze across three levels; every beacon you take becomes a bevelled wall block behind you while red hunters chase you and get blocked by walls.
+When it runs: a title screen (which enters self-playing attract mode after 4 s untouched; A starts a game, any other button returns), then the game on the 1.8 in colour screen with I2S sound effects (start tune, streak-rising pickup blips, hunter wall thuds, life-loss fall, level-clear jingle, game over) and a status light (slow breathing on title, solid in play, fast blink when a hunter is within two tiles).
+Buttons: A starts/retries and phases you through walls and hunters for a moment; B blasts the walls around you; the four-way pad moves. Phase and blast cost a charge; every third beacon in a streak gives one back.
+Parts: ESP32-S3 SuperMini, ST7735 1.8 in 128x160 screen (plugs into an 8.5 mm female header, so the parts under it are soldered first), MAX98357A amplifier, 28 mm 8 ohm 2 W speaker on leads glued to the back (assumed 28 x 28 x 5 mm), six 6 mm buttons, status light, five resistors.
+The four pad buttons share one pin through a resistor ladder (10k pull-up; 0, 2.2k, 4.7k, 10k to ground), which frees pins for sound. The controller, amplifier and resistors sit on the back.
+Board: double-sided, plated through. Rebuild the board file with `bash build.sh`.
+Firmware: pocket-arcade.ino, built with `arduino-cli compile --fqbn esp32:esp32:esp32s3` (core 3.3.11, Adafruit GFX) with `-ffile-prefix-map` so no home folder is stored. pocket-arcade.bin is the merged image cut after the app (bootloader at 0x0, partition table at 0x8000, app at 0x10000). Try it: `node tools/perfboard.ts try <file> --firmware pocket-arcade.bin --press btnA@0.5-0.7`.

@@ -1,0 +1,11 @@
+{
+  "board": { "size_mm": [40, 60], "thickness_mm": 1.6, "pads": "both", "silkscreen": "both", "flip": "page" },
+  "parts": {
+    "mcu": { "size_mm": [18, 22.6, 4.3], "standoff_mm": 2.5, "guess": true },
+    "tft": { "size_mm": [17.8, 33, 4], "standoff_mm": 2.5, "guess": true },
+    "rl":  { "size_mm": [6.5, 2.5, 2.5], "guess": true, "step": { "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master", "offset": [0, 0, 0], "rotate": [0, 0, 0] } },
+    "rr":  { "size_mm": [6.5, 2.5, 2.5], "guess": true, "step": { "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Resistor_THT.3dshapes%2FR_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step/raw?ref=master", "offset": [0, 0, 0], "rotate": [0, 0, 0] } },
+    "el":  { "size_mm": [6.3, 6.3, 11.5], "guess": true, "step": { "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Capacitor_THT.3dshapes%2FCP_Radial_D6.3mm_P2.50mm.step/raw?ref=master", "offset": [0, 0, 0], "rotate": [0, 0, 0] } },
+    "er":  { "size_mm": [6.3, 6.3, 11.5], "guess": true, "step": { "url": "https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-packages3D/repository/files/Capacitor_THT.3dshapes%2FCP_Radial_D6.3mm_P2.50mm.step/raw?ref=master", "offset": [0, 0, 0], "rotate": [0, 0, 0] } }
+  }
+}

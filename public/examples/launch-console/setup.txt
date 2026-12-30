@@ -1,0 +1,96 @@
+# Launch console: mission control panel on a 12 x 18 cm plated board (68 x 45 holes)
+add pw-rpi-pico --id u1
+add pw-ssd1306-i2c-vcc-gnd --id oled --label "Flight OLED" --raised 2.5
+add pw-tm1637-display --id digits --label "Countdown / Alt" --raised 2.5
+add pw-ws2812b-strip --id thrust --label "Thrust bar" --raised 2.5
+add pw-ws2812b-strip --id fuelbar --label "Fuel bar" --raised 2.5
+add pw-rv09-pot --id throttle --label "Throttle" --value 10k
+add pw-buzzer-passive --id bz --label "Beeper"
+add pw-toggle-spdt --id fuel --label "Fuel"
+add pw-toggle-spdt --id pwr --label "Power"
+add pw-toggle-spdt --id guid --label "Guidance"
+add pw-toggle-spdt --id arm --label "Arm"
+add kc-sw-push-12mm-wuerth-4 --id launch --label "Launch"
+add kc-sw-push-12mm-wuerth-4 --id abort --label "Abort"
+add kc-led-d5-0mm --id lfuel --label "Fuel lamp" --value yellow
+add kc-led-d5-0mm --id lpwr --label "Power lamp" --value green
+add kc-led-d5-0mm --id lguid --label "Guidance lamp" --value yellow
+add kc-led-d5-0mm --id larm --label "Arm lamp" --value red
+add kc-led-d8-0mm --id lgo --label "Launch lamp" --value green
+add kc-led-d8-0mm --id labort --label "Abort lamp" --value red
+add kc-r-axial-din0207-l6-3m --id rfuel --value 220
+add kc-r-axial-din0207-l6-3m --id rpwr --value 220
+add kc-r-axial-din0207-l6-3m --id rguid --value 220
+add kc-r-axial-din0207-l6-3m --id rarm --value 220
+add kc-r-axial-din0207-l6-3m --id rgo --value 220
+add kc-r-axial-din0207-l6-3m --id rabort --value 220
+add kc-r-axial-din0207-l6-3m --id rthr --value 330
+add kc-r-axial-din0207-l6-3m --id rfbar --value 330
+add kc-cp-radial-d6-3mm-p2-5 --id cbulk --value 100uF
+add kc-c-disc-d5-0mm-w2-5mm --id cdec --value 100nF
+# power
+connect 5V u1.VBUS thrust.+5V fuelbar.+5V cbulk.+
+connect 3V3 u1.3V3 oled.VCC digits.VCC throttle.3 cdec.1
+connect GND u1.GND oled.GND digits.GND thrust.GND fuelbar.GND throttle.1 bz.- cbulk.- cdec.2 fuel.COM pwr.COM guid.COM arm.COM launch.2 abort.2 lfuel.K lpwr.K lguid.K larm.K lgo.K labort.K
+# displays, light bars, throttle and beeper
+connect SDA u1.GP8 oled.SDA
+connect SCL u1.GP9 oled.SCL
+connect TM_DIO u1.GP10 digits.DIO
+connect TM_CLK u1.GP11 digits.CLK
+connect BEEP u1.GP13 bz.+
+connect THR_DRV u1.GP14 rthr.1
+connect THR_DIN rthr.2 thrust.DIN
+connect FBAR_DRV u1.GP15 rfbar.1
+connect FBAR_DIN rfbar.2 fuelbar.DIN
+connect THROTTLE u1.GP26 throttle.W
+# switches and buttons
+connect SW_FUEL u1.GP28 fuel.3
+connect SW_PWR u1.GP27 pwr.3
+connect SW_GUID u1.GP22 guid.3
+connect SW_ARM u1.GP21 arm.3
+connect BTN_LAUNCH u1.GP20 launch.1b
+connect BTN_ABORT u1.GP19 abort.1b
+# status lamps (each through its own 220 ohm resistor)
+connect LED_FUEL_DRV u1.GP2 rfuel.1
+connect LED_FUEL rfuel.2 lfuel.A
+connect LED_PWR_DRV u1.GP3 rpwr.1
+connect LED_PWR rpwr.2 lpwr.A
+connect LED_GUID_DRV u1.GP4 rguid.1
+connect LED_GUID rguid.2 lguid.A
+connect LED_ARM_DRV u1.GP16 rarm.1
+connect LED_ARM rarm.2 larm.A
+connect LED_GO_DRV u1.GP18 rgo.1
+connect LED_GO rgo.2 lgo.A
+connect LED_ABORT_DRV u1.GP17 rabort.1
+connect LED_ABORT rabort.2 labort.A
+# placement: displays and beeper along the top, two light bars under them,
+# Pico on the back in the middle corridor, resistors and lamps directly above front controls
+place u1 15X --side back --rot 90
+place oled 20AS
+place digits 48AL --rot 270
+place bz 61AO --rot 180
+place thrust 16AF
+place fuelbar 51AF
+place cbulk 14AB --rot 90
+place cdec 19AB --rot 90
+place rthr 34AB --rot 180
+place rfbar 44AB
+place rfuel 11M --rot 180
+place rpwr 18M --rot 180
+place rguid 25M --rot 180
+place rarm 32M --rot 180
+place rgo 42M --rot 180
+place rabort 52M --rot 180
+place lfuel 07J --rot 270
+place lpwr 14J --rot 270
+place lguid 21J --rot 270
+place larm 28J --rot 270
+place lgo 38J --rot 270
+place labort 48J --rot 270
+place fuel 07C --rot 270
+place pwr 14C --rot 270
+place guid 21C --rot 270
+place arm 28C --rot 270
+place launch 35F
+place abort 45F
+place throttle 61E --rot 270

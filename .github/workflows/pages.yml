@@ -1,0 +1,48 @@
+# Publishes the built site to GitHub Pages. Runs only when started by hand, never on push.
+name: Publish site
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Put the built site on GitHub Pages (off = build only)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.29.3
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+        env:
+          BASE: /${{ github.event.repository.name }}/
+      - name: Source archive for this build
+        run: mkdir -p dist/source && git archive --format=tar.gz --prefix=tackjoint/ -o dist/source/tackjoint-source.tar.gz HEAD
+      - if: inputs.publish
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    if: inputs.publish
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

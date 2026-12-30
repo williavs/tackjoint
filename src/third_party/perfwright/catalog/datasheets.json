@@ -1,0 +1,684 @@
+{
+ "note": "Pins compared by hand against a maker's datasheet or pinout diagram. pins: the catalogue's names at the time, so a later change drops the mark. datasheet: the maker's names in catalogue pin order. Only pins are covered, not body sizes.",
+ "parts": {
+  "7805": {
+   "url": "https://www.ti.com/lit/ds/symlink/lm340.pdf",
+   "date": "2026-12-23",
+   "pins": "IN GND OUT",
+   "datasheet": "INPUT, GND, OUTPUT",
+   "compared": "TO-220 (NDE) pins of the LM340 / LM7805 sheet"
+  },
+  "7809": {
+   "url": "https://www.onsemi.com/pdf/datasheet/mc7800-d.pdf",
+   "date": "2026-12-23",
+   "pins": "IN GND OUT",
+   "datasheet": "Input, Ground, Output",
+   "compared": "TO-220 pins 1 to 3 of the onsemi MC7809"
+  },
+  "7812": {
+   "url": "https://www.ti.com/lit/ds/symlink/lm340.pdf",
+   "date": "2026-12-23",
+   "pins": "IN GND OUT",
+   "datasheet": "INPUT, GND, OUTPUT",
+   "compared": "TO-220 (NDE) pins of the LM340 / LM7812 sheet"
+  },
+  "ne555": {
+   "url": "https://www.ti.com/lit/ds/symlink/ne555.pdf",
+   "date": "2026-12-23",
+   "pins": "GND TRIG OUT RESET CTRL THR DIS VCC",
+   "datasheet": "GND, TRIG, OUT, RESET, CONT, THRES, DISCH, VCC",
+   "compared": "every pin number and name, DIP package"
+  },
+  "lm358": {
+   "url": "https://www.ti.com/lit/ds/symlink/lm358.pdf",
+   "date": "2026-12-23",
+   "pins": "OUT1 IN1- IN1+ V- IN2+ IN2- OUT2 V+",
+   "datasheet": "OUT1, IN1-, IN1+, V-, IN2+, IN2-, OUT2, V+",
+   "compared": "every pin number and name, DIP package"
+  },
+  "lm324": {
+   "url": "https://www.ti.com/lit/ds/symlink/lm324.pdf",
+   "date": "2026-12-23",
+   "pins": "OUT1 IN1- IN1+ V+ IN2+ IN2- OUT2 OUT3 IN3- IN3+ V- IN4+ IN4- OUT4",
+   "datasheet": "1OUT, 1IN-, 1IN+, VCC+, 2IN+, 2IN-, 2OUT, 3OUT, 3IN-, 3IN+, VCC-, 4IN+, 4IN-, 4OUT",
+   "compared": "every pin number and name, DIP package"
+  },
+  "lm393": {
+   "url": "https://www.ti.com/lit/ds/symlink/lm393.pdf",
+   "date": "2026-12-23",
+   "pins": "OUT1 IN1- IN1+ GND IN2+ IN2- OUT2 V+",
+   "datasheet": "1OUT, 1IN-, 1IN+, GND, 2IN+, 2IN-, 2OUT, VCC",
+   "compared": "every pin number and name, DIP package"
+  },
+  "lm339": {
+   "url": "https://www.ti.com/lit/ds/symlink/lm339.pdf",
+   "date": "2026-12-23",
+   "pins": "OUT2 OUT1 V+ IN1- IN1+ IN2- IN2+ IN3- IN3+ IN4- IN4+ GND OUT4 OUT3",
+   "datasheet": "OUT1, OUT2, VCC, IN2-, IN2+, IN1-, IN1+, IN3-, IN3+, IN4-, IN4+, GND, OUT4, OUT3",
+   "compared": "every pin; the sheet calls channel 1 what the catalogue calls 2 and the reverse, the pairing is the same"
+  },
+  "lm386": {
+   "url": "https://www.ti.com/lit/ds/symlink/lm386.pdf",
+   "date": "2026-12-23",
+   "pins": "GAIN1 IN- IN+ GND OUT VS BYPASS GAIN2",
+   "datasheet": "GAIN, -INPUT, +INPUT, GND, VOUT, VS, BYPASS, GAIN",
+   "compared": "every pin number and name, DIP package"
+  },
+  "lm741": {
+   "url": "https://www.ti.com/lit/ds/symlink/lm741.pdf",
+   "date": "2026-12-23",
+   "pins": "OFFSET1 IN- IN+ V- OFFSET2 OUT V+ ~",
+   "datasheet": "OFFSET NULL, INVERTING INPUT, NONINVERTING INPUT, V-, OFFSET NULL, OUTPUT, V+, NC",
+   "compared": "every pin number and name, DIP package"
+  },
+  "lm317t": {
+   "url": "https://www.ti.com/lit/ds/symlink/lm317.pdf",
+   "date": "2026-12-23",
+   "pins": "ADJ OUT IN",
+   "datasheet": "ADJUST, OUTPUT, INPUT",
+   "compared": "all pins: TO-220 pins 1 to 3"
+  },
+  "74hc595": {
+   "url": "https://assets.nexperia.com/documents/data-sheet/74HC_HCT595.pdf",
+   "date": "2026-12-23",
+   "pins": "QB QC QD QE QF QG QH GND QH' nSRCLR SRCLK RCLK nOE SER QA VCC",
+   "datasheet": "Q1, Q2, Q3, Q4, Q5, Q6, Q7, GND, Q7S, MR, SHCP, STCP, OE, DS, Q0, VCC",
+   "compared": "every pin, 16-pin package (Nexperia 74HC595)"
+  },
+  "74hc165": {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc165.pdf",
+   "date": "2026-12-23",
+   "pins": "nPL CP D4 D5 D6 D7 nQ7 GND Q7 DS D0 D1 D2 D3 nCE VCC",
+   "datasheet": "SH/LD, CLK, E, F, G, H, /QH, GND, QH, SER, A, B, C, D, CLK INH, VCC",
+   "compared": "every pin number and name, DIP package"
+  },
+  "74hc00": {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc00.pdf",
+   "date": "2026-12-23",
+   "pins": "1A 1B 1Y 2A 2B 2Y GND 3Y 3A 3B 4Y 4A 4B VCC",
+   "datasheet": "1A, 1B, 1Y, 2A, 2B, 2Y, GND, 3Y, 3A, 3B, 4Y, 4A, 4B, VCC",
+   "compared": "every pin number and name, DIP package"
+  },
+  "74hc04": {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc04.pdf",
+   "date": "2026-12-23",
+   "pins": "1A 1Y 2A 2Y 3A 3Y GND 4Y 4A 5Y 5A 6Y 6A VCC",
+   "datasheet": "1A, 1Y, 2A, 2Y, 3A, 3Y, GND, 4Y, 4A, 5Y, 5A, 6Y, 6A, VCC",
+   "compared": "every pin number and name, DIP package"
+  },
+  "74hc14": {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc14.pdf",
+   "date": "2026-12-23",
+   "pins": "1A 1Y 2A 2Y 3A 3Y GND 4Y 4A 5Y 5A 6Y 6A VCC",
+   "datasheet": "1A, 1Y, 2A, 2Y, 3A, 3Y, GND, 4Y, 4A, 5Y, 5A, 6Y, 6A, VCC",
+   "compared": "every pin number and name, DIP package"
+  },
+  "74hc08": {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc08.pdf",
+   "date": "2026-12-23",
+   "pins": "1A 1B 1Y 2A 2B 2Y GND 3Y 3A 3B 4Y 4A 4B VCC",
+   "datasheet": "1A, 1B, 1Y, 2A, 2B, 2Y, GND, 3Y, 3A, 3B, 4Y, 4A, 4B, VCC",
+   "compared": "every pin number and name, DIP package"
+  },
+  "uln2003": {
+   "url": "https://www.ti.com/lit/ds/symlink/uln2003a.pdf",
+   "date": "2026-12-23",
+   "pins": "1B 2B 3B 4B 5B 6B 7B GND COM 7C 6C 5C 4C 3C 2C 1C",
+   "datasheet": "1B, 2B, 3B, 4B, 5B, 6B, 7B, E, COM, 7C, 6C, 5C, 4C, 3C, 2C, 1C",
+   "compared": "every pin number and name, DIP package"
+  },
+  "l293d": {
+   "url": "https://www.ti.com/lit/ds/symlink/l293d.pdf",
+   "date": "2026-12-23",
+   "pins": "EN12 1A 1Y GND GND 2Y 2A VS EN34 3A 3Y GND GND 4Y 4A VSS",
+   "datasheet": "EN1-2, 1A, 1Y, GND, GND, 2Y, 2A, VCC2, EN3-4, 3A, 3Y, GND, GND, 4Y, 4A, VCC1",
+   "compared": "every pin number and name, DIP package"
+  },
+  "cd4017": {
+   "url": "https://assets.nexperia.com/documents/data-sheet/HEF4017B.pdf",
+   "date": "2026-12-23",
+   "pins": "Q5 Q1 Q0 Q2 Q6 Q7 Q3 VSS Q8 Q4 Q9 CO CLKINH CLK RESET VDD",
+   "datasheet": "Q5, Q1, Q0, Q2, Q6, Q7, Q3, VSS, Q8, Q4, Q9, Q5-9, CP1, CP0, MR, VDD",
+   "compared": "every pin, against the compatible Nexperia HEF4017B"
+  },
+  "cd4011": {
+   "url": "https://assets.nexperia.com/documents/data-sheet/HEF4011B.pdf",
+   "date": "2026-12-23",
+   "pins": "1A 1B 1Y 2Y 2A 2B VSS 3A 3B 3Y 4Y 4A 4B VDD",
+   "datasheet": "1A, 1B, 1Y, 2Y, 2A, 2B, VSS, 3A, 3B, 3Y, 4Y, 4A, 4B, VDD",
+   "compared": "every pin, against the compatible Nexperia HEF4011B"
+  },
+  "max485": {
+   "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX1487-MAX491.pdf",
+   "date": "2026-12-23",
+   "pins": "RO nRE DE DI GND A B VCC",
+   "datasheet": "RO, RE, DE, DI, GND, A, B, VCC",
+   "compared": "every pin number and name, DIP package"
+  },
+  "ds1307": {
+   "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ds1307.pdf",
+   "date": "2026-12-23",
+   "pins": "X1 X2 VBAT GND SDA SCL SQW VCC",
+   "datasheet": "X1, X2, VBAT, GND, SDA, SCL, SQW/OUT, VCC",
+   "compared": "every pin number and name, DIP package"
+  },
+  "ds18b20": {
+   "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ds18b20.pdf",
+   "date": "2026-12-23",
+   "pins": "GND DQ VDD",
+   "datasheet": "GND, DQ, VDD",
+   "compared": "all pins: TO-92 pins 1 to 3"
+  },
+  "pcf8574": {
+   "url": "https://www.ti.com/lit/ds/symlink/pcf8574.pdf",
+   "date": "2026-12-23",
+   "pins": "A0 A1 A2 P0 P1 P2 P3 VSS P4 P5 P6 P7 nINT SCL SDA VDD",
+   "datasheet": "A0, A1, A2, P0, P1, P2, P3, GND, P4, P5, P6, P7, INT, SCL, SDA, VCC",
+   "compared": "every pin number and name, DIP package"
+  },
+  "lm35": {
+   "url": "https://www.ti.com/lit/ds/symlink/lm35.pdf",
+   "date": "2026-12-23",
+   "pins": "VS VOUT GND",
+   "datasheet": "+VS, VOUT, GND",
+   "compared": "TO-92 pins 1 to 3 (bottom view in the sheet)"
+  },
+  "tmp36": {
+   "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/TMP35_36_37.pdf",
+   "date": "2026-12-23",
+   "pins": "VS VOUT GND",
+   "datasheet": "+VS, VOUT, GND",
+   "compared": "TO-92 pin order (bottom view in the sheet)"
+  },
+  "2n3904": {
+   "url": "https://www.onsemi.com/pdf/datasheet/2n3903-d.pdf",
+   "date": "2026-12-23",
+   "pins": "E B C",
+   "datasheet": "EMITTER, BASE, COLLECTOR",
+   "compared": "TO-92 style 1, pins 1 to 3"
+  },
+  "2n3906": {
+   "url": "https://www.onsemi.com/pdf/datasheet/2n3906-d.pdf",
+   "date": "2026-12-23",
+   "pins": "E B C",
+   "datasheet": "EMITTER, BASE, COLLECTOR",
+   "compared": "TO-92 style 1, pins 1 to 3"
+  },
+  "bc547": {
+   "url": "https://www.onsemi.com/pdf/datasheet/bc546-d.pdf",
+   "date": "2026-12-23",
+   "pins": "C B E",
+   "datasheet": "COLLECTOR, BASE, EMITTER",
+   "compared": "TO-92 style 17, pins 1 to 3 (onsemi; other makers may number them differently)"
+  },
+  "bc557": {
+   "url": "https://www.onsemi.com/pdf/datasheet/bc556b-d.pdf",
+   "date": "2026-12-23",
+   "pins": "C B E",
+   "datasheet": "COLLECTOR, BASE, EMITTER",
+   "compared": "TO-92 style 17, pins 1 to 3 (onsemi; other makers may number them differently)"
+  },
+  "2n7000": {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/2n7000-d.pdf",
+   "date": "2026-12-23",
+   "pins": "S G D",
+   "datasheet": "SOURCE, GATE, DRAIN",
+   "compared": "TO-92 style 22, pins 1 to 3 (onsemi)"
+  },
+  "tip120": {
+   "url": "https://www.onsemi.com/pdf/datasheet/tip120-d.pdf",
+   "date": "2026-12-23",
+   "pins": "B C E",
+   "datasheet": "BASE, COLLECTOR, EMITTER",
+   "compared": "all pins: TO-220 pins 1 to 3"
+  },
+  "1n4148": {
+   "url": "https://www.vishay.com/docs/81857/1n4148.pdf",
+   "date": "2026-12-23",
+   "pins": "A K",
+   "datasheet": "anode, cathode (band)",
+   "compared": "polarity only: the band marks the cathode; the sheet numbers no pins"
+  },
+  "1n4007": {
+   "url": "https://www.vishay.com/docs/88503/1n4001.pdf",
+   "date": "2026-12-23",
+   "pins": "A K",
+   "datasheet": "anode, cathode (band)",
+   "compared": "polarity only: the band marks the cathode; the sheet numbers no pins"
+  },
+  "1n5819": {
+   "url": "https://www.vishay.com/docs/88525/1n5817.pdf",
+   "date": "2026-12-23",
+   "pins": "A K",
+   "datasheet": "anode, cathode (band)",
+   "compared": "polarity only: the band marks the cathode; the sheet numbers no pins"
+  },
+  "rpi-pico": {
+   "url": "https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008309-DS-1-Pico-R3-A4-Pinout.pdf",
+   "date": "2026-12-23",
+   "pins": "GP0 GP1 GND GP2 GP3 GP4 GP5 GND GP6 GP7 GP8 GP9 GND GP10 GP11 GP12 GP13 GND GP14 GP15 VBUS VSYS GND 3V3_EN 3V3 ADC_VREF GP28 AGND GP27 GP26 RUN GP22 GND GP21 GP20 GP19 GP18 GND GP17 GP16",
+   "datasheet": "GP0, GP1, GND, GP2, GP3, GP4, GP5, GND, GP6, GP7, GP8, GP9, GND, GP10, GP11, GP12, GP13, GND, GP14, GP15, VBUS, VSYS, GND, 3V3_EN, 3V3(OUT), ADC_VREF, GP28, AGND, GP27, GP26, RUN, GP22, GND, GP21, GP20, GP19, GP18, GND, GP17, GP16",
+   "compared": "all 40 pins by position in the maker’s pinout diagram: left side top down, then right side top down (40 to 21)"
+  },
+  "rpi-pico-2": {
+   "url": "https://pip-assets.raspberrypi.com/categories/1005-raspberry-pi-pico-2/documents/RP-008301-DS-1-Pico-2-Pinout.pdf",
+   "date": "2026-12-23",
+   "pins": "GP0 GP1 GND GP2 GP3 GP4 GP5 GND GP6 GP7 GP8 GP9 GND GP10 GP11 GP12 GP13 GND GP14 GP15 VBUS VSYS GND 3V3_EN 3V3 ADC_VREF GP28 AGND GP27 GP26 RUN GP22 GND GP21 GP20 GP19 GP18 GND GP17 GP16",
+   "datasheet": "GP0, GP1, GND, GP2, GP3, GP4, GP5, GND, GP6, GP7, GP8, GP9, GND, GP10, GP11, GP12, GP13, GND, GP14, GP15, VBUS, VSYS, GND, 3V3_EN, 3V3(OUT), ADC_VREF, GP28, AGND, GP27, GP26, RUN, GP22, GND, GP21, GP20, GP19, GP18, GND, GP17, GP16",
+   "compared": "all 40 pins by position in the maker’s pinout diagram: left side top down, then right side top down (40 to 21)"
+  },
+  "rpi-pico-w": {
+   "url": "https://pip-assets.raspberrypi.com/categories/686-raspberry-pi-pico-w/documents/RP-008315-DS-1-PicoW-A4-Pinout.pdf",
+   "date": "2026-12-23",
+   "pins": "GP0 GP1 GND GP2 GP3 GP4 GP5 GND GP6 GP7 GP8 GP9 GND GP10 GP11 GP12 GP13 GND GP14 GP15 VBUS VSYS GND 3V3_EN 3V3 ADC_VREF GP28 AGND GP27 GP26 RUN GP22 GND GP21 GP20 GP19 GP18 GND GP17 GP16",
+   "datasheet": "GP0, GP1, GND, GP2, GP3, GP4, GP5, GND, GP6, GP7, GP8, GP9, GND, GP10, GP11, GP12, GP13, GND, GP14, GP15, VBUS, VSYS, GND, 3V3_EN, 3V3(OUT), ADC_VREF, GP28, AGND, GP27, GP26, RUN, GP22, GND, GP21, GP20, GP19, GP18, GND, GP17, GP16",
+   "compared": "all 40 pins by position in the maker’s pinout diagram: left side top down, then right side top down (40 to 21)"
+  },
+  "arduino-nano": {
+   "url": "https://docs.arduino.cc/resources/pinouts/A000005-full-pinout.pdf",
+   "date": "2026-12-23",
+   "pins": "D1 D0 RST GND D2 D3 D4 D5 D6 D7 D8 D9 D10 D11 D12 VIN GND RST 5V A7 A6 A5 A4 A3 A2 A1 A0 AREF 3V3 D13",
+   "datasheet": "D1/TX, D0/RX, RESET, GND, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, VIN, GND, RESET, +5V, A7, A6, A5, A4, A3, A2, A1, A0, AREF, +3V3, D13",
+   "compared": "all 30 header pins by position in the maker’s pinout diagram, turned so D1 is top left"
+  },
+  "ld1117v33": {
+   "url": "https://www.st.com/resource/en/datasheet/ld1117.pdf",
+   "date": "2026-12-23",
+   "pins": "GND OUT IN",
+   "datasheet": "ADJ/GND, VOUT, VIN",
+   "compared": "TO-220 pins 1 to 3 in the pin connections figure"
+  },
+  "irlz44n": {
+   "url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-irlz44n-datasheet-en.pdf",
+   "date": "2026-12-23",
+   "pins": "G D S",
+   "datasheet": "Gate, Drain, Source",
+   "compared": "TO-220 pins 1 to 3 in the symbol on page 1"
+  },
+  "4n35": {
+   "url": "https://docs.broadcom.com/doc/AV02-0773EN",
+   "date": "2026-12-23",
+   "pins": "A K ~ E C B",
+   "datasheet": "Anode, Cathode, NC, Emitter, Collector, Base",
+   "compared": "all six pins (Broadcom 4N35)"
+  },
+  "pc817": {
+   "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8886/PC817X.pdf",
+   "date": "2026-12-23",
+   "pins": "A K E C",
+   "datasheet": "Anode, Cathode, Emitter, Collector",
+   "compared": "all four pins in Sharp’s connection diagram (PC817X sheet)"
+  },
+  "uln2803": {
+   "url": "https://www.st.com/resource/en/datasheet/uln2803a.pdf",
+   "date": "2026-12-23",
+   "pins": "1B 2B 3B 4B 5B 6B 7B 8B GND COM 8C 7C 6C 5C 4C 3C 2C 1C",
+   "datasheet": "IN 1, IN 2, IN 3, IN 4, IN 5, IN 6, IN 7, IN 8, GND, COMMON, OUT 8, OUT 7, OUT 6, OUT 5, OUT 4, OUT 3, OUT 2, OUT 1",
+   "compared": "all 18 pins in the pin connections figure (ST ULN2803A)"
+  },
+  "74hc32": {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc32.pdf",
+   "date": "2026-12-23",
+   "pins": "1A 1B 1Y 2A 2B 2Y GND 3Y 3A 3B 4Y 4A 4B VCC",
+   "datasheet": "1A, 1B, 1Y, 2A, 2B, 2Y, GND, 3Y, 3A, 3B, 4Y, 4A, 4B, VCC",
+   "compared": "every pin number and name, 14-pin package"
+  },
+  "74hc74": {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc74.pdf",
+   "date": "2026-12-23",
+   "pins": "1CLR 1D 1CLK 1PRE 1Q 1nQ GND 2nQ 2Q 2PRE 2CLK 2D 2CLR VCC",
+   "datasheet": "1CLR, 1D, 1CLK, 1PRE, 1Q, 1/Q, GND, 2/Q, 2Q, 2PRE, 2CLK, 2D, 2CLR, VCC",
+   "compared": "every pin number and name, 14-pin package"
+  },
+  "74hc245": {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc245.pdf",
+   "date": "2026-12-23",
+   "pins": "DIR A1 A2 A3 A4 A5 A6 A7 A8 GND B8 B7 B6 B5 B4 B3 B2 B1 nOE VCC",
+   "datasheet": "DIR, A1, A2, A3, A4, A5, A6, A7, A8, GND, B8, B7, B6, B5, B4, B3, B2, B1, OE, VCC",
+   "compared": "every pin number and name, 20-pin package"
+  },
+  "tl072": {
+   "url": "https://www.ti.com/lit/ds/symlink/tl072.pdf",
+   "date": "2026-12-23",
+   "pins": "OUT1 IN1- IN1+ V- IN2+ IN2- OUT2 V+",
+   "datasheet": "1OUT, 1IN-, 1IN+, VCC-, 2IN+, 2IN-, 2OUT, VCC+",
+   "compared": "every pin number and name, 8-pin package"
+  },
+  "ne556": {
+   "url": "https://www.ti.com/lit/ds/symlink/ne556.pdf",
+   "date": "2026-12-23",
+   "pins": "DIS1 THR1 CTRL1 RESET1 OUT1 TRIG1 GND TRIG2 OUT2 RESET2 CTRL2 THR2 DIS2 VCC",
+   "datasheet": "DISCH, THRES, CONT, RESET, OUT, TRIG, GND, TRIG, OUT, RESET, CONT, THRES, DISCH, VCC",
+   "compared": "every pin number and name, 14-pin package"
+  },
+  "adafruit-ina219": {
+   "url": "https://github.com/adafruit/Adafruit-INA219-Current-Sensor-PCB",
+   "date": "2026-12-26",
+   "pins": "VCC GND SCL SDA VIN- VIN+",
+   "datasheet": "VCC, GND, SCL, SDA, VIN-, VIN+",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-ina219-stemma-qt": {
+   "url": "https://github.com/adafruit/Adafruit-INA219-Current-Sensor-PCB",
+   "date": "2026-12-26",
+   "pins": "VCC GND SCL SDA VIN- VIN+",
+   "datasheet": "VCC, GND, SCL, SDA, VIN-, VIN+",
+   "compared": "header order and position read from the maker's board file, STEMMA QT board"
+  },
+  "adafruit-scd4x": {
+   "url": "https://github.com/adafruit/Adafruit-SCD-4x-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3Vo GND SCL SDA",
+   "datasheet": "VCC, 3.3V, GND, SCL, SDA",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-bh1750": {
+   "url": "https://github.com/adafruit/Adafruit-BH1750-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3Vo GND SCL SDA ADDR",
+   "datasheet": "VCC, 3.3V, GND, SCL, SDA, ADDR",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-aht20": {
+   "url": "https://github.com/adafruit/Adafruit-AHT20-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN GND SCL SDA",
+   "datasheet": "VCC, GND, SCL, SDA",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-vl53l0x": {
+   "url": "https://github.com/adafruit/Adafruit-VL53L0X-ToF-Distance-Sensor-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 2v8 GND GPIO SHDN SCL SDA",
+   "datasheet": "VIN, 2.8V, GND, GPIO, XSHUT, SCL, SDA",
+   "compared": "header order and position read from the maker's board file, board without STEMMA QT"
+  },
+  "adafruit-apds9960": {
+   "url": "https://github.com/adafruit/Adafruit-APDS9960-breakout-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3Vo GND SCL SDA INT",
+   "datasheet": "VIN, 3.3V, GND, SCL, SDA, INT",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-vl53l1x": {
+   "url": "https://github.com/adafruit/Adafruit-VL53L1X-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN GND SCL SDA GPIO XSHUT",
+   "datasheet": "VCC, GND, SCL, SDA, GPIO, XSHUT",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-adxl345": {
+   "url": "https://github.com/adafruit/Adafruit_ADXL345_PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3V3 GND CS INT1 INT2 SDO SDA SCL",
+   "datasheet": "VIN, 3.3V, GND, CS, INT1, INT2, SDO, SDA, SCL",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-sht31": {
+   "url": "https://github.com/adafruit/Adafruit-SHT31-Sensor-Breakout-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN GND SCL SDA ADR RST ALR",
+   "datasheet": "VDD, GND, SCL, SDA, ADDR, RST, ALERT",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-mcp4725": {
+   "url": "https://github.com/adafruit/Adafruit-MCP4725-PCB",
+   "date": "2026-12-26",
+   "pins": "VDD GND SCL SDA A0 VOUT",
+   "datasheet": "VDD, GND, SCL, SDA, A0, VOUT",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-tcs34725": {
+   "url": "https://github.com/adafruit/Adafruit-TCS34725-Color-Sensor-Breakout-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN GND 3V3 SCL SDA INT LED",
+   "datasheet": "VIN, GND, +3V3, SCL, SDA, INT, LED_EN",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-max31855": {
+   "url": "https://github.com/adafruit/Adafruit-MAX31855-breakout-board",
+   "date": "2026-12-26",
+   "pins": "Vin 3Vo GND DO CS CLK",
+   "datasheet": "Vin, 3Vo, GND, DO, CS, CLK",
+   "compared": "header order and position read from the maker's board file, v2 silkscreen"
+  },
+  "adafruit-hmc5883l": {
+   "url": "https://github.com/adafruit/Adafruit-HMC5883-Mag-Compass-Sensor-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN GND 3Vo SDA SCL RDY",
+   "datasheet": "VIN, GND, 3.3V, SDA, SCL, DRDY",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-ccs811": {
+   "url": "https://github.com/adafruit/Adafruit-CCS811-Breakout-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3V3 GND SDA SCL !WAKE !RST !INT",
+   "datasheet": "VIN, 3.3V, GND, SDA, SCL, WAKE, RESET, INT",
+   "compared": "header order and position read from the maker's board file, Rev B board; the STEMMA QT board is ordered differently"
+  },
+  "adafruit-lsm6ds3": {
+   "url": "https://github.com/adafruit/Adafruit-LSM6DS33-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3Vo GND SCL SDA DO CS I1 I2 GND",
+   "datasheet": "VCC, 3.3V, GND, SCL, SDA, SDO, CS, INT1, INT2, GND",
+   "compared": "header order and position read from the maker's board file, LSM6DS33 board with two headers"
+  },
+  "adafruit-bno055": {
+   "url": "https://github.com/adafruit/Adafruit-BNO055-Breakout-PCB",
+   "date": "2026-12-26",
+   "pins": "Vin 3Vo GND SDA SCL RST PS0 PS1 INT ADR",
+   "datasheet": "5.0V, 3.3V, GND, SDA, SCL, RST, PS0, PS1, INT, ADR",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-as5600": {
+   "url": "https://github.com/adafruit/Adafruit-AS5600-Magnetic-Angle-Sensor-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3Vo GND SCL SDA OUT",
+   "datasheet": "VCC, 3.3V, GND, SCL, SDA, PWMOUT",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-qmc5883p": {
+   "url": "https://github.com/adafruit/Adafruit-QMC5883P-Triple-Axis-Magnetometer-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3Vo GND SCL SDA",
+   "datasheet": "VCC, 3.3V, GND, SCL, SDA",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "sparkfun-temt6000": {
+   "url": "https://github.com/sparkfun/Ambient_Light_Sensor_Breakout-TEMT6000",
+   "date": "2026-12-26",
+   "pins": "VCC GND SIG",
+   "datasheet": "VCC, GND, SIG",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-max98357": {
+   "url": "https://github.com/adafruit/Adafruit-MAX98357-I2S-Amp-Breakout",
+   "date": "2026-12-26",
+   "pins": "Vin GND SD GAIN DIN BCLK LRC",
+   "datasheet": "Vin, GND, SD, GAIN, DIN, BCLK, LRC",
+   "compared": "header order and position read from the maker's board file, mono board"
+  },
+  "adafruit-tmc2209": {
+   "url": "https://github.com/adafruit/Adafruit-TMC2209-Breakout-PCB",
+   "date": "2026-12-26",
+   "pins": "VDD GND DIR STEP MS1 MS2 DIAG INDEX UART EN VMOT GND 2B 2A 1A 1B",
+   "datasheet": "VDD, GND, DIR, STEP, MS1, MS2, DIAG, INDEX, UART, ENABLE, VMOT, GND, 2B, 2A, 1A, 1B",
+   "compared": "header order and position read from the maker's board file, logic header only"
+  },
+  "sparkfun-ad8232": {
+   "url": "https://github.com/sparkfun/AD8232_Heart_Rate_Monitor",
+   "date": "2026-12-26",
+   "pins": "GND 3.3V OUTPUT LO- LO+ !SDN",
+   "datasheet": "GND, 3.3V, OUTPUT, LO-, LO+, SDN",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-mpr121": {
+   "url": "https://github.com/adafruit/Adafruit-MPR121-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3Vo GND ADDR SDA SCL IRQ ELEC11 ELEC10 ELEC9 ELEC8 ELEC7 ELEC6 ELEC5 ELEC4 ELEC3 ELEC2 ELEC1 ELEC0 GND",
+   "datasheet": "VIN, 3.3V, GND, ADDR, SDA, SCL, IRQ, ELEC11, ELEC10, ELEC9, ELEC8, ELEC7, ELEC6, ELEC5, ELEC4, ELEC3, ELEC2, ELEC1, ELEC0, GND",
+   "compared": "header order and position read from the maker's board file, board without STEMMA QT, which is ordered differently"
+  },
+  "adafruit-bme280": {
+   "url": "https://github.com/adafruit/Adafruit-BME280-Breakout-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3Vo GND SCK SDO SDI CS",
+   "datasheet": "VIN, 3Vo, GND, SCK, SDO, SDI, CS",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-bmp280": {
+   "url": "https://github.com/adafruit/Adafruit-BMP280-Breakout-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3Vo GND SCK SDO SDI CS",
+   "datasheet": "VIN, 3Vo, GND, SCK, SDO, SDI, CS",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-bmp280-stemma-qt": {
+   "url": "https://github.com/adafruit/Adafruit-BMP280-Breakout-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3Vo GND SCK SDO SDI CS",
+   "datasheet": "VIN, 3Vo, GND, SCK, SDO, SDI, CS",
+   "compared": "header order and position read from the maker's board file, STEMMA QT board"
+  },
+  "sparkfun-pro-mini": {
+   "url": "https://github.com/sparkfun/Arduino_Pro_Mini_328",
+   "date": "2026-12-26",
+   "pins": "TXO RAW RXI GND RST RST GND VCC D2 A3 D3 A2 D4 A1 D5 A0 D6 D13 D7 D12 D8 D11 D9 D10",
+   "datasheet": "TXO, RAW, RXI, GND, RST, RST, GND, VCC, 2, A3, 3, A2, 4, A1, 5, A0, 6, 13, 7, 12, 8, 11, 9, 10",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "sparkfun-pro-micro": {
+   "url": "https://github.com/sparkfun/Pro_Micro",
+   "date": "2026-12-26",
+   "pins": "TXO RAW RXI GND GND RST GND VCC D2/SDA A3 D3/SCL A2 D4 A1 D5 A0 D6 D15/SCK D7 D14/MISO D8 D16/MOSI D9 D10",
+   "datasheet": "TXO, RAW, RXI, GND, GND, RST, GND, VCC, 2, A3, 3, A2, 4, A1, 5, A0, 6, 15, 7, 14, 8, 16, 9, 10",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-tca9548a": {
+   "url": "https://github.com/adafruit/Adafruit-TCA9548A-I2C-Multiplexer-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN SC7 GND SD7 SDA SC6 SCL SD6 RST SC5 A0 SD5 A1 SC4 A2 SD4 SD0 SC3 SC0 SD3 SD1 SC2 SC1 SD2",
+   "datasheet": "VCC, SC7, GND, SD7, SDA, SC6, SCL, SD6, RST, SC5, A0, SD5, A1, SC4, A2, SD4, SD0, SC3, SC0, SD3, SD1, SC2, SC1, SD2",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-ads1115": {
+   "url": "https://github.com/adafruit/ADS1X15-Breakout-Board-PCBs",
+   "date": "2026-12-26",
+   "pins": "VIN AVDD GND A3 SCL A2 SDA A1 ADDR A0 ALRT AGND",
+   "datasheet": "VIN, AVDD, GND, A3, SCL, A2, SDA, A1, ADDR, A0, ALERT, AGND",
+   "compared": "header order and position read from the maker's board file, STEMMA QT board"
+  },
+  "adafruit-pcf8574-qt": {
+   "url": "https://github.com/adafruit/Adafruit-PCF8574-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN P7 P6 P5 P4 P3 P2 P1 P0 GND VIN GND SCL SDA INT A0",
+   "datasheet": "VCC, P7, P6, P5, P4, P3, P2, P1, P0, GND, VCC, GND, SCL, SDA, INT, A0",
+   "compared": "header order and position read from the maker's board file, STEMMA QT board"
+  },
+  "sparkfun-logic-level-converter": {
+   "url": "https://github.com/sparkfun/Logic_Level_Bidirectional",
+   "date": "2026-12-26",
+   "pins": "HV1 HV2 HV GND HV3 HV4 LV1 LV2 LV GND LV3 LV4",
+   "datasheet": "HV1, HV2, HV, GND, HV3, HV4, LV1, LV2, LV, GND, LV3, LV4",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "sparkfun-hx711": {
+   "url": "https://github.com/sparkfun/HX711-Load-Cell-Amplifier",
+   "date": "2026-12-26",
+   "pins": "AVDD VDD GND VCC A- DAT A+ SCK GND GND",
+   "datasheet": "AVDD, VDD, GND, VCC, A-, DAT, A+, SCK, GND, GND",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-rfm9x-lora": {
+   "url": "https://github.com/adafruit/Adafruit-RFM-LoRa-Radio-Breakout-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN GND EN G0 SCK MISO MOSI CS RST G1 G2 G3 G4 G5",
+   "datasheet": "VIN, GND, EN, G0, SCK, MISO, MOSI, CS, RST, G1, G2, G3, G4, G5",
+   "compared": "header order and position read from the maker's board file, main header only"
+  },
+  "sparkfun-tb6612fng": {
+   "url": "https://github.com/sparkfun/Motor_Driver-Dual_TB6612FNG",
+   "date": "2026-12-26",
+   "pins": "VM PWMA VCC AIN2 GND AIN1 A01 STBY A02 BIN1 B02 BIN2 B01 PWMB GND GND",
+   "datasheet": "VM, PWMA, VCC, AIN2, GND, AIN1, AO1, STBY, AO2, BIN1, BO2, BIN2, BO1, PWMB, GND, GND",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-drv8871": {
+   "url": "https://github.com/adafruit/Adafruit-DRV8871-Breakout-PCB",
+   "date": "2026-12-26",
+   "pins": "IN2 IN1 VM GND",
+   "datasheet": "IN2, IN1, VM, GND",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-max4466": {
+   "url": "https://github.com/adafruit/Adafruit-MAX4466-Electret-Mic-Amplifier-PCBs",
+   "date": "2026-12-26",
+   "pins": "OUT GND VCC",
+   "datasheet": "OUT, GND, VCC",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-max9814": {
+   "url": "https://github.com/adafruit/Adafruit-MAX9814-AGC-Microphone-PCB",
+   "date": "2026-12-26",
+   "pins": "AR OUT GAIN VDD GND",
+   "datasheet": "AR, OUT, GAIN, VDD, GND",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "sparkfun-acs712": {
+   "url": "https://github.com/sparkfun/Hall-Effect_Current_Sensor_Breakout-ACS712",
+   "date": "2026-12-26",
+   "pins": "GND FILT VOUT VCC",
+   "datasheet": "GND, FILT, VOUT, VCC",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "sparkfun-soil-moisture": {
+   "url": "https://github.com/sparkfun/Soil_Moisture_Sensor",
+   "date": "2026-12-26",
+   "pins": "SIG GND VCC",
+   "datasheet": "SIG, GND, VCC",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "adafruit-tft-1-14": {
+   "url": "https://github.com/adafruit/Adafruit-1.14-inch-240x135-TFT-PCB",
+   "date": "2026-12-26",
+   "pins": "VIN 3V GND SCK MISO MOSI TFTCS RST DC SDCS LIT",
+   "datasheet": "VIN, 3.3V, GND, SCK, MISO, MOSI, TFTCS, RST, DC, SDCS, BACKLIGHT",
+   "compared": "header order and position read from the maker's board file"
+  },
+  "drv8825": {
+   "url": "https://github.com/KiCad/kicad-symbols",
+   "date": "2026-12-26",
+   "pins": "ENABLE M0 M1 M2 RESET SLEEP STEP DIR VMOT GND B2 A2 A1 B1 FAULT GND",
+   "datasheet": "~EN, M0, M1, M2, ~RST, ~SLP, STEP, DIR, VMOT, GND, B2, A2, A1, B1, ~FLT, GND",
+   "compared": "KiCad's Pololu_Breakout_DRV8825 symbol; the right column reads VMOT GND B2 B1 A1 A2 FLT GND"
+  },
+  "adafruit-mpr121-qt": {
+   "url": "https://github.com/adafruit/Adafruit-MPR121-PCB",
+   "date": "2026-12-26",
+   "pins": "VCC 3.3V GND SCL SDA INT ADDR ELEC11 ELEC10 ELEC9 ELEC8 ELEC7 ELEC6 ELEC5 ELEC4 ELEC3 ELEC2 ELEC1 ELEC0 GND",
+   "datasheet": "VIN, 3.3V, GND, ADDR, SDA, SCL, IRQ, ELEC11, ELEC10, ELEC9, ELEC8, ELEC7, ELEC6, ELEC5, ELEC4, ELEC3, ELEC2, ELEC1, ELEC0, GND",
+   "compared": "pin order and rows read from the STEMMA QT board file"
+  },
+  "adafruit-ccs811-qt": {
+   "url": "https://github.com/adafruit/Adafruit-CCS811-Breakout-PCB",
+   "date": "2026-12-26",
+   "pins": "VCC 3.3V GND SCL SDA !INT !RST !WAKE",
+   "datasheet": "VIN, 3.3V, GND, SDA, SCL, WAKE, RESET, INT",
+   "compared": "pin order and rows read from the STEMMA QT board file"
+  },
+  "ftdi-basic": {
+   "url": "https://github.com/sparkfun/FTDI_Basic_Breakout",
+   "date": "2026-12-26",
+   "pins": "GND CTS VCC TXO RXI DTR",
+   "compared": "pin order read from the maker board file",
+   "datasheet": "GND, CTS, VCC, TXO, RXI, DTR"
+  },
+  "pca9685-servo-driver": {
+   "url": "https://github.com/adafruit/Adafruit-16-Channel-PWM-Servo-Driver-PCB",
+   "date": "2026-12-26",
+   "pins": "V+ VCC SDA SCL OE GND",
+   "compared": "pin order read from the maker board file",
+   "datasheet": "V+, VCC, SDA, SCL, OE, GND"
+  }
+ }
+}

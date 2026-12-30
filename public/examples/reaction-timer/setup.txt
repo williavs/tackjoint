@@ -1,0 +1,57 @@
+# Reaction timer: Arduino Nano stripboard build (7 x 10 cm, 40 x 27 holes)
+add fz-arduino-nano3-fix --id u1
+add pw-tm1637-display --id digits --label "Time ms" --raised 2.5
+add pw-buzzer-passive --id bz --label "Beeper"
+add pw-rv09-pot --id pace --label "Pace" --value 10k
+add kc-sw-push-12mm-wuerth-4 --id start --label "Start"
+add kc-sw-push-12mm-wuerth-4 --id stop --label "Stop"
+add kc-led-d5-0mm --id l1 --label "Ready 1" --value red
+add kc-led-d5-0mm --id l2 --label "Ready 2" --value red
+add kc-led-d5-0mm --id l3 --label "Ready 3" --value red
+add kc-led-d5-0mm --id l4 --label "Go" --value green
+add kc-led-d5-0mm --id l5 --label "Best" --value yellow
+add kc-r-axial-din0207-l6-3m --id r1 --value 220
+add kc-r-axial-din0207-l6-3m --id r2 --value 220
+add kc-r-axial-din0207-l6-3m --id r3 --value 220
+add kc-r-axial-din0207-l6-3m --id r4 --value 220
+add kc-r-axial-din0207-l6-3m --id r5 --value 220
+add kc-c-disc-d5-0mm-w2-5mm --id c1 --value 100nF
+# power
+connect 5V u1.5V digits.VCC pace.3 c1.1
+connect GND u1.GND digits.GND pace.1 c1.2 bz.- start.2 stop.2 l1.K l2.K l3.K l4.K l5.K
+# LED traffic-light bar (resistors share strip N with LED anodes; cathodes share GND strip M)
+connect LED1_DRV u1.D2 r1.1
+connect LED1_A r1.2 l1.A
+connect LED2_DRV u1.D3 r2.1
+connect LED2_A r2.2 l2.A
+connect LED3_DRV u1.D4 r3.1
+connect LED3_A r3.2 l3.A
+connect LED4_DRV u1.D5 r4.1
+connect LED4_A r4.2 l4.A
+connect LED5_DRV u1.D6 r5.1
+connect LED5_A r5.2 l5.A
+# beeper, 4-digit display (CLK/DIO share strips T/U directly with Nano), buttons and pace knob
+connect BUZZ u1.D7 bz.+
+connect TM_CLK u1.D8 digits.CLK
+connect TM_DIO u1.D9 digits.DIO
+connect BTN_START u1.D10 start.1
+connect BTN_STOP u1.D11/MOSI stop.1
+connect POT_PACE u1.A0 pace.W
+# placement: Nano on left straddling center cuts, display top-right, 5 LEDs + resistors across middle, controls along front
+place u1 10J --rot 180
+place digits 32T --rot 270
+place c1 35V --rot 270
+place l1 15M --rot 270
+place l2 20M --rot 270
+place l3 25M --rot 270
+place l4 30M --rot 270
+place l5 35M --rot 270
+place r1 17J --rot 270
+place r2 22J --rot 270
+place r3 27J --rot 270
+place r4 32J --rot 270
+place r5 37J --rot 270
+place pace 09C --rot 270
+place start 14E
+place stop 22E
+place bz 34F --rot 90
