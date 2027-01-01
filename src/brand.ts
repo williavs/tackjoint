@@ -1,11 +1,12 @@
 export const APP_NAME = 'Tackjoint';
 
 export const LINKS = {
-  feedback: 'https://github.com/williavs/shellsmith/issues/new?labels=feedback&title=Tackjoint%3A%20',
+  feedback: 'https://github.com/williavs/tackjoint/issues/new?labels=feedback&title=Feedback%3A%20',
   coffee: 'https://buy.stripe.com/6oU7sLeg4g8W830aab04801',
   linkedin: 'https://www.linkedin.com/in/willyv3',
   me: 'https://github.com/WillyV3',
   shellsmith: 'https://williavs.github.io/shellsmith/',
+  ohmigami: 'https://williavs.github.io/ohmigami/',
 };
 
 const ICONS = {
@@ -14,7 +15,7 @@ const ICONS = {
   linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 11v5M8 8v.01M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg>',
 };
 
-/** The owner's links (feedback, coffee, LinkedIn, shellsmith, badge), shared by the home screen and Help. */
+/** The owner's links (feedback, coffee, LinkedIn, sister apps, badge), shared by the home screen and Help. */
 export function ownerLinks(): HTMLElement {
   const row = document.createElement('nav');
   row.className = 'owner-links';
@@ -32,6 +33,7 @@ export function ownerLinks(): HTMLElement {
   add(LINKS.coffee, 'Buy Willy a coffee: pay what you like, through Stripe', `${ICONS.coffee}<span>Coffee</span>`);
   add(LINKS.linkedin, 'Willy on LinkedIn', `${ICONS.linkedin}<span>LinkedIn</span>`);
   add(LINKS.shellsmith, 'shellsmith: printable cases for what you build', '<span>shellsmith</span>');
+  add(LINKS.ohmigami, 'Ohmigami: circuit sculptures from brass wire', '<span>Ohmigami</span>');
   add(LINKS.me, 'Made by Willy: WillyV3 on GitHub', `<img src="${import.meta.env.BASE_URL}willy.png" alt="Willy, in 8-bit"><span>Willy</span>`);
   return row;
 }
