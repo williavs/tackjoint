@@ -9,6 +9,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { tmpDir as makeTmp } from './tmp.ts';
 
 const REPO_ROOT = path.resolve(new URL('..', import.meta.url).pathname);
 const DEST = path.join(REPO_ROOT, 'src', 'third_party', 'perfwright');
@@ -191,7 +192,7 @@ function copyDir(src, dst, filterFn = null) {
 
 function runTests(opts) {
   const head = verifyCommit(opts.clone, opts.commit);
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'pw-vendor-test-'));
+  const tmp = makeTmp('pw-vendor-test-');
 
   // Assemble mirror in tmp using OUR vendored core/, catalog/, sim/, and perfsim.wasm
   copyDir(path.join(DEST, 'core'), path.join(tmp, 'src', 'core'));

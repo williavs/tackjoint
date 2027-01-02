@@ -2,7 +2,6 @@ import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
-import os from 'node:os';
 import path from 'node:path';
 import { segments as pwSegments } from '../third_party/perfwright/core/copper.mjs';
 import { analyze, fittedAt, isStripboard, stripSegments, validateLayout } from './access.ts';
@@ -14,6 +13,7 @@ import { boardToProject, createProject, makeBoardGeom, setBoardStrips, toBoard, 
 import { benchSheet } from './sheet.ts';
 import { type ShelfFile, shelfToPart } from './shelf.ts';
 import type { Board, Layout, OnboardPart } from './types.ts';
+import { tmpDir as makeTmp } from "../../tools/tmp.ts";
 
 const REPO_ROOT = path.resolve(new URL('../..', import.meta.url).pathname);
 const shelf = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'public/shelf.json'), 'utf8')) as ShelfFile;
@@ -204,7 +204,7 @@ const env = { shelf };
   assert.ok(!(uncutRes.project!.layout.cuts ?? []).includes('01A'));
 
   // Run live AVR Arduino simulation on the stripboard project via tools/perfboard.ts try!
-  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'strip-sim-'));
+  const tmpDir = makeTmp('strip-sim-');
   const projPath = path.join(tmpDir, 'strip-blink.perfboard.json');
   const inoPath = path.join(tmpDir, 'blink.ino');
   fs.writeFileSync(projPath, JSON.stringify(p, null, 2));
@@ -467,7 +467,7 @@ const env = { shelf };
 
 // 8. stripboard SVG strips/cuts, CLI mkdir, stripboard wire cut/joint fixes, Arduino open-drain TM1637
 {
-  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'strip-b20-'));
+  const tmpDir = makeTmp('strip-b20-');
   const cli = (...a: string[]) => JSON.parse(execFileSync('node', [path.join(REPO_ROOT, 'tools/perfboard.ts'), ...a], { encoding: 'utf8' }));
   assert.equal(cli('new', path.join(tmpDir, 'nested', 'board.perfboard.json'), '--board', '4x6', '--stripboard').ok, true);
   let p = run('new', [], { cols: '32', rows: '20', stripboard: true }, null, env).project!;

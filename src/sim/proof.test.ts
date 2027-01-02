@@ -1,7 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
-import os from 'node:os';
 import path from 'node:path';
 import { analyze } from '../core/access.ts';
 import { loadBoard } from '../core/board.ts';
@@ -20,6 +19,7 @@ import { simNetlist } from '../third_party/perfwright/core/sim.mjs';
 import { toSimDoc } from './doc.ts';
 import { loadCatalogNode, loadWasmBytesNode } from './nodeLoad.ts';
 import { instantiatePerfsim, runBoard } from './runtime.ts';
+import { tmpDir as makeTmp } from "../../tools/tmp.ts";
 
 const ROOT = new URL('../..', import.meta.url);
 const readText = (rel: string) => fs.readFileSync(new URL(rel, ROOT), 'utf8');
@@ -63,7 +63,7 @@ void loop() {
 `.trim();
 
 function compileArduinoHex(inoSource: string): string {
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'pb-ino-'));
+  const tmp = makeTmp('pb-ino-');
   const skDir = path.join(tmp, 'sk');
   const outDir = path.join(tmp, 'out');
   fs.mkdirSync(skDir, { recursive: true });

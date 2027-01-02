@@ -2,13 +2,13 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
-import os from "node:os";
 import path from "node:path";
 import { AgentError, DESCRIBE, parseTokens, nearest, run, runBatch } from "./agent.ts";
 import { packPbm } from "./pbm.ts";
 import { boardSvg } from "./picture.ts";
 import type { Project } from "./project.ts";
 import { loadCatalogNode } from "../sim/nodeLoad.ts";
+import { tmpDir as makeTmp } from "../../tools/tmp.ts";
 
 const shelf = JSON.parse(fs.readFileSync(new URL("../../public/shelf.json", import.meta.url), "utf8"));
 const cat = loadCatalogNode();
@@ -243,7 +243,7 @@ refused("place u1 auto", "no-room");
 
   // CLI end-to-end: batch --from partial failure leaves file at last good command, parts with no file, describe <= 6200
   const cli = new URL("../../tools/perfboard.ts", import.meta.url).pathname;
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "pb-agent-"));
+  const dir = makeTmp("pb-agent-");
   const projPath = path.join(dir, "t.perfboard.json"), cmdPath = path.join(dir, "cmds.txt");
   const runCli = (args: string[]) => execFileSync(process.execPath, [cli, ...args], { encoding: "utf8" });
   const descOut = runCli(["describe"]);
@@ -454,7 +454,7 @@ refused("place u1 auto", "no-room");
 
   // model verb via CLI on the committed fixture + body-overlap check with a bigger model
   const mCli = new URL("../../tools/perfboard.ts", import.meta.url).pathname;
-  const mDir = fs.mkdtempSync(path.join(os.tmpdir(), "pb-agent-model-"));
+  const mDir = makeTmp("pb-agent-model-");
   const runModelCli = (args: string[]) => execFileSync(process.execPath, [mCli, ...args], { encoding: "utf8" });
   const modelProjFile = path.join(mDir, "model.perfboard.json");
   const fixtureStep = path.resolve(new URL("./fixtures/PinHeader_1x02_P2.54mm_Vertical.step", import.meta.url).pathname);

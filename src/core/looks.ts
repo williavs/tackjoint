@@ -7,12 +7,10 @@ export const LOOK_BODY_TOL_MM = 1.5;
 
 /** Open drawing-vs-body disagreements left unresolved (no single repo source settles both sides, or third-party art has wrong scale/crop). */
 export const LOOK_BODY_ALLOW: Record<string, string> = {
-  "fz-gs1011-breakout-v11": "picture draws the GS1011MIP radio module 3.67 mm short of the picture edge that the box uses (per SparkFun WRL-10505 v11 .brd)",
-  "fz-nrf24l01-fix": "Fritzing footprint drawing (37.46 x 19.58 mm) and picture (33.58 x 16.67 mm) are two different board sizes; no maker dimensions found for this module",
-  "fz-powerboost-500c-adafr": "drawing is the bare 35.56x21.59 mm PCB; box includes the USB-A jack that ships with it, per adafruit.com/product/1944 and .brd",
-  "fz-shaft-encoder-1": "Fritzing footprint drawing spans the board plus both fork arms (34.77 x 28.17 mm), while the picture outline is the board and fork base only (24.56 x 19.16 mm); no maker dimensions found",
-  "fz-si470x-eval-v11": "picture draws the 3.5 mm audio jack barrel 1.58 mm short of the picture edge that the box uses (per SparkFun WRL-10344 Si470x-Eval-v11.brd)",
-  "fz-sparkfun-connecto-2": "SparkFun/4UCON 06542 gives 14.7x35.6x13.1 mm overall (drawing is a 10.2x18.4 mm side view), but rear-edge-to-pin offset is not dimensioned so position is not known",
+  "fz-nrf24l01-fix": "box is 29.0x15.25 mm per KiCad RF_Module:nRF24L01_Breakout (RobotDyn MOD-nRF24L01-SPI gives 28.50x15.24 mm); Fritzing picture draws the board oversized at 33.52x16.64 mm",
+  "fz-shaft-encoder-1": "unresolved: Fritzing issue #218 / HC-020K optical speed sensor has no maker mechanical drawing; sellers vary from 22x20 to 28x24 mm with no pin-to-edge offset",
+  "fz-si470x-eval-v11": "box is 25.85x29.21 mm per SparkFun Si470x-Eval-v11.brd + PRT-08032 (4UCON 08780) 3.3 mm barrel; Fritzing picture draws the audio jack barrel 1.88 mm short",
+  "fz-sparkfun-connecto-2": "box is 14.76x35.56x15.88 mm per TE Connectivity 5227161-1 drawing + SparkFun-Connectors.lbr BNC PTH; Fritzing picture is a 10.16x18.44 mm side-view illustration",
 };
 
 /** Max per-side mm difference between a look's drawn box (outline, or outline+solids if closer) and shelf body box. */

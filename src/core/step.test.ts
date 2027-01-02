@@ -24,8 +24,8 @@ import {
 import { type ShelfFile, shelfToPart } from './shelf.ts';
 import type { OnboardPart } from './types.ts';
 import { execFileSync } from 'node:child_process';
-import os from 'node:os';
 import { bakeStepBytes, buildStepGeometry, parseGltfBytes, parseStepBytes } from '../stepCache.ts';
+import { tmpDir as makeTmp } from "../../tools/tmp.ts";
 
 // The fixture is KiCad's own pin header model (CC BY-SA 4.0 with KiCad's design exception; its header says so).
 const REPO_ROOT = path.resolve(new URL('../..', import.meta.url).pathname);
@@ -436,7 +436,7 @@ assert.equal(f4.below_board_mm, 0);
   }
 
   // CLI perfboard.ts model attaches a .glb file end-to-end
-  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'glb-cli-'));
+  const tmpDir = makeTmp('glb-cli-');
   const glbPath = path.join(tmpDir, 'sensor.glb');
   const projPath = path.join(tmpDir, 'b.perfboard.json');
   fs.writeFileSync(glbPath, glb);

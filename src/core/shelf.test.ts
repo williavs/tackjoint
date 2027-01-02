@@ -518,8 +518,9 @@ const ON_BOARD_FIXES = Object.entries(extra.fix).filter(([, v]) => !v.off).map((
 assert.deepEqual(ON_BOARD_FIXES, [
   "af-adafruit-esp32-feathe", "af-adafruit-feather-esp3", "af-adafruit-feather-m0-a", "af-adafruit-feather-m0-w",
   "af-adafruit-feather-nrf5", "af-adafruit-feather-rp20", "af-adafruit-huzzah32-esp", "af-adafruit-itsybitsy-es",
-  "fz-arduino-fio-v22-fix-b", "fz-digital-panel-meter-v", "fz-hc-sr04-bf8299a-002", "fz-rotary-encoder-fix",
-  "fz-stm32f103c8t6-blue-mi", "pw-ds3231-rtc", "pw-esp32-c6-devkitc-1", "pw-ws2812b-strip",
+  "fz-arduino-fio-v22-fix-b", "fz-digital-panel-meter-v", "fz-gs1011-breakout-v11", "fz-hc-sr04-bf8299a-002",
+  "fz-nrf24l01-fix", "fz-powerboost-500c-adafr", "fz-rotary-encoder-fix", "fz-si470x-eval-v11",
+  "fz-sparkfun-connecto-2", "fz-stm32f103c8t6-blue-mi", "pw-ds3231-rtc", "pw-esp32-c6-devkitc-1", "pw-ws2812b-strip",
 ]);
 for (const id of ON_BOARD_FIXES) {
   const fx = extra.fix[id] as { page?: string; read?: string };

@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
-import os from "node:os";
 import path from "node:path";
+import { tmpDir as makeTmp } from "./tmp.ts";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const CLI = path.join(ROOT, "tools/check.ts");
@@ -78,7 +78,7 @@ function assertNoStack(stderr: string) {
   assert.equal(data.cycle, null);
 }
 
-const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "perfboard-check-test-"));
+const tmpDir = makeTmp("perfboard-check-test-");
 try {
   const badJson = path.join(tmpDir, "bad.json");
   fs.writeFileSync(badJson, "{ not valid json", "utf8");

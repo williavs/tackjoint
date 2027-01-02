@@ -24,6 +24,7 @@ import {
   LOOK_BODY_ALLOW, LOOK_BODY_TOL_MM, LOOK_MAX_PIN_ERR_MM, LOOK_MAX_SCALE_DRIFT, LOOK_PITCH_MM,
   alignArtToShelf, lookBodyDiffMm, nearestPointOnPolygon2D, pointInPolygon2D, rotateArtPoint, validateLookIndex,
 } from "../src/core/looks.ts";
+import { tmpDir as makeTmp } from './tmp.ts';
 
 const execFileAsync = promisify(execFile);
 
@@ -1292,7 +1293,7 @@ async function runBuild(reportPath, onlyIds = null) {
   }
 
   fs.mkdirSync(OUT_DIR, { recursive: true });
-  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "pb-looks-"));
+  const tmpDir = makeTmp("pb-looks-");
   const rasterResults = new Array(grouped.length);
   let cursor = 0;
   await Promise.all(Array.from({ length: 8 }, async () => {
@@ -1626,7 +1627,7 @@ async function runCheck() {
     reproQueue.push({ lk, se, cand });
   }
   if (reproQueue.length) {
-    const reproTmp = fs.mkdtempSync(path.join(os.tmpdir(), "pb-looks-repro-"));
+    const reproTmp = makeTmp("pb-looks-repro-");
     let ri = 0;
     await Promise.all(Array.from({ length: 8 }, async () => {
       while (ri < reproQueue.length) {

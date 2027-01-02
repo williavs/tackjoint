@@ -3,14 +3,14 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
-import os from "node:os";
 import path from "node:path";
 import zlib from "node:zlib";
 import { validateProject } from "../src/core/project.ts";
+import { tmpDir as makeTmp } from "./tmp.ts";
 
 const root = path.resolve(import.meta.dirname, "..");
 const dir = path.join(root, "public/examples");
-const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "examples-test-"));
+const tmp = makeTmp("examples-test-");
 const t0 = Date.now();
 
 const cli = (...args: string[]) => {
